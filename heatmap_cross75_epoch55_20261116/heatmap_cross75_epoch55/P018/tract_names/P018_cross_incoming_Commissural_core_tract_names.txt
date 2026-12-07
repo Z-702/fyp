@@ -1,0 +1,2 @@
+P018 cross_incoming Commissural: 329 selected / 10243 eligible; not causal pathology evidence
+T_MCP_comm	selected=329	eligible=918	fraction=0.358388

@@ -1,0 +1,7 @@
+C027 cross_incoming Left: 748 selected / 40450 eligible; not causal pathology evidence
+T_Sup_left	selected=366	eligible=18799	fraction=0.019469
+T_SLF-I_left	selected=118	eligible=931	fraction=0.126745
+T_SF_left	selected=101	eligible=1236	fraction=0.081715
+T_TF_left	selected=96	eligible=2116	fraction=0.045369
+T_CB_left	selected=65	eligible=940	fraction=0.069149
+T_SLF-III_left	selected=2	eligible=426	fraction=0.004695

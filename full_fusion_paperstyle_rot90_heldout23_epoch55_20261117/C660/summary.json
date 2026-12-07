@@ -1,0 +1,132 @@
+{
+  "subject": "C660",
+  "label": 0,
+  "baseline_p_als": 0.4828372895717621,
+  "records": [
+    {
+      "subject": "C660",
+      "label": 0,
+      "region": "Commissural",
+      "percentile": 99.0,
+      "sigma": 6.0,
+      "threshold": 0.0009602473776911188,
+      "all_components": 2,
+      "selected_display_pixels": 360,
+      "selected_occupied_pixels": 46,
+      "selected_fibers": 56,
+      "eligible_fibers": 8047,
+      "fiber_fraction": 0.006959115198210513,
+      "retained_original_abs_fiber_sensitivity_share": 0.03694720885920656,
+      "top_tracts": [
+        {
+          "tract_name": "T_CC5_comm",
+          "selected_fibers": 34,
+          "eligible_fibers": 710,
+          "selected_abs_sensitivity": 0.047824560153941556,
+          "selection_fraction": 0.04788732394366197
+        },
+        {
+          "tract_name": "T_CC6_comm",
+          "selected_fibers": 14,
+          "eligible_fibers": 1874,
+          "selected_abs_sensitivity": 0.014733670462180583,
+          "selection_fraction": 0.007470651013874066
+        },
+        {
+          "tract_name": "T_CC4_comm",
+          "selected_fibers": 8,
+          "eligible_fibers": 666,
+          "selected_abs_sensitivity": 0.011535494840901592,
+          "selection_fraction": 0.012012012012012012
+        }
+      ]
+    },
+    {
+      "subject": "C660",
+      "label": 0,
+      "region": "Left",
+      "percentile": 99.0,
+      "sigma": 6.0,
+      "threshold": 0.0001726053522325032,
+      "all_components": 3,
+      "selected_display_pixels": 308,
+      "selected_occupied_pixels": 168,
+      "selected_fibers": 253,
+      "eligible_fibers": 38582,
+      "fiber_fraction": 0.0065574620289254055,
+      "retained_original_abs_fiber_sensitivity_share": 0.024705632569081874,
+      "top_tracts": [
+        {
+          "tract_name": "T_MdLF_left",
+          "selected_fibers": 89,
+          "eligible_fibers": 1101,
+          "selected_abs_sensitivity": 0.02048942515668233,
+          "selection_fraction": 0.08083560399636694
+        },
+        {
+          "tract_name": "T_AF_left",
+          "selected_fibers": 58,
+          "eligible_fibers": 384,
+          "selected_abs_sensitivity": 0.012680885644771123,
+          "selection_fraction": 0.15104166666666666
+        },
+        {
+          "tract_name": "T_Sup_left",
+          "selected_fibers": 56,
+          "eligible_fibers": 19035,
+          "selected_abs_sensitivity": 0.011297068893384348,
+          "selection_fraction": 0.0029419490412398216
+        },
+        {
+          "tract_name": "T_CST_left",
+          "selected_fibers": 35,
+          "eligible_fibers": 765,
+          "selected_abs_sensitivity": 0.009334058907087769,
+          "selection_fraction": 0.0457516339869281
+        },
+        {
+          "tract_name": "T_TP_left",
+          "selected_fibers": 6,
+          "eligible_fibers": 549,
+          "selected_abs_sensitivity": 0.0010306079295421809,
+          "selection_fraction": 0.01092896174863388
+        }
+      ]
+    },
+    {
+      "subject": "C660",
+      "label": 0,
+      "region": "Right",
+      "percentile": 99.0,
+      "sigma": 6.0,
+      "threshold": 0.0011125732597538492,
+      "all_components": 3,
+      "selected_display_pixels": 112,
+      "selected_occupied_pixels": 17,
+      "selected_fibers": 19,
+      "eligible_fibers": 41921,
+      "fiber_fraction": 0.0004532334629422008,
+      "retained_original_abs_fiber_sensitivity_share": 0.0041066827924054645,
+      "top_tracts": [
+        {
+          "tract_name": "T_CBLM_right",
+          "selected_fibers": 13,
+          "eligible_fibers": 6914,
+          "selected_abs_sensitivity": 0.03731066493383904,
+          "selection_fraction": 0.0018802429852473243
+        },
+        {
+          "tract_name": "T_ICP_right",
+          "selected_fibers": 6,
+          "eligible_fibers": 102,
+          "selected_abs_sensitivity": 0.013965775809689874,
+          "selection_fraction": 0.058823529411764705
+        }
+      ]
+    }
+  ],
+  "original_magnitude_reconstruction_exact": true,
+  "rotation_inverse_exact": true,
+  "rotated_pixel_to_original_fiber_correspondence_exact": true,
+  "exported_all_vertices_and_point_order_exact": true
+}

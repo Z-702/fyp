@@ -1,0 +1,19 @@
+{
+  "model_code": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_epoch200_v1_20261115_141115/stream75_seed1",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "original_data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+  "output_root": "/data05/learn2reg/tanjiaxue/fyp/analysis/faithful_streamline_hotspots_epoch55_20261117",
+  "subjects": [
+    "P018",
+    "C308",
+    "P141",
+    "C027"
+  ],
+  "gpu": 2,
+  "deletion_fractions": [
+    0.01,
+    0.03
+  ],
+  "random_repeats": 5,
+  "description": "Signed full-model presence derivative through exact count/mean imaging; actual multi-scale fiber deletion; tract-count-matched random controls. Analysis only."
+}

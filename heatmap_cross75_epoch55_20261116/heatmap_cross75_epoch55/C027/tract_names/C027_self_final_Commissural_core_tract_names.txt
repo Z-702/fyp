@@ -1,0 +1,2 @@
+C027 self_final Commissural: 97 selected / 11518 eligible; not causal pathology evidence
+T_CC6_comm	selected=97	eligible=3024	fraction=0.032077

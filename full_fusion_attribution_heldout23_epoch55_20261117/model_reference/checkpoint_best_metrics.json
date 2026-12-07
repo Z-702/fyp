@@ -1,0 +1,82 @@
+{
+  "n": 23,
+  "accuracy": 0.8260869565217391,
+  "f1_als": 0.8,
+  "roc_auc": 0.7769230769230769,
+  "recall_als": 0.8,
+  "specificity": 0.8461538461538461,
+  "confusion_matrix": [
+    [
+      11,
+      2
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "validation_nll": 0.5914716124534607,
+  "regional": {
+    "commissural": {
+      "n": 23,
+      "accuracy": 0.6086956521739131,
+      "f1_als": 0.5263157894736842,
+      "roc_auc": 0.6692307692307692,
+      "recall_als": 0.5,
+      "specificity": 0.6923076923076923,
+      "confusion_matrix": [
+        [
+          9,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    "left": {
+      "n": 23,
+      "accuracy": 0.7391304347826086,
+      "f1_als": 0.75,
+      "roc_auc": 0.8615384615384615,
+      "recall_als": 0.9,
+      "specificity": 0.6153846153846154,
+      "confusion_matrix": [
+        [
+          8,
+          5
+        ],
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    "right": {
+      "n": 23,
+      "accuracy": 0.43478260869565216,
+      "f1_als": 0.43478260869565216,
+      "roc_auc": 0.5615384615384615,
+      "recall_als": 0.5,
+      "specificity": 0.38461538461538464,
+      "confusion_matrix": [
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    }
+  },
+  "balanced_accuracy": 0.823076923076923,
+  "precision_als": 0.8,
+  "fold": 0,
+  "update": 6050,
+  "data_epoch": 55,
+  "updated": "2026-11-15T16:01:11.117456+08:00",
+  "threshold": 0.5
+}

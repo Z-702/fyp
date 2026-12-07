@@ -1,0 +1,13 @@
+{
+  "notebook": "/data05/learn2reg/tanjiaxue/TractoMFormer/TractoFormer-MVIT-main/evaluation_stream.ipynb",
+  "notebook_sha256": "9a3bf2649e67da42fac17bf275af67b6f7c942d2b84edf1bd97e90e4da84d8db",
+  "cell": 14,
+  "exact_extracted_functions": [
+    "geo_mode_from_points",
+    "is_commissural_name_strict",
+    "make_brain_mask",
+    "resample_polyline",
+    "select_components_by_attn"
+  ],
+  "script_sha256": "d910f2c471fac1e6759577d3559c05145dab0ec1da13f149418788aa0d126eb1"
+}

@@ -1,0 +1,8 @@
+{
+  "pid": 941549,
+  "started": "2026-11-17T19:46:36.054117",
+  "output_root": "/data05/learn2reg/tanjiaxue/fyp/analysis/full_fusion_threshold_vtk_heldout23_epoch55_20261117",
+  "no_model_inference": true,
+  "no_gpu": true,
+  "free_disk_gib": 2321.4
+}

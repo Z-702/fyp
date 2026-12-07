@@ -1,0 +1,2 @@
+P141 self_final Commissural: 200 selected / 5820 eligible; not causal pathology evidence
+T_CC2_comm	selected=200	eligible=1826	fraction=0.109529

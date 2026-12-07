@@ -1,0 +1,9 @@
+subject,method,region,tract_id,tract_name,selected_streamlines,eligible_streamlines,selection_fraction,mean_score_eligible,mean_score_selected
+P018,cross_incoming,Commissural,31,T_MCP_comm,329,918,0.35838779956427014,0.03274498481941582,0.04125899439932365
+P018,cross_incoming,Commissural,6,T_CC1_comm,0,126,0.0,0.002015242403897915,0.0
+P018,cross_incoming,Commissural,7,T_CC2_comm,0,2756,0.0,0.00918297608178048,0.0
+P018,cross_incoming,Commissural,8,T_CC3_comm,0,1378,0.0,0.007430426531983438,0.0
+P018,cross_incoming,Commissural,9,T_CC4_comm,0,1047,0.0,0.009802827131783246,0.0
+P018,cross_incoming,Commissural,10,T_CC5_comm,0,1164,0.0,0.00905645949265174,0.0
+P018,cross_incoming,Commissural,11,T_CC6_comm,0,2081,0.0,0.01232427287905431,0.0
+P018,cross_incoming,Commissural,12,T_CC7_comm,0,773,0.0,0.004623741004932286,0.0

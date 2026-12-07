@@ -1,0 +1,139 @@
+{
+  "subject": "P070",
+  "label": 1,
+  "baseline_p_als": 0.6448478698730469,
+  "records": [
+    {
+      "subject": "P070",
+      "label": 1,
+      "region": "Commissural",
+      "percentile": 99.0,
+      "sigma": 6.0,
+      "threshold": 5.058393697041569e-05,
+      "all_components": 3,
+      "selected_display_pixels": 286,
+      "selected_occupied_pixels": 44,
+      "selected_fibers": 45,
+      "eligible_fibers": 7024,
+      "fiber_fraction": 0.0064066059225512525,
+      "retained_original_abs_fiber_sensitivity_share": 0.02270562518888973,
+      "top_tracts": [
+        {
+          "tract_name": "T_CC6_comm",
+          "selected_fibers": 45,
+          "eligible_fibers": 1287,
+          "selected_abs_sensitivity": 0.002995090708976032,
+          "selection_fraction": 0.03496503496503497
+        }
+      ]
+    },
+    {
+      "subject": "P070",
+      "label": 1,
+      "region": "Left",
+      "percentile": 99.0,
+      "sigma": 6.0,
+      "threshold": 0.0002982061413041923,
+      "all_components": 2,
+      "selected_display_pixels": 282,
+      "selected_occupied_pixels": 150,
+      "selected_fibers": 213,
+      "eligible_fibers": 32616,
+      "fiber_fraction": 0.006530537159676233,
+      "retained_original_abs_fiber_sensitivity_share": 0.021576197854062173,
+      "top_tracts": [
+        {
+          "tract_name": "T_Sup_left",
+          "selected_fibers": 69,
+          "eligible_fibers": 14916,
+          "selected_abs_sensitivity": 0.02591309780303784,
+          "selection_fraction": 0.004625905068382945
+        },
+        {
+          "tract_name": "T_MdLF_left",
+          "selected_fibers": 55,
+          "eligible_fibers": 1063,
+          "selected_abs_sensitivity": 0.0176878249138239,
+          "selection_fraction": 0.05174035747883349
+        },
+        {
+          "tract_name": "T_PLIC_left",
+          "selected_fibers": 41,
+          "eligible_fibers": 172,
+          "selected_abs_sensitivity": 0.01420008869981351,
+          "selection_fraction": 0.23837209302325582
+        },
+        {
+          "tract_name": "T_TP_left",
+          "selected_fibers": 23,
+          "eligible_fibers": 662,
+          "selected_abs_sensitivity": 0.006781294227791093,
+          "selection_fraction": 0.03474320241691843
+        },
+        {
+          "tract_name": "T_CR-P_left",
+          "selected_fibers": 8,
+          "eligible_fibers": 137,
+          "selected_abs_sensitivity": 0.0026659193215894123,
+          "selection_fraction": 0.058394160583941604
+        }
+      ]
+    },
+    {
+      "subject": "P070",
+      "label": 1,
+      "region": "Right",
+      "percentile": 99.0,
+      "sigma": 6.0,
+      "threshold": 0.0005026357257734217,
+      "all_components": 1,
+      "selected_display_pixels": 426,
+      "selected_occupied_pixels": 191,
+      "selected_fibers": 309,
+      "eligible_fibers": 39124,
+      "fiber_fraction": 0.007897965443206216,
+      "retained_original_abs_fiber_sensitivity_share": 0.03318678161111922,
+      "top_tracts": [
+        {
+          "tract_name": "T_Sup_right",
+          "selected_fibers": 113,
+          "eligible_fibers": 19410,
+          "selected_abs_sensitivity": 0.07347093508093311,
+          "selection_fraction": 0.005821741370427615
+        },
+        {
+          "tract_name": "T_AF_right",
+          "selected_fibers": 48,
+          "eligible_fibers": 259,
+          "selected_abs_sensitivity": 0.029540743547861684,
+          "selection_fraction": 0.18532818532818532
+        },
+        {
+          "tract_name": "T_MdLF_right",
+          "selected_fibers": 45,
+          "eligible_fibers": 1381,
+          "selected_abs_sensitivity": 0.02510409380768718,
+          "selection_fraction": 0.03258508327299059
+        },
+        {
+          "tract_name": "T_CST_right",
+          "selected_fibers": 25,
+          "eligible_fibers": 251,
+          "selected_abs_sensitivity": 0.018910140794317784,
+          "selection_fraction": 0.099601593625498
+        },
+        {
+          "tract_name": "T_PLIC_right",
+          "selected_fibers": 19,
+          "eligible_fibers": 137,
+          "selected_abs_sensitivity": 0.014338853080112528,
+          "selection_fraction": 0.1386861313868613
+        }
+      ]
+    }
+  ],
+  "original_magnitude_reconstruction_exact": true,
+  "rotation_inverse_exact": true,
+  "rotated_pixel_to_original_fiber_correspondence_exact": true,
+  "exported_all_vertices_and_point_order_exact": true
+}

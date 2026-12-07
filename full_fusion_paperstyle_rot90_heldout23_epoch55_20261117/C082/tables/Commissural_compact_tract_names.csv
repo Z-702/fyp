@@ -1,0 +1,9 @@
+tract_name,selected_fibers,eligible_fibers,selected_abs_sensitivity,selection_fraction
+T_CC4_comm,46,1107,0.15834827805044635,0.04155374887082204
+T_CC6_comm,13,1991,0.03226509252212754,0.0065293822199899544
+T_CC5_comm,5,1025,0.014706351047553239,0.004878048780487805
+T_CC1_comm,0,156,0.0,0.0
+T_CC2_comm,0,2766,0.0,0.0
+T_CC3_comm,0,1083,0.0,0.0
+T_CC7_comm,0,568,0.0,0.0
+T_MCP_comm,0,579,0.0,0.0

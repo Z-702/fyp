@@ -1,0 +1,17 @@
+# Credentials and local machine state
+wzx*
+.env
+.env.*
+*.pem
+*.key
+.ssh/
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+
+# Geometry files and export archives
+*.[vV][tT][kK]
+*.[vV][tT][pP]
+*.zip

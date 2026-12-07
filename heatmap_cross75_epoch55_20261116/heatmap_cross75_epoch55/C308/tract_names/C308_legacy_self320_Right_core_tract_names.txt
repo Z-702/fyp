@@ -1,0 +1,8 @@
+C308 legacy_self320 Right: 627 selected / 44955 eligible; not causal pathology evidence
+T_Sup_right	selected=362	eligible=25679	fraction=0.014097
+T_TP_right	selected=115	eligible=910	fraction=0.126374
+T_MdLF_right	selected=98	eligible=885	fraction=0.110734
+T_PLIC_right	selected=40	eligible=266	fraction=0.150376
+T_CB_right	selected=8	eligible=864	fraction=0.009259
+T_SP_right	selected=2	eligible=53	fraction=0.037736
+T_SLF-I_right	selected=2	eligible=104	fraction=0.019231

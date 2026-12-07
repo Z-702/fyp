@@ -1,0 +1,2 @@
+P141 cross_incoming Left: 81 selected / 32477 eligible; not causal pathology evidence
+T_UF_left	selected=81	eligible=708	fraction=0.114407

@@ -1,0 +1,39 @@
+{
+  "code": "/data05/learn2reg/tanjiaxue/fyp/all_da_full100_v1_20261111_144955",
+  "result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_all_da_full100_v1_20261111_144955",
+  "logs": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_all_da_full100_v1_20261111_144955",
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/all_da_full100_v1_20261111_144955/manifest.json",
+  "name": "ALS_all_da_full100_v1_20261111_144955",
+  "gpu": 7,
+  "epochs_per_fold": 200,
+  "folds": 5,
+  "seed": 0,
+  "effective_batch_size": 20,
+  "micro_batch_size": 10,
+  "threshold": 0.5,
+  "training_views": [
+    "da-full",
+    "da-00001",
+    "da-00002",
+    "da-00003",
+    "da-00004",
+    "da-00005",
+    "da-00006",
+    "da-00007",
+    "da-00008",
+    "da-00009",
+    "da-00010"
+  ],
+  "validation_views": [
+    "da-full"
+  ],
+  "sampling": "Random shuffle, all pairs included once per epoch, final partial batch retained",
+  "updates_per_epoch": [
+    98,
+    98,
+    98,
+    99,
+    99
+  ],
+  "configuration_note": "Isolated YAML TRAIN_DA_VIEWS / VAL_DA_VIEWS fields; old shared DATA_AUG_NUM alone cannot express this split"
+}

@@ -1,0 +1,847 @@
+{
+  "status": "completed",
+  "folds": [
+    {
+      "fold": 0,
+      "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_0/training/fold_0/best.pyth",
+      "legacy_selected_epoch": 50,
+      "old": {
+        "accuracy": 0.6956521739130435,
+        "f1_als": 0.46153846153846156,
+        "roc_auc": 0.7423076923076923,
+        "validation_nll": 0.6348118782043457
+      },
+      "fixed": {
+        "n": 23,
+        "accuracy": 0.6956521739130435,
+        "f1_als": 0.46153846153846156,
+        "roc_auc": 0.7230769230769231,
+        "recall_als": 0.3,
+        "specificity": 1.0,
+        "confusion_matrix": [
+          [
+            13,
+            0
+          ],
+          [
+            7,
+            3
+          ]
+        ],
+        "validation_nll": 1.042157625860494,
+        "validation_cross_entropy": 1.042157625860494,
+        "fusion_protocol": "mean_logits_then_single_softmax",
+        "regional": {
+          "commissural": {
+            "n": 23,
+            "accuracy": 0.6956521739130435,
+            "f1_als": 0.46153846153846156,
+            "roc_auc": 0.7230769230769231,
+            "recall_als": 0.3,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                13,
+                0
+              ],
+              [
+                7,
+                3
+              ]
+            ]
+          },
+          "left": {
+            "n": 23,
+            "accuracy": 0.5652173913043478,
+            "f1_als": 0.0,
+            "roc_auc": 0.7384615384615385,
+            "recall_als": 0.0,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                13,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          },
+          "right": {
+            "n": 23,
+            "accuracy": 0.43478260869565216,
+            "f1_als": 0.6060606060606061,
+            "roc_auc": 0.7615384615384615,
+            "recall_als": 1.0,
+            "specificity": 0.0,
+            "confusion_matrix": [
+              [
+                0,
+                13
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          }
+        },
+        "fold": 0,
+        "legacy_selected_epoch": 50,
+        "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_0/training/fold_0/best.pyth"
+      },
+      "legacy_probability_max_error": 5.960464477539063e-08
+    },
+    {
+      "fold": 1,
+      "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_1/training/fold_1/best.pyth",
+      "legacy_selected_epoch": 50,
+      "old": {
+        "accuracy": 0.6956521739130435,
+        "f1_als": 0.631578947368421,
+        "roc_auc": 0.6590909090909091,
+        "validation_nll": 0.6305130124092102
+      },
+      "fixed": {
+        "n": 23,
+        "accuracy": 0.6956521739130435,
+        "f1_als": 0.631578947368421,
+        "roc_auc": 0.6818181818181818,
+        "recall_als": 0.5454545454545454,
+        "specificity": 0.8333333333333334,
+        "confusion_matrix": [
+          [
+            10,
+            2
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "validation_nll": 1.0360309533450915,
+        "validation_cross_entropy": 1.0360309533450915,
+        "fusion_protocol": "mean_logits_then_single_softmax",
+        "regional": {
+          "commissural": {
+            "n": 23,
+            "accuracy": 0.6956521739130435,
+            "f1_als": 0.631578947368421,
+            "roc_auc": 0.6893939393939393,
+            "recall_als": 0.5454545454545454,
+            "specificity": 0.8333333333333334,
+            "confusion_matrix": [
+              [
+                10,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          },
+          "left": {
+            "n": 23,
+            "accuracy": 0.5217391304347826,
+            "f1_als": 0.0,
+            "roc_auc": 0.3787878787878788,
+            "recall_als": 0.0,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                12,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ]
+          },
+          "right": {
+            "n": 23,
+            "accuracy": 0.5217391304347826,
+            "f1_als": 0.0,
+            "roc_auc": 0.5984848484848484,
+            "recall_als": 0.0,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                12,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ]
+          }
+        },
+        "fold": 1,
+        "legacy_selected_epoch": 50,
+        "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_1/training/fold_1/best.pyth"
+      },
+      "legacy_probability_max_error": 5.960464477539063e-08
+    },
+    {
+      "fold": 2,
+      "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_2/training/fold_2/best.pyth",
+      "legacy_selected_epoch": 110,
+      "old": {
+        "accuracy": 0.8260869565217391,
+        "f1_als": 0.8333333333333334,
+        "roc_auc": 0.8106060606060606,
+        "validation_nll": 0.5351861715316772
+      },
+      "fixed": {
+        "n": 23,
+        "accuracy": 0.8260869565217391,
+        "f1_als": 0.8333333333333334,
+        "roc_auc": 0.8863636363636362,
+        "recall_als": 0.9090909090909091,
+        "specificity": 0.75,
+        "confusion_matrix": [
+          [
+            9,
+            3
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "validation_nll": 0.6572610543959815,
+        "validation_cross_entropy": 0.6572610543959815,
+        "fusion_protocol": "mean_logits_then_single_softmax",
+        "regional": {
+          "commissural": {
+            "n": 23,
+            "accuracy": 0.8260869565217391,
+            "f1_als": 0.8333333333333334,
+            "roc_auc": 0.8863636363636362,
+            "recall_als": 0.9090909090909091,
+            "specificity": 0.75,
+            "confusion_matrix": [
+              [
+                9,
+                3
+              ],
+              [
+                1,
+                10
+              ]
+            ]
+          },
+          "left": {
+            "n": 23,
+            "accuracy": 0.5217391304347826,
+            "f1_als": 0.0,
+            "roc_auc": 0.6363636363636365,
+            "recall_als": 0.0,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                12,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ]
+          },
+          "right": {
+            "n": 23,
+            "accuracy": 0.4782608695652174,
+            "f1_als": 0.6470588235294118,
+            "roc_auc": 0.7575757575757577,
+            "recall_als": 1.0,
+            "specificity": 0.0,
+            "confusion_matrix": [
+              [
+                0,
+                12
+              ],
+              [
+                0,
+                11
+              ]
+            ]
+          }
+        },
+        "fold": 2,
+        "legacy_selected_epoch": 110,
+        "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_2/training/fold_2/best.pyth"
+      },
+      "legacy_probability_max_error": 5.960464477539063e-08
+    },
+    {
+      "fold": 3,
+      "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_3/training/fold_3/best.pyth",
+      "legacy_selected_epoch": 10,
+      "old": {
+        "accuracy": 0.6363636363636364,
+        "f1_als": 0.5,
+        "roc_auc": 0.6166666666666667,
+        "validation_nll": 0.6988434195518494
+      },
+      "fixed": {
+        "n": 22,
+        "accuracy": 0.6363636363636364,
+        "f1_als": 0.5,
+        "roc_auc": 0.6416666666666667,
+        "recall_als": 0.4,
+        "specificity": 0.8333333333333334,
+        "confusion_matrix": [
+          [
+            10,
+            2
+          ],
+          [
+            6,
+            4
+          ]
+        ],
+        "validation_nll": 0.7659968015822497,
+        "validation_cross_entropy": 0.7659968015822497,
+        "fusion_protocol": "mean_logits_then_single_softmax",
+        "regional": {
+          "commissural": {
+            "n": 22,
+            "accuracy": 0.5909090909090909,
+            "f1_als": 0.4,
+            "roc_auc": 0.625,
+            "recall_als": 0.3,
+            "specificity": 0.8333333333333334,
+            "confusion_matrix": [
+              [
+                10,
+                2
+              ],
+              [
+                7,
+                3
+              ]
+            ]
+          },
+          "left": {
+            "n": 22,
+            "accuracy": 0.45454545454545453,
+            "f1_als": 0.625,
+            "roc_auc": 0.55,
+            "recall_als": 1.0,
+            "specificity": 0.0,
+            "confusion_matrix": [
+              [
+                0,
+                12
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "right": {
+            "n": 22,
+            "accuracy": 0.45454545454545453,
+            "f1_als": 0.625,
+            "roc_auc": 0.575,
+            "recall_als": 1.0,
+            "specificity": 0.0,
+            "confusion_matrix": [
+              [
+                0,
+                12
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          }
+        },
+        "fold": 3,
+        "legacy_selected_epoch": 10,
+        "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_3/training/fold_3/best.pyth"
+      },
+      "legacy_probability_max_error": 5.960464477539063e-08
+    },
+    {
+      "fold": 4,
+      "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_4/training/fold_4/best.pyth",
+      "legacy_selected_epoch": 55,
+      "old": {
+        "accuracy": 0.7272727272727273,
+        "f1_als": 0.625,
+        "roc_auc": 0.7166666666666667,
+        "validation_nll": 0.6084389686584473
+      },
+      "fixed": {
+        "n": 22,
+        "accuracy": 0.7272727272727273,
+        "f1_als": 0.625,
+        "roc_auc": 0.6833333333333333,
+        "recall_als": 0.5,
+        "specificity": 0.9166666666666666,
+        "confusion_matrix": [
+          [
+            11,
+            1
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "validation_nll": 0.9412365278059786,
+        "validation_cross_entropy": 0.9412365278059786,
+        "fusion_protocol": "mean_logits_then_single_softmax",
+        "regional": {
+          "commissural": {
+            "n": 22,
+            "accuracy": 0.7272727272727273,
+            "f1_als": 0.625,
+            "roc_auc": 0.6833333333333333,
+            "recall_als": 0.5,
+            "specificity": 0.9166666666666666,
+            "confusion_matrix": [
+              [
+                11,
+                1
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "left": {
+            "n": 22,
+            "accuracy": 0.5454545454545454,
+            "f1_als": 0.0,
+            "roc_auc": 0.7666666666666666,
+            "recall_als": 0.0,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                12,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          },
+          "right": {
+            "n": 22,
+            "accuracy": 0.45454545454545453,
+            "f1_als": 0.625,
+            "roc_auc": 0.8083333333333333,
+            "recall_als": 1.0,
+            "specificity": 0.0,
+            "confusion_matrix": [
+              [
+                0,
+                12
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          }
+        },
+        "fold": 4,
+        "legacy_selected_epoch": 55,
+        "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_4/training/fold_4/best.pyth"
+      },
+      "legacy_probability_max_error": 5.960464477539063e-08
+    },
+    {
+      "fold": 5,
+      "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_5/training/fold_5/best.pyth",
+      "legacy_selected_epoch": 70,
+      "old": {
+        "accuracy": 0.6818181818181818,
+        "f1_als": 0.5882352941176471,
+        "roc_auc": 0.5916666666666667,
+        "validation_nll": 0.6425198912620544
+      },
+      "fixed": {
+        "n": 22,
+        "accuracy": 0.6818181818181818,
+        "f1_als": 0.5882352941176471,
+        "roc_auc": 0.5666666666666667,
+        "recall_als": 0.5,
+        "specificity": 0.8333333333333334,
+        "confusion_matrix": [
+          [
+            10,
+            2
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "validation_nll": 1.1093602835793386,
+        "validation_cross_entropy": 1.1093602835793386,
+        "fusion_protocol": "mean_logits_then_single_softmax",
+        "regional": {
+          "commissural": {
+            "n": 22,
+            "accuracy": 0.6818181818181818,
+            "f1_als": 0.5882352941176471,
+            "roc_auc": 0.5666666666666667,
+            "recall_als": 0.5,
+            "specificity": 0.8333333333333334,
+            "confusion_matrix": [
+              [
+                10,
+                2
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "left": {
+            "n": 22,
+            "accuracy": 0.5454545454545454,
+            "f1_als": 0.0,
+            "roc_auc": 0.6583333333333333,
+            "recall_als": 0.0,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                12,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          },
+          "right": {
+            "n": 22,
+            "accuracy": 0.45454545454545453,
+            "f1_als": 0.625,
+            "roc_auc": 0.7041666666666666,
+            "recall_als": 1.0,
+            "specificity": 0.0,
+            "confusion_matrix": [
+              [
+                0,
+                12
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          }
+        },
+        "fold": 5,
+        "legacy_selected_epoch": 70,
+        "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_5/training/fold_5/best.pyth"
+      },
+      "legacy_probability_max_error": 5.960464477539063e-08
+    },
+    {
+      "fold": 6,
+      "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_6/training/fold_6/best.pyth",
+      "legacy_selected_epoch": 115,
+      "old": {
+        "accuracy": 0.7272727272727273,
+        "f1_als": 0.7,
+        "roc_auc": 0.7333333333333334,
+        "validation_nll": 0.600125253200531
+      },
+      "fixed": {
+        "n": 22,
+        "accuracy": 0.7272727272727273,
+        "f1_als": 0.7,
+        "roc_auc": 0.7416666666666667,
+        "recall_als": 0.7,
+        "specificity": 0.75,
+        "confusion_matrix": [
+          [
+            9,
+            3
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "validation_nll": 0.8024579774249684,
+        "validation_cross_entropy": 0.8024579774249684,
+        "fusion_protocol": "mean_logits_then_single_softmax",
+        "regional": {
+          "commissural": {
+            "n": 22,
+            "accuracy": 0.7272727272727273,
+            "f1_als": 0.7,
+            "roc_auc": 0.7416666666666667,
+            "recall_als": 0.7,
+            "specificity": 0.75,
+            "confusion_matrix": [
+              [
+                9,
+                3
+              ],
+              [
+                3,
+                7
+              ]
+            ]
+          },
+          "left": {
+            "n": 22,
+            "accuracy": 0.5909090909090909,
+            "f1_als": 0.18181818181818182,
+            "roc_auc": 0.65,
+            "recall_als": 0.1,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                12,
+                0
+              ],
+              [
+                9,
+                1
+              ]
+            ]
+          },
+          "right": {
+            "n": 22,
+            "accuracy": 0.6363636363636364,
+            "f1_als": 0.6,
+            "roc_auc": 0.6499999999999999,
+            "recall_als": 0.6,
+            "specificity": 0.6666666666666666,
+            "confusion_matrix": [
+              [
+                8,
+                4
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          }
+        },
+        "fold": 6,
+        "legacy_selected_epoch": 115,
+        "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_6/training/fold_6/best.pyth"
+      },
+      "legacy_probability_max_error": 5.960464477539063e-08
+    },
+    {
+      "fold": 7,
+      "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_7/training/fold_7/best.pyth",
+      "legacy_selected_epoch": 15,
+      "old": {
+        "accuracy": 0.6818181818181818,
+        "f1_als": 0.6956521739130435,
+        "roc_auc": 0.7333333333333333,
+        "validation_nll": 0.6716910004615784
+      },
+      "fixed": {
+        "n": 22,
+        "accuracy": 0.6818181818181818,
+        "f1_als": 0.6956521739130435,
+        "roc_auc": 0.6666666666666667,
+        "recall_als": 0.8,
+        "specificity": 0.5833333333333334,
+        "confusion_matrix": [
+          [
+            7,
+            5
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        "validation_nll": 0.9971160333264958,
+        "validation_cross_entropy": 0.9971160333264958,
+        "fusion_protocol": "mean_logits_then_single_softmax",
+        "regional": {
+          "commissural": {
+            "n": 22,
+            "accuracy": 0.6363636363636364,
+            "f1_als": 0.6363636363636364,
+            "roc_auc": 0.6666666666666667,
+            "recall_als": 0.7,
+            "specificity": 0.5833333333333334,
+            "confusion_matrix": [
+              [
+                7,
+                5
+              ],
+              [
+                3,
+                7
+              ]
+            ]
+          },
+          "left": {
+            "n": 22,
+            "accuracy": 0.45454545454545453,
+            "f1_als": 0.625,
+            "roc_auc": 0.7083333333333334,
+            "recall_als": 1.0,
+            "specificity": 0.0,
+            "confusion_matrix": [
+              [
+                0,
+                12
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "right": {
+            "n": 22,
+            "accuracy": 0.45454545454545453,
+            "f1_als": 0.625,
+            "roc_auc": 0.8083333333333333,
+            "recall_als": 1.0,
+            "specificity": 0.0,
+            "confusion_matrix": [
+              [
+                0,
+                12
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          }
+        },
+        "fold": 7,
+        "legacy_selected_epoch": 15,
+        "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_7/training/fold_7/best.pyth"
+      },
+      "legacy_probability_max_error": 5.960464477539063e-08
+    },
+    {
+      "fold": 8,
+      "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_8/training/fold_8/best.pyth",
+      "legacy_selected_epoch": 15,
+      "old": {
+        "accuracy": 0.5,
+        "f1_als": 0.0,
+        "roc_auc": 0.5166666666666666,
+        "validation_nll": 0.8987520337104797
+      },
+      "fixed": {
+        "n": 22,
+        "accuracy": 0.5,
+        "f1_als": 0.0,
+        "roc_auc": 0.2833333333333333,
+        "recall_als": 0.0,
+        "specificity": 0.9166666666666666,
+        "confusion_matrix": [
+          [
+            11,
+            1
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "validation_nll": 1.9979035798460245,
+        "validation_cross_entropy": 1.9979035798460245,
+        "fusion_protocol": "mean_logits_then_single_softmax",
+        "regional": {
+          "commissural": {
+            "n": 22,
+            "accuracy": 0.45454545454545453,
+            "f1_als": 0.0,
+            "roc_auc": 0.275,
+            "recall_als": 0.0,
+            "specificity": 0.8333333333333334,
+            "confusion_matrix": [
+              [
+                10,
+                2
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          },
+          "left": {
+            "n": 22,
+            "accuracy": 0.5454545454545454,
+            "f1_als": 0.0,
+            "roc_auc": 0.6416666666666667,
+            "recall_als": 0.0,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                12,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          },
+          "right": {
+            "n": 22,
+            "accuracy": 0.5454545454545454,
+            "f1_als": 0.0,
+            "roc_auc": 0.5916666666666667,
+            "recall_als": 0.0,
+            "specificity": 1.0,
+            "confusion_matrix": [
+              [
+                12,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          }
+        },
+        "fold": 8,
+        "legacy_selected_epoch": 15,
+        "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/results/mixup025/fold_8/training/fold_8/best.pyth"
+      },
+      "legacy_probability_max_error": 1.4901161193847656e-08
+    }
+  ],
+  "completed_folds": 9,
+  "selection_note": "Same legacy-selected checkpoint per fold; no reselection or training.",
+  "old_mean": {
+    "accuracy": 0.6857707509881423,
+    "f1_als": 0.559482023363434,
+    "roc_auc": 0.680037555037555,
+    "validation_nll": 0.6578757365544637
+  },
+  "fixed_mean": {
+    "accuracy": 0.6857707509881423,
+    "f1_als": 0.559482023363434,
+    "roc_auc": 0.6527324527324527,
+    "validation_nll": 1.0388356485740693
+  }
+}

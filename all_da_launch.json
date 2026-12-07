@@ -1,0 +1,41 @@
+{
+  "pid": 1966153,
+  "gpu": 7,
+  "started": "2026-11-11T14:54:13.343424+08:00",
+  "args": [
+    "nohup",
+    "/data05/learn2reg/tanjiaxue/mvit/.venv/bin/python",
+    "-u",
+    "/data05/learn2reg/tanjiaxue/fyp/all_da_full100_v1_20261111_144955/train.py",
+    "--manifest",
+    "/data05/learn2reg/tanjiaxue/fyp/all_da_full100_v1_20261111_144955/manifest.json",
+    "--mode",
+    "full_patch"
+  ],
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/all_da_full100_v1_20261111_144955/manifest.json",
+  "yaml": "/data05/learn2reg/tanjiaxue/fyp/all_da_full100_v1_20261111_144955/config.yaml",
+  "log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_all_da_full100_v1_20261111_144955/training.nohup.log",
+  "results": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_all_da_full100_v1_20261111_144955/full_patch",
+  "training_views": [
+    "da-full",
+    "da-00001",
+    "da-00002",
+    "da-00003",
+    "da-00004",
+    "da-00005",
+    "da-00006",
+    "da-00007",
+    "da-00008",
+    "da-00009",
+    "da-00010"
+  ],
+  "validation_views": [
+    "da-full"
+  ],
+  "sampling": "random, every subject-view pair visited once per epoch",
+  "epochs_per_fold": 200,
+  "folds": 5,
+  "threshold": 0.5,
+  "cpu_preflight": "passed",
+  "gpu_preflight": "passed:3 effective batch20 updates and complete single-view validation"
+}

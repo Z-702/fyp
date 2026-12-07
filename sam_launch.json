@@ -1,0 +1,31 @@
+{
+  "pid": 3988195,
+  "status": "running",
+  "gpu": 0,
+  "started": "2026-11-12T19:18:05.882447+08:00",
+  "args": [
+    "nohup",
+    "/data05/learn2reg/tanjiaxue/mvit/.venv/bin/python",
+    "-u",
+    "/data05/learn2reg/tanjiaxue/fyp/da_sam_v1_20261112_191226/dispatch.py"
+  ],
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/da_sam_v1_20261112_191226/manifest.json",
+  "dispatcher_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_da_sam_v1_20261112_191226/dispatcher.nohup.log",
+  "log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_da_sam_v1_20261112_191226/training.nohup.log",
+  "results": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_da_sam_v1_20261112_191226/sam",
+  "comparison": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_da_sam_v1_20261112_191226/comparison.json",
+  "rho": 0.05,
+  "folds": [
+    0,
+    1
+  ],
+  "max_updates_per_fold": 1600,
+  "reference_accuracy": 0.7111111111111111,
+  "reference_f1": 0.6916712630998345,
+  "reference_auc": 0.7211587301587301,
+  "required_free_mib": 16000,
+  "gpu_wait_limit_hours": 12,
+  "cpu_preflight": "passed",
+  "gpu_preflight": "passed on GPU0,4updates incl partial batch/exact restore/single-view validation",
+  "runner_pid": 3989507
+}

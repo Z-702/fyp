@@ -1,0 +1,15 @@
+C027 self_final Right: 544 selected / 44029 eligible; not causal pathology evidence
+T_SLF-II_right	selected=161	eligible=1212	fraction=0.132838
+T_SLF-III_right	selected=81	eligible=376	fraction=0.215426
+T_TF_right	selected=71	eligible=2116	fraction=0.033554
+T_AF_right	selected=63	eligible=462	fraction=0.136364
+T_Sup_right	selected=39	eligible=21009	fraction=0.001856
+T_CST_right	selected=33	eligible=546	fraction=0.060440
+T_TP_right	selected=29	eligible=549	fraction=0.052823
+T_MdLF_right	selected=29	eligible=718	fraction=0.040390
+T_CR-F_right	selected=21	eligible=778	fraction=0.026992
+T_SLF-I_right	selected=8	eligible=1060	fraction=0.007547
+T_CB_right	selected=5	eligible=1116	fraction=0.004480
+T_PLIC_right	selected=2	eligible=159	fraction=0.012579
+T_EC_right	selected=1	eligible=38	fraction=0.026316
+T_SF_right	selected=1	eligible=1062	fraction=0.000942

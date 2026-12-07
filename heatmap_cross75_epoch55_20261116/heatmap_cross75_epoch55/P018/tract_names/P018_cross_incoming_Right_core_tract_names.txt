@@ -1,0 +1,2 @@
+P018 cross_incoming Right: 528 selected / 41999 eligible; not causal pathology evidence
+T_CBLM_right	selected=528	eligible=8446	fraction=0.062515

@@ -1,0 +1,9 @@
+C308 self_final Right: 86 selected / 44955 eligible; not causal pathology evidence
+T_TF_right	selected=33	eligible=3311	fraction=0.009967
+T_CR-F_right	selected=27	eligible=792	fraction=0.034091
+T_Sup_right	selected=13	eligible=25679	fraction=0.000506
+T_TP_right	selected=7	eligible=910	fraction=0.007692
+T_EmC_right	selected=3	eligible=35	fraction=0.085714
+T_SLF-III_right	selected=1	eligible=33	fraction=0.030303
+T_CST_right	selected=1	eligible=288	fraction=0.003472
+T_CB_right	selected=1	eligible=864	fraction=0.001157

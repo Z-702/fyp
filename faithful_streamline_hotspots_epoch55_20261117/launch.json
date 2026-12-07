@@ -1,0 +1,8 @@
+{
+  "pid": 758337,
+  "output": "/data05/learn2reg/tanjiaxue/fyp/analysis/faithful_streamline_hotspots_epoch55_20261117",
+  "log": "/data05/learn2reg/tanjiaxue/fyp/analysis/faithful_streamline_hotspots_epoch55_20261117/nohup.log",
+  "gpu": 2,
+  "started": "2026-11-17T15:10:27.009490",
+  "analysis_only": true
+}

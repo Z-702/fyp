@@ -1,0 +1,37 @@
+{
+  "status": "completed",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "n_subjects": 23,
+  "n_als": 10,
+  "n_hc": 13,
+  "baseline": {
+    "accuracy": 0.8260869565217391,
+    "f1_als": 0.8,
+    "roc_auc": 0.7769230769230769,
+    "recall_als": 0.8,
+    "specificity": 0.8461538461538461,
+    "balanced_accuracy": 0.823076923076923,
+    "confusion_matrix": [
+      [
+        11,
+        2
+      ],
+      [
+        2,
+        8
+      ]
+    ]
+  },
+  "subject_selection": "All held-out fold0 subjects; no training subjects.",
+  "real_group_deletions": 115,
+  "random_group_deletions": 1150,
+  "finite_single_deletions": 276,
+  "input_reconstruction_exact_all23": true,
+  "input_tensors_exact_all23": true,
+  "vtks_readback_passed": true,
+  "slicer_gui_tested": false,
+  "project_notebook": "/data05/learn2reg/tanjiaxue/TractoMFormer/TractoFormer-MVIT-main/evaluation_CST_CC4_ALS_HC_epoch55_20261117.ipynb",
+  "script_sha256": "bbd2e3b67531eedb2aeaed9221f15b68f7462efcf7b7997f24f093e663c18f77",
+  "vtk_files": 20,
+  "vtp_files": 20
+}

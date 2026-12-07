@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "n_subjects": 23,
+  "n_als": 10,
+  "n_hc": 13,
+  "baseline": {
+    "accuracy": 0.8260869565217391,
+    "f1_als": 0.8,
+    "roc_auc": 0.7769230769230769
+  },
+  "input_reconstruction_exact_all23": true,
+  "input_tensors_exact_all23": true,
+  "max_route_relative_l2_error": 2.025324190422747e-06,
+  "whole_tract_deletions": 1334,
+  "subset_deletions": 46,
+  "matched_random_subset_deletions": 230,
+  "single_fiber_deletions": 138,
+  "vtk_files": 39,
+  "vtp_files": 39,
+  "vtk_readback_passed": true,
+  "slicer_gui_tested": false,
+  "project_notebook": "/data05/learn2reg/tanjiaxue/TractoMFormer/TractoFormer-MVIT-main/evaluation_full_fusion_attribution_epoch55_20261117.ipynb",
+  "script_sha256": "3ed404e2f305b890b3c5b1f70ccde2ac5582e2f65085188409bf904d12e8c4b2",
+  "not_attention_rollout": true,
+  "not_integrated_gradients": true
+}

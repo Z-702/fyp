@@ -1,0 +1,960 @@
+{
+  "subject": "P018",
+  "label": 1,
+  "partition": "held_out_fold0",
+  "expected_probability": 0.6461604833602905,
+  "probability_als": 0.6461604237556458,
+  "prediction": 1,
+  "original_fibers": 115717,
+  "input75_fibers": 86812,
+  "density_mapping_exact": true,
+  "vtk_roundtrip_passed": true,
+  "native_coordinates": "RAS, atlas-registered mm",
+  "legacy_geometric_midline_x": 4.809453964233398,
+  "selection_parameters": [
+    {
+      "method": "legacy_self320",
+      "region": "Commissural",
+      "percentile": 93.0,
+      "threshold": 0.05977380666881799,
+      "core_pixels": 304,
+      "raw_pixels": 421
+    },
+    {
+      "method": "legacy_self320",
+      "region": "Left",
+      "percentile": 97.5,
+      "threshold": 0.03890238068997859,
+      "core_pixels": 153,
+      "raw_pixels": 443
+    },
+    {
+      "method": "legacy_self320",
+      "region": "Right",
+      "percentile": 97.5,
+      "threshold": 0.031225589197128964,
+      "core_pixels": 101,
+      "raw_pixels": 509
+    },
+    {
+      "method": "self_final",
+      "region": "Commissural",
+      "percentile": 93.0,
+      "threshold": 0.008761741407215595,
+      "core_pixels": 83,
+      "raw_pixels": 421
+    },
+    {
+      "method": "self_final",
+      "region": "Left",
+      "percentile": 97.5,
+      "threshold": 0.12940968908369532,
+      "core_pixels": 296,
+      "raw_pixels": 443
+    },
+    {
+      "method": "self_final",
+      "region": "Right",
+      "percentile": 97.5,
+      "threshold": 0.1305007439106702,
+      "core_pixels": 325,
+      "raw_pixels": 509
+    },
+    {
+      "method": "cross_incoming",
+      "region": "Commissural",
+      "percentile": 93.0,
+      "threshold": 0.02369617126882076,
+      "core_pixels": 185,
+      "raw_pixels": 421
+    },
+    {
+      "method": "cross_incoming",
+      "region": "Left",
+      "percentile": 97.5,
+      "threshold": 0.010365340462885796,
+      "core_pixels": 73,
+      "raw_pixels": 443
+    },
+    {
+      "method": "cross_incoming",
+      "region": "Right",
+      "percentile": 97.5,
+      "threshold": 0.03621316198259592,
+      "core_pixels": 171,
+      "raw_pixels": 509
+    },
+    {
+      "method": "fullmodel_gradxinput",
+      "region": "Commissural",
+      "percentile": 93.0,
+      "threshold": 0.14810638159513473,
+      "core_pixels": 47,
+      "raw_pixels": 421
+    },
+    {
+      "method": "fullmodel_gradxinput",
+      "region": "Left",
+      "percentile": 97.5,
+      "threshold": 0.20832562744617453,
+      "core_pixels": 0,
+      "raw_pixels": 443
+    },
+    {
+      "method": "fullmodel_gradxinput",
+      "region": "Right",
+      "percentile": 97.5,
+      "threshold": 0.14434655867516988,
+      "core_pixels": 124,
+      "raw_pixels": 509
+    }
+  ],
+  "selected_tracts": [
+    {
+      "method": "legacy_self320",
+      "region": "Commissural",
+      "selected": 785,
+      "geometry_filtered": 683,
+      "raw_percentile_selected": 961,
+      "eligible": 10243,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Commissural",
+          "tract_id": 9,
+          "tract_name": "T_CC4_comm",
+          "selected_streamlines": 562,
+          "eligible_streamlines": 1047,
+          "selection_fraction": 0.5367717287488061,
+          "mean_score_eligible": 0.07483276191029714,
+          "mean_score_selected": 0.10286782723039495
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Commissural",
+          "tract_id": 8,
+          "tract_name": "T_CC3_comm",
+          "selected_streamlines": 221,
+          "eligible_streamlines": 1378,
+          "selection_fraction": 0.16037735849056603,
+          "mean_score_eligible": 0.025820404045513154,
+          "mean_score_selected": 0.08930430723126657
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Commissural",
+          "tract_id": 10,
+          "tract_name": "T_CC5_comm",
+          "selected_streamlines": 2,
+          "eligible_streamlines": 1164,
+          "selection_fraction": 0.001718213058419244,
+          "mean_score_eligible": 0.014140349603428096,
+          "mean_score_selected": 0.09770577773451805
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Commissural",
+          "tract_id": 6,
+          "tract_name": "T_CC1_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 126,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.000765177381863973,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Commissural",
+          "tract_id": 7,
+          "tract_name": "T_CC2_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 2756,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.008862551894117594,
+          "mean_score_selected": 0.0
+        }
+      ]
+    },
+    {
+      "method": "legacy_self320",
+      "region": "Left",
+      "selected": 394,
+      "geometry_filtered": 389,
+      "raw_percentile_selected": 925,
+      "eligible": 34570,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Left",
+          "tract_id": 32,
+          "tract_name": "T_MdLF_left",
+          "selected_streamlines": 138,
+          "eligible_streamlines": 1653,
+          "selection_fraction": 0.08348457350272233,
+          "mean_score_eligible": 0.01762566073444524,
+          "mean_score_selected": 0.053146090601449425
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Left",
+          "tract_id": 27,
+          "tract_name": "T_ILF_left",
+          "selected_streamlines": 138,
+          "eligible_streamlines": 2082,
+          "selection_fraction": 0.06628242074927954,
+          "mean_score_eligible": 0.01553757340490592,
+          "mean_score_selected": 0.054092672181086265
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Left",
+          "tract_id": 17,
+          "tract_name": "T_CR-P_left",
+          "selected_streamlines": 49,
+          "eligible_streamlines": 152,
+          "selection_fraction": 0.3223684210526316,
+          "mean_score_eligible": 0.03011387522258845,
+          "mean_score_selected": 0.05498160376232498
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Left",
+          "tract_id": 48,
+          "tract_name": "T_Sup_left",
+          "selected_streamlines": 34,
+          "eligible_streamlines": 14525,
+          "selection_fraction": 0.0023407917383821,
+          "mean_score_eligible": 0.0070729340565528235,
+          "mean_score_selected": 0.05256140045821667
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Left",
+          "tract_id": 4,
+          "tract_name": "T_CB_left",
+          "selected_streamlines": 17,
+          "eligible_streamlines": 1502,
+          "selection_fraction": 0.011318242343541944,
+          "mean_score_eligible": 0.012053863845104302,
+          "mean_score_selected": 0.05044714186121436
+        }
+      ]
+    },
+    {
+      "method": "legacy_self320",
+      "region": "Right",
+      "selected": 214,
+      "geometry_filtered": 212,
+      "raw_percentile_selected": 869,
+      "eligible": 41999,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Right",
+          "tract_id": 41,
+          "tract_name": "T_SLF-II_right",
+          "selected_streamlines": 69,
+          "eligible_streamlines": 538,
+          "selection_fraction": 0.12825278810408922,
+          "mean_score_eligible": 0.015633074300554405,
+          "mean_score_selected": 0.0423826702694962
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Right",
+          "tract_id": 39,
+          "tract_name": "T_SLF-III_right",
+          "selected_streamlines": 54,
+          "eligible_streamlines": 456,
+          "selection_fraction": 0.11842105263157894,
+          "mean_score_eligible": 0.01884037044526434,
+          "mean_score_selected": 0.041581292257264806
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Right",
+          "tract_id": 5,
+          "tract_name": "T_CB_right",
+          "selected_streamlines": 26,
+          "eligible_streamlines": 1332,
+          "selection_fraction": 0.01951951951951952,
+          "mean_score_eligible": 0.006552985333357967,
+          "mean_score_selected": 0.03989467125099439
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Right",
+          "tract_id": 51,
+          "tract_name": "T_TF_right",
+          "selected_streamlines": 18,
+          "eligible_streamlines": 2004,
+          "selection_fraction": 0.008982035928143712,
+          "mean_score_eligible": 0.006858312038311778,
+          "mean_score_selected": 0.04121001830531491
+        },
+        {
+          "subject": "P018",
+          "method": "legacy_self320",
+          "region": "Right",
+          "tract_id": 1,
+          "tract_name": "T_AF_right",
+          "selected_streamlines": 16,
+          "eligible_streamlines": 746,
+          "selection_fraction": 0.021447721179624665,
+          "mean_score_eligible": 0.00994431565246077,
+          "mean_score_selected": 0.04360640514642
+        }
+      ]
+    },
+    {
+      "method": "self_final",
+      "region": "Commissural",
+      "selected": 242,
+      "geometry_filtered": 184,
+      "raw_percentile_selected": 664,
+      "eligible": 10243,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Commissural",
+          "tract_id": 10,
+          "tract_name": "T_CC5_comm",
+          "selected_streamlines": 242,
+          "eligible_streamlines": 1164,
+          "selection_fraction": 0.20790378006872853,
+          "mean_score_eligible": 0.008729124367333104,
+          "mean_score_selected": 0.008779755543363242
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Commissural",
+          "tract_id": 6,
+          "tract_name": "T_CC1_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 126,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.007702157237670488,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Commissural",
+          "tract_id": 7,
+          "tract_name": "T_CC2_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 2756,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.00813607404029459,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Commissural",
+          "tract_id": 8,
+          "tract_name": "T_CC3_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 1378,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.008284938439567329,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Commissural",
+          "tract_id": 9,
+          "tract_name": "T_CC4_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 1047,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.008482537082900803,
+          "mean_score_selected": 0.0
+        }
+      ]
+    },
+    {
+      "method": "self_final",
+      "region": "Left",
+      "selected": 591,
+      "geometry_filtered": 591,
+      "raw_percentile_selected": 825,
+      "eligible": 34570,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Left",
+          "tract_id": 48,
+          "tract_name": "T_Sup_left",
+          "selected_streamlines": 281,
+          "eligible_streamlines": 14525,
+          "selection_fraction": 0.019345955249569707,
+          "mean_score_eligible": 0.018825575494754054,
+          "mean_score_selected": 0.17029030127881684
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Left",
+          "tract_id": 27,
+          "tract_name": "T_ILF_left",
+          "selected_streamlines": 234,
+          "eligible_streamlines": 2082,
+          "selection_fraction": 0.11239193083573487,
+          "mean_score_eligible": 0.068855607243703,
+          "mean_score_selected": 0.16518130350826132
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Left",
+          "tract_id": 44,
+          "tract_name": "T_SO_left",
+          "selected_streamlines": 31,
+          "eligible_streamlines": 51,
+          "selection_fraction": 0.6078431372549019,
+          "mean_score_eligible": 0.17954646496503962,
+          "mean_score_selected": 0.19570942607618147
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Left",
+          "tract_id": 52,
+          "tract_name": "T_TO_left",
+          "selected_streamlines": 29,
+          "eligible_streamlines": 188,
+          "selection_fraction": 0.15425531914893617,
+          "mean_score_eligible": 0.07716276015878279,
+          "mean_score_selected": 0.17548444610217523
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Left",
+          "tract_id": 32,
+          "tract_name": "T_MdLF_left",
+          "selected_streamlines": 12,
+          "eligible_streamlines": 1653,
+          "selection_fraction": 0.007259528130671506,
+          "mean_score_eligible": 0.01894732784137301,
+          "mean_score_selected": 0.1757909134030342
+        }
+      ]
+    },
+    {
+      "method": "self_final",
+      "region": "Right",
+      "selected": 731,
+      "geometry_filtered": 724,
+      "raw_percentile_selected": 1099,
+      "eligible": 41999,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Right",
+          "tract_id": 1,
+          "tract_name": "T_AF_right",
+          "selected_streamlines": 159,
+          "eligible_streamlines": 746,
+          "selection_fraction": 0.2131367292225201,
+          "mean_score_eligible": 0.0920930483191831,
+          "mean_score_selected": 0.17917654124445886
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Right",
+          "tract_id": 49,
+          "tract_name": "T_Sup_right",
+          "selected_streamlines": 136,
+          "eligible_streamlines": 20723,
+          "selection_fraction": 0.006562756357670222,
+          "mean_score_eligible": 0.008403369071618745,
+          "mean_score_selected": 0.15972754052456686
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Right",
+          "tract_id": 51,
+          "tract_name": "T_TF_right",
+          "selected_streamlines": 109,
+          "eligible_streamlines": 2004,
+          "selection_fraction": 0.05439121756487026,
+          "mean_score_eligible": 0.03155605234220826,
+          "mean_score_selected": 0.17875337669061958
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Right",
+          "tract_id": 41,
+          "tract_name": "T_SLF-II_right",
+          "selected_streamlines": 58,
+          "eligible_streamlines": 538,
+          "selection_fraction": 0.10780669144981413,
+          "mean_score_eligible": 0.0645899422768396,
+          "mean_score_selected": 0.18242050399040355
+        },
+        {
+          "subject": "P018",
+          "method": "self_final",
+          "region": "Right",
+          "tract_id": 55,
+          "tract_name": "T_TP_right",
+          "selected_streamlines": 57,
+          "eligible_streamlines": 228,
+          "selection_fraction": 0.25,
+          "mean_score_eligible": 0.072398822336956,
+          "mean_score_selected": 0.17545302290665477
+        }
+      ]
+    },
+    {
+      "method": "cross_incoming",
+      "region": "Commissural",
+      "selected": 329,
+      "geometry_filtered": 301,
+      "raw_percentile_selected": 667,
+      "eligible": 10243,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Commissural",
+          "tract_id": 31,
+          "tract_name": "T_MCP_comm",
+          "selected_streamlines": 329,
+          "eligible_streamlines": 918,
+          "selection_fraction": 0.35838779956427014,
+          "mean_score_eligible": 0.03274498481941582,
+          "mean_score_selected": 0.04125899439932365
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Commissural",
+          "tract_id": 6,
+          "tract_name": "T_CC1_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 126,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.002015242403897915,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Commissural",
+          "tract_id": 7,
+          "tract_name": "T_CC2_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 2756,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.00918297608178048,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Commissural",
+          "tract_id": 8,
+          "tract_name": "T_CC3_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 1378,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.007430426531983438,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Commissural",
+          "tract_id": 9,
+          "tract_name": "T_CC4_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 1047,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.009802827131783246,
+          "mean_score_selected": 0.0
+        }
+      ]
+    },
+    {
+      "method": "cross_incoming",
+      "region": "Left",
+      "selected": 160,
+      "geometry_filtered": 160,
+      "raw_percentile_selected": 884,
+      "eligible": 34570,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Left",
+          "tract_id": 48,
+          "tract_name": "T_Sup_left",
+          "selected_streamlines": 160,
+          "eligible_streamlines": 14525,
+          "selection_fraction": 0.011015490533562823,
+          "mean_score_eligible": 0.006819780774457819,
+          "mean_score_selected": 0.011214300140272826
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Left",
+          "tract_id": 0,
+          "tract_name": "T_AF_left",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 531,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.004149060336374827,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Left",
+          "tract_id": 2,
+          "tract_name": "T_CBLM_left",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 6981,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.00400296887179751,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Left",
+          "tract_id": 4,
+          "tract_name": "T_CB_left",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 1502,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.004686585582658517,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Left",
+          "tract_id": 13,
+          "tract_name": "T_CPC_left",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 167,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.0020804067402325215,
+          "mean_score_selected": 0.0
+        }
+      ]
+    },
+    {
+      "method": "cross_incoming",
+      "region": "Right",
+      "selected": 528,
+      "geometry_filtered": 522,
+      "raw_percentile_selected": 1072,
+      "eligible": 41999,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Right",
+          "tract_id": 3,
+          "tract_name": "T_CBLM_right",
+          "selected_streamlines": 528,
+          "eligible_streamlines": 8446,
+          "selection_fraction": 0.06251479990528061,
+          "mean_score_eligible": 0.00868274228662339,
+          "mean_score_selected": 0.04531675618790993
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Right",
+          "tract_id": 1,
+          "tract_name": "T_AF_right",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 746,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.013958512623755095,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Right",
+          "tract_id": 5,
+          "tract_name": "T_CB_right",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 1332,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.013972873696469459,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Right",
+          "tract_id": 14,
+          "tract_name": "T_CPC_right",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 240,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.009710289381231026,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "cross_incoming",
+          "region": "Right",
+          "tract_id": 16,
+          "tract_name": "T_CR-F_right",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 614,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.017997672092431173,
+          "mean_score_selected": 0.0
+        }
+      ]
+    },
+    {
+      "method": "fullmodel_gradxinput",
+      "region": "Commissural",
+      "selected": 156,
+      "geometry_filtered": 132,
+      "raw_percentile_selected": 1159,
+      "eligible": 10243,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Commissural",
+          "tract_id": 9,
+          "tract_name": "T_CC4_comm",
+          "selected_streamlines": 156,
+          "eligible_streamlines": 1047,
+          "selection_fraction": 0.1489971346704871,
+          "mean_score_eligible": 0.17126917770290756,
+          "mean_score_selected": 0.2693166052683806
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Commissural",
+          "tract_id": 6,
+          "tract_name": "T_CC1_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 126,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.02374752873780265,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Commissural",
+          "tract_id": 7,
+          "tract_name": "T_CC2_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 2756,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.031214331078521517,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Commissural",
+          "tract_id": 8,
+          "tract_name": "T_CC3_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 1378,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.06411537932247567,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Commissural",
+          "tract_id": 10,
+          "tract_name": "T_CC5_comm",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 1164,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.11519381281186881,
+          "mean_score_selected": 0.0
+        }
+      ]
+    },
+    {
+      "method": "fullmodel_gradxinput",
+      "region": "Left",
+      "selected": 0,
+      "geometry_filtered": 0,
+      "raw_percentile_selected": 1374,
+      "eligible": 34570,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Left",
+          "tract_id": 0,
+          "tract_name": "T_AF_left",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 531,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.14176829780492292,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Left",
+          "tract_id": 2,
+          "tract_name": "T_CBLM_left",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 6981,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.058085922492805725,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Left",
+          "tract_id": 4,
+          "tract_name": "T_CB_left",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 1502,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.08663816122770975,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Left",
+          "tract_id": 13,
+          "tract_name": "T_CPC_left",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 167,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.09999455912540595,
+          "mean_score_selected": 0.0
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Left",
+          "tract_id": 15,
+          "tract_name": "T_CR-F_left",
+          "selected_streamlines": 0,
+          "eligible_streamlines": 422,
+          "selection_fraction": 0.0,
+          "mean_score_eligible": 0.048721410388731665,
+          "mean_score_selected": 0.0
+        }
+      ]
+    },
+    {
+      "method": "fullmodel_gradxinput",
+      "region": "Right",
+      "selected": 298,
+      "geometry_filtered": 294,
+      "raw_percentile_selected": 1454,
+      "eligible": 41999,
+      "top_tracts": [
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Right",
+          "tract_id": 39,
+          "tract_name": "T_SLF-III_right",
+          "selected_streamlines": 83,
+          "eligible_streamlines": 456,
+          "selection_fraction": 0.18201754385964913,
+          "mean_score_eligible": 0.14850470142259278,
+          "mean_score_selected": 0.2226107897887747
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Right",
+          "tract_id": 5,
+          "tract_name": "T_CB_right",
+          "selected_streamlines": 57,
+          "eligible_streamlines": 1332,
+          "selection_fraction": 0.04279279279279279,
+          "mean_score_eligible": 0.07376861386184648,
+          "mean_score_selected": 0.2365070395825202
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Right",
+          "tract_id": 37,
+          "tract_name": "T_SF_right",
+          "selected_streamlines": 54,
+          "eligible_streamlines": 1150,
+          "selection_fraction": 0.04695652173913043,
+          "mean_score_eligible": 0.03815924897131955,
+          "mean_score_selected": 0.22906611721824716
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Right",
+          "tract_id": 51,
+          "tract_name": "T_TF_right",
+          "selected_streamlines": 31,
+          "eligible_streamlines": 2004,
+          "selection_fraction": 0.015469061876247504,
+          "mean_score_eligible": 0.04721430939281924,
+          "mean_score_selected": 0.2323305328046122
+        },
+        {
+          "subject": "P018",
+          "method": "fullmodel_gradxinput",
+          "region": "Right",
+          "tract_id": 43,
+          "tract_name": "T_SLF-I_right",
+          "selected_streamlines": 22,
+          "eligible_streamlines": 233,
+          "selection_fraction": 0.0944206008583691,
+          "mean_score_eligible": 0.10750041260132207,
+          "mean_score_selected": 0.2236466340043328
+        }
+      ]
+    }
+  ],
+  "methods": {
+    "legacy_self320": "Notebook CLS-to-patch self-attention block0,descriptive",
+    "self_final": "Finalblock6 CLS-to-patch self-attention,descriptive",
+    "cross_incoming": "Mean incoming two-query Cross attention,not signed class contribution",
+    "fullmodel_gradxinput": "Absolute ALS-probability gradient-times-input across three channels; normalized each input scale then averaged at320; sensitivity not causal proof"
+  }
+}

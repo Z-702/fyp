@@ -1,0 +1,61 @@
+{
+  "subject": "C714",
+  "label": 0,
+  "total_input_fibers": 81971,
+  "regions": [
+    {
+      "region": "Left",
+      "streamlines": 33195,
+      "positive": 16267,
+      "negative": 16928,
+      "zero": 0,
+      "tracts": 25,
+      "top_tracts_by_mean_abs": [
+        "T_CR-P_left",
+        "T_MdLF_left",
+        "T_TO_left"
+      ],
+      "top_fiber_ids": [
+        38341,
+        105552,
+        48336
+      ]
+    },
+    {
+      "region": "Right",
+      "streamlines": 39517,
+      "positive": 20411,
+      "negative": 19106,
+      "zero": 0,
+      "tracts": 25,
+      "top_tracts_by_mean_abs": [
+        "T_CR-P_right",
+        "T_PLIC_right",
+        "T_AF_right"
+      ],
+      "top_fiber_ids": [
+        37599,
+        77125,
+        77161
+      ]
+    },
+    {
+      "region": "Commissural",
+      "streamlines": 9259,
+      "positive": 4739,
+      "negative": 4520,
+      "zero": 0,
+      "tracts": 8,
+      "top_tracts_by_mean_abs": [
+        "T_CC5_comm",
+        "T_CC6_comm",
+        "T_CC1_comm"
+      ],
+      "top_fiber_ids": [
+        31325,
+        30364,
+        31381
+      ]
+    }
+  ]
+}

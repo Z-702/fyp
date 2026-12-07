@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "subjects": [
+    {
+      "subject": "P018",
+      "tested_candidates": 30,
+      "matched_random_controls": 30,
+      "threshold_absolute_delta_p": 1e-05,
+      "export_counts": {
+        "individually_checked_support_ALS": 14,
+        "individually_checked_oppose_ALS": 16
+      },
+      "positive_local_predictions_observed_positive": 14,
+      "negative_local_predictions_observed_negative": 16,
+      "observed_direction_disagreements": 0,
+      "max_abs_single_effect": 0.015048980712890625
+    },
+    {
+      "subject": "C308",
+      "tested_candidates": 33,
+      "matched_random_controls": 33,
+      "threshold_absolute_delta_p": 1e-05,
+      "export_counts": {
+        "individually_checked_support_ALS": 15,
+        "individually_checked_oppose_ALS": 18
+      },
+      "positive_local_predictions_observed_positive": 15,
+      "negative_local_predictions_observed_negative": 18,
+      "observed_direction_disagreements": 0,
+      "max_abs_single_effect": 0.0011029541492462158
+    },
+    {
+      "subject": "P141",
+      "tested_candidates": 33,
+      "matched_random_controls": 33,
+      "threshold_absolute_delta_p": 1e-05,
+      "export_counts": {
+        "individually_checked_support_ALS": 18,
+        "individually_checked_oppose_ALS": 15
+      },
+      "positive_local_predictions_observed_positive": 18,
+      "negative_local_predictions_observed_negative": 15,
+      "observed_direction_disagreements": 0,
+      "max_abs_single_effect": 0.006029605865478516
+    },
+    {
+      "subject": "C027",
+      "tested_candidates": 30,
+      "matched_random_controls": 30,
+      "threshold_absolute_delta_p": 1e-05,
+      "export_counts": {
+        "individually_checked_support_ALS": 15,
+        "individually_checked_oppose_ALS": 15
+      },
+      "positive_local_predictions_observed_positive": 15,
+      "negative_local_predictions_observed_negative": 15,
+      "observed_direction_disagreements": 0,
+      "max_abs_single_effect": 0.0011585205793380737
+    }
+  ],
+  "scope": "Up to 12 strongest positive,12 strongest negative local derivatives plus 3 largest absolute derivatives per named target tract; overlapping candidates deduplicated. Exports use observed finite deletion direction, not the gradient sign. This is not exhaustive single-fiber validation."
+}

@@ -1,0 +1,20 @@
+{
+  "pid": 1429614,
+  "args": [
+    "nohup",
+    "/data05/learn2reg/tanjiaxue/mvit/.venv/bin/python",
+    "-u",
+    "/data05/learn2reg/tanjiaxue/fyp/balanced_batch_full100_v1_20261110_163115/train.py",
+    "--manifest",
+    "/data05/learn2reg/tanjiaxue/fyp/balanced_batch_full100_v1_20261110_163115/manifest.json",
+    "--mode",
+    "full_patch"
+  ],
+  "gpu": 7,
+  "started": "2026-11-10T16:35:29.251938+08:00",
+  "log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_balanced_batch_full100_v1_20261110_163115/training.nohup.log",
+  "results": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_balanced_batch_full100_v1_20261110_163115/full_patch",
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/balanced_batch_full100_v1_20261110_163115/manifest.json",
+  "cpu_preflight": "passed",
+  "gpu_preflight": "3 effective batch20 updates and complete fold0 validation passed"
+}

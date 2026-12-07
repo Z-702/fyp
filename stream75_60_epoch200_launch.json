@@ -1,0 +1,224 @@
+{
+  "plan": {
+    "created": "2026-11-15T14:11:15.036166+08:00",
+    "code_root": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_epoch200_v1_20261115_141115",
+    "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115",
+    "log_root": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_epoch200_v1_20261115_141115",
+    "data_root_c": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified60_v1_20261115_140335",
+    "parent_code": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121",
+    "baseline_result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_tenfold_adamw_v1_20261112_214121/adamw",
+    "original_data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+    "subject_csv": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121/subjects_223_stratified10.csv",
+    "subject_csv_sha256": "04ec754357071987b6c013608844a21648c69af4e4a0bd42c54ade6f88ff1174",
+    "sampling_seed": 20261113,
+    "views": [
+      "da-full",
+      "da-00001",
+      "da-00002",
+      "da-00003",
+      "da-00004",
+      "da-00005",
+      "da-00006",
+      "da-00007",
+      "da-00008",
+      "da-00009",
+      "da-00010"
+    ],
+    "gpus": [
+      3,
+      4
+    ],
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selection": "Same best validation Accuracy rule as existing baseline for paired exploratory comparison; not independent test.",
+    "sampling": "Per existing subject/view/tract retain ceil(0.60*N) original records, nested inside the same fixed75% sample; original DA replacement records preserved.",
+    "sampling_ratio": 0.6,
+    "sampling_reference_ratio": 0.75,
+    "training_seed": 1,
+    "ratio75_data_root": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified75_v1_20261113_155918",
+    "previous_c_result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_cross_bc_tenfold_v1_20261113_155918/C_stream75/training",
+    "epochs_per_fold": 200,
+    "warmup_epochs": 10,
+    "evaluation_epochs": 5,
+    "diagnostic_epochs": 20,
+    "adopted_preparation_pid": 3096039,
+    "preparation_script": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_seed1_v1_20261115_140335/prepare60.py",
+    "superseded_code": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_seed1_v1_20261115_140335",
+    "budget": "200complete dataepochs,not1600updates;noearlystopping"
+  },
+  "launches": {
+    "stream75_seed1": {
+      "pid": 3097830,
+      "gpu": 3,
+      "epochs_per_fold": 200,
+      "folds": 10,
+      "seed": 1,
+      "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training",
+      "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/nohup.log"
+    },
+    "stream60_seed1": {
+      "pid": 3097831,
+      "gpu": 4,
+      "epochs_per_fold": 200,
+      "folds": 10,
+      "seed": 1,
+      "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream60_seed1/training",
+      "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_epoch200_v1_20261115_141115/stream60_seed1/nohup.log"
+    }
+  },
+  "budget_preflight": {
+    "status": "passed",
+    "budgets": [
+      {
+        "fold": 0,
+        "training_samples": 2200,
+        "updates_per_epoch": 110,
+        "epochs": 200,
+        "total_updates": 22000,
+        "warmup_updates": 1100,
+        "eval_interval_updates": 550,
+        "validation_evaluations": 40
+      },
+      {
+        "fold": 1,
+        "training_samples": 2200,
+        "updates_per_epoch": 110,
+        "epochs": 200,
+        "total_updates": 22000,
+        "warmup_updates": 1100,
+        "eval_interval_updates": 550,
+        "validation_evaluations": 40
+      },
+      {
+        "fold": 2,
+        "training_samples": 2200,
+        "updates_per_epoch": 110,
+        "epochs": 200,
+        "total_updates": 22000,
+        "warmup_updates": 1100,
+        "eval_interval_updates": 550,
+        "validation_evaluations": 40
+      },
+      {
+        "fold": 3,
+        "training_samples": 2211,
+        "updates_per_epoch": 111,
+        "epochs": 200,
+        "total_updates": 22200,
+        "warmup_updates": 1110,
+        "eval_interval_updates": 555,
+        "validation_evaluations": 40
+      },
+      {
+        "fold": 4,
+        "training_samples": 2211,
+        "updates_per_epoch": 111,
+        "epochs": 200,
+        "total_updates": 22200,
+        "warmup_updates": 1110,
+        "eval_interval_updates": 555,
+        "validation_evaluations": 40
+      },
+      {
+        "fold": 5,
+        "training_samples": 2211,
+        "updates_per_epoch": 111,
+        "epochs": 200,
+        "total_updates": 22200,
+        "warmup_updates": 1110,
+        "eval_interval_updates": 555,
+        "validation_evaluations": 40
+      },
+      {
+        "fold": 6,
+        "training_samples": 2211,
+        "updates_per_epoch": 111,
+        "epochs": 200,
+        "total_updates": 22200,
+        "warmup_updates": 1110,
+        "eval_interval_updates": 555,
+        "validation_evaluations": 40
+      },
+      {
+        "fold": 7,
+        "training_samples": 2211,
+        "updates_per_epoch": 111,
+        "epochs": 200,
+        "total_updates": 22200,
+        "warmup_updates": 1110,
+        "eval_interval_updates": 555,
+        "validation_evaluations": 40
+      },
+      {
+        "fold": 8,
+        "training_samples": 2211,
+        "updates_per_epoch": 111,
+        "epochs": 200,
+        "total_updates": 22200,
+        "warmup_updates": 1110,
+        "eval_interval_updates": 555,
+        "validation_evaluations": 40
+      },
+      {
+        "fold": 9,
+        "training_samples": 2211,
+        "updates_per_epoch": 111,
+        "epochs": 200,
+        "total_updates": 22200,
+        "warmup_updates": 1110,
+        "eval_interval_updates": 555,
+        "validation_evaluations": 40
+      }
+    ],
+    "worker_compiles": true,
+    "full_epoch_samples_verified": true,
+    "scheduler_endpoints_verified": true
+  },
+  "started_unix": 1794723149.953789,
+  "verified_states": {
+    "stream75_seed1": {
+      "job": {
+        "status": "training",
+        "child_pid": 3097954,
+        "log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training.log",
+        "pid": 3097830,
+        "arm": "stream75_seed1",
+        "gpu": 3,
+        "updated_unix": 1794723170.0336819
+      },
+      "smoke": {
+        "status": "passed",
+        "updates": 4,
+        "samples_seen": 71,
+        "partial_batch": 11,
+        "fingerprint": "050b007a4dd5fce8fb5bcba43c7cfff3498cc63c18a3fe1d171038aa40454ea0",
+        "peak_gpu_gib": 11.091696739196777
+      },
+      "nohup.log_tail": "STATUS {\"status\": \"smoke\", \"child_pid\": 3097834, \"log\": \"/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/smoke.log\", \"pid\": 3097830, \"arm\": \"stream75_seed1\", \"gpu\": 3, \"updated_unix\": 1794723150.1126}\nSTATUS {\"status\": \"training\", \"child_pid\": 3097954, \"log\": \"/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training.log\", \"pid\": 3097830, \"arm\": \"stream75_seed1\", \"gpu\": 3, \"updated_unix\": 1794723170.0336819}\n",
+      "smoke.log_tail": "r\": 0.0001, \"weight_decay\": 0.05, \"physical_gpu\": \"3\"}\nTRAIN {\"arm\": \"stream75_seed1\", \"fold\": 0, \"update\": 1, \"max_updates\": 4, \"data_epoch\": 1, \"batch_in_epoch\": 1, \"training_loss\": 0.819175660610199, \"training_accuracy_mixed_dominant\": 0.35, \"lr\": 1e-08, \"samples_seen\": 20, \"last_batch_size\": 20, \"gamma\": 0.10000000149011612, \"seconds\": 2.610041856765747, \"updated\": \"2026-11-15T14:12:41.692649+08:00\", \"peak_gpu_gib\": 9.91471242904663}\nTRAIN {\"arm\": \"stream75_seed1\", \"fold\": 0, \"update\": 2, \"max_updates\": 4, \"data_epoch\": 1, \"batch_in_epoch\": 2, \"training_loss\": 0.7612766325473785, \"training_accuracy_mixed_dominant\": 0.45, \"lr\": 1.0090000000000001e-07, \"samples_seen\": 40, \"last_batch_size\": 20, \"gamma\": 0.10000000149011612, \"seconds\": 4.799307346343994, \"updated\": \"2026-11-15T14:12:43.881674+08:00\", \"peak_gpu_gib\": 11.091696739196777}\nTRAIN {\"arm\": \"stream75_seed1\", \"fold\": 0, \"update\": 3, \"max_updates\": 4, \"data_epoch\": 1, \"batch_in_epoch\": 3, \"training_loss\": 0.8081008195877075, \"training_accuracy_mixed_dominant\": 0.45, \"lr\": 1.9180000000000004e-07, \"samples_seen\": 60, \"last_batch_size\": 20, \"gamma\": 0.10000000149011612, \"seconds\": 6.736719369888306, \"updated\": \"2026-11-15T14:12:45.819075+08:00\", \"peak_gpu_gib\": 11.091696739196777}\nTRAIN {\"arm\": \"stream75_seed1\", \"fold\": 0, \"update\": 4, \"max_updates\": 4, \"data_epoch\": 1, \"batch_in_epoch\": 4, \"training_loss\": 0.6053404266184027, \"training_accuracy_mixed_dominant\": 0.6363636363636364, \"lr\": 2.8270000000000006e-07, \"samples_seen\": 71, \"last_batch_size\": 11, \"gamma\": 0.10000000149011612, \"seconds\": 7.957968473434448, \"updated\": \"2026-11-15T14:12:47.040326+08:00\", \"peak_gpu_gib\": 11.091696739196777}\nSMOKE_PASS {\"updates\": 4, \"samples_seen\": 71, \"partial_batch\": 11, \"validation_n\": 23, \"peak_gpu_gib\": 11.091696739196777}\n",
+      "training.log_tail": "bn 0, non bn 215, zero 327 no grad 0\n(200, 3)\n(23, 3)\n(23, 3)\nFOLD_START {\"arm\": \"stream75_seed1\", \"fold\": 0, \"max_updates\": 22000, \"epochs\": 200, \"updates_per_epoch\": 110, \"warmup_updates\": 1100, \"eval_updates\": 550, \"training_subjects\": 200, \"training_samples\": 2200, \"validation_subjects\": 23, \"initial_backbone_sha256\": \"050b007a4dd5fce8fb5bcba43c7cfff3498cc63c18a3fe1d171038aa40454ea0\", \"lr\": 0.0001, \"weight_decay\": 0.05, \"physical_gpu\": \"3\"}\n"
+    },
+    "stream60_seed1": {
+      "job": {
+        "status": "waiting_for_existing_input_preparation",
+        "child_pid": 3096039,
+        "pid": 3097831,
+        "arm": "stream60_seed1",
+        "gpu": 4,
+        "updated_unix": 1794723180.0307195
+      },
+      "nohup.log_tail": "STATUS {\"status\": \"waiting_for_existing_input_preparation\", \"child_pid\": 3096039, \"pid\": 3097831, \"arm\": \"stream60_seed1\", \"gpu\": 4, \"updated_unix\": 1794723150.013787}\nSTATUS {\"status\": \"waiting_for_existing_input_preparation\", \"child_pid\": 3096039, \"pid\": 3097831, \"arm\": \"stream60_seed1\", \"gpu\": 4, \"updated_unix\": 1794723165.0152793}\nSTATUS {\"status\": \"waiting_for_existing_input_preparation\", \"child_pid\": 3096039, \"pid\": 3097831, \"arm\": \"stream60_seed1\", \"gpu\": 4, \"updated_unix\": 1794723180.0307195}\n"
+    },
+    "60_inputs_passed": false
+  }
+}

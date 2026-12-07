@@ -1,0 +1,7 @@
+{
+  "pid": 844533,
+  "physical_gpu": 2,
+  "started": "2026-11-17T16:25:35.858103",
+  "output_root": "/data05/learn2reg/tanjiaxue/fyp/analysis/full_fusion_attribution_heldout23_epoch55_20261117",
+  "analysis_only": true
+}

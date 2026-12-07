@@ -1,0 +1,157 @@
+{
+  "plan": {
+    "created": "2026-11-15T22:33:07.100565+08:00",
+    "code_root": "/data05/learn2reg/tanjiaxue/fyp/stream70_75_fivefold_v1_20261115_223307",
+    "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream70_75_fivefold_v1_20261115_223307",
+    "log_root": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream70_75_fivefold_v1_20261115_223307",
+    "data_root_c": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified70_v1_20261115_223307",
+    "parent_code": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121",
+    "baseline_result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_tenfold_adamw_v1_20261112_214121/adamw",
+    "original_data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+    "subject_csv": "/data05/learn2reg/tanjiaxue/fyp/configs/ALS_deepwma223_reshuffled_seed20261025_v1_20261025_212624/subjects_223_reshuffled.csv",
+    "subject_csv_sha256": "49f73cee4052019147b5e0ac5440d7fcfec500e69ea6332365c307e4445a8de0",
+    "sampling_seed": 20261113,
+    "views": [
+      "da-full",
+      "da-00001",
+      "da-00002",
+      "da-00003",
+      "da-00004",
+      "da-00005",
+      "da-00006",
+      "da-00007",
+      "da-00008",
+      "da-00009",
+      "da-00010"
+    ],
+    "gpus": [
+      4,
+      7
+    ],
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "selection": "BestvalidationAccuracy checkpoint per fold,firststrictmaximum,every5epochs;200full epochs. Exploratoryfivefold,singleseed,noindependenttest.",
+    "sampling": "Per originalsubject/view/tract retainceil(0.70*N)records nestedinside fixed75%;originalDAreplacementretained",
+    "sampling_ratio": 0.7,
+    "sampling_reference_ratio": 0.75,
+    "training_seed": 1,
+    "ratio75_data_root": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified75_v1_20261113_155918",
+    "previous_c_result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_cross_bc_tenfold_v1_20261113_155918/C_stream75/training",
+    "epochs_per_fold": 200,
+    "warmup_epochs": 10,
+    "evaluation_epochs": 5,
+    "diagnostic_epochs": 20,
+    "adopted_preparation_pid": null,
+    "preparation_script": "/data05/learn2reg/tanjiaxue/fyp/stream70_75_fivefold_v1_20261115_223307/prepare70.py",
+    "superseded_code": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_seed1_v1_20261115_140335",
+    "budget": "200complete dataepochs,not1600updates;noearlystopping"
+  },
+  "launches": {
+    "stream75_seed1": {
+      "pid": 3355567,
+      "gpu": 4,
+      "sampling_ratio": 0.75,
+      "folds": 5,
+      "epochs_per_fold": 200,
+      "seed": 1,
+      "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream70_75_fivefold_v1_20261115_223307/stream75_seed1/training",
+      "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream70_75_fivefold_v1_20261115_223307/stream75_seed1/nohup.log",
+      "started_unix": 1794753303.6578288
+    },
+    "stream70_seed1": {
+      "pid": 3355568,
+      "gpu": 7,
+      "sampling_ratio": 0.7,
+      "folds": 5,
+      "epochs_per_fold": 200,
+      "seed": 1,
+      "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream70_75_fivefold_v1_20261115_223307/stream70_seed1/training",
+      "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream70_75_fivefold_v1_20261115_223307/stream70_seed1/nohup.log",
+      "started_unix": 1794753303.659452
+    }
+  },
+  "preserved_75_tenfold": true,
+  "paused_60_tenfold": true,
+  "cpu_preflight": "passed",
+  "70_pilot": "passed",
+  "verification": {
+    "stream75_seed1": {
+      "job": {
+        "status": "training",
+        "child_pid": 3355935,
+        "log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream70_75_fivefold_v1_20261115_223307/stream75_seed1/training.log",
+        "pid": 3355567,
+        "arm": "stream75_seed1",
+        "gpu": 4,
+        "updated_unix": 1794753324.6806076
+      },
+      "smoke": {
+        "status": "passed",
+        "updates": 4,
+        "samples_seen": 78,
+        "partial_batch": 18,
+        "fingerprint": "050b007a4dd5fce8fb5bcba43c7cfff3498cc63c18a3fe1d171038aa40454ea0",
+        "peak_gpu_gib": 11.091696739196777,
+        "validation_n": 45
+      },
+      "nohup.log_tail": "STATUS {\"status\": \"smoke\", \"child_pid\": 3355572, \"log\": \"/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream70_75_fivefold_v1_20261115_223307/stream75_seed1/smoke.log\", \"pid\": 3355567, \"arm\": \"stream75_seed1\", \"gpu\": 4, \"updated_unix\": 1794753303.8146539}\nSTATUS {\"status\": \"training\", \"child_pid\": 3355935, \"log\": \"/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream70_75_fivefold_v1_20261115_223307/stream75_seed1/training.log\", \"pid\": 3355567, \"arm\": \"stream75_seed1\", \"gpu\": 4, \"updated_unix\": 1794753324.6806076}\n",
+      "smoke.log_tail": "ds\": 6.795604467391968, \"updated\": \"2026-11-15T22:35:18.639914+08:00\", \"peak_gpu_gib\": 11.091696739196777}\nTRAIN {\"arm\": \"stream75_seed1\", \"fold\": 0, \"update\": 4, \"max_updates\": 4, \"data_epoch\": 1, \"batch_in_epoch\": 4, \"training_loss\": 0.6655115948783027, \"training_accuracy_mixed_dominant\": 0.5555555555555556, \"lr\": 3.1609183673469394e-07, \"samples_seen\": 78, \"last_batch_size\": 18, \"gamma\": 0.10000000149011612, \"seconds\": 8.59378695487976, \"updated\": \"2026-11-15T22:35:20.438099+08:00\", \"peak_gpu_gib\": 11.091696739196777}\nSMOKE_PASS {\"updates\": 4, \"samples_seen\": 78, \"partial_batch\": 18, \"validation_n\": 45, \"peak_gpu_gib\": 11.091696739196777}\n",
+      "training.log_tail": "bn 0, non bn 215, zero 327 no grad 0\n(178, 3)\n(45, 3)\n(45, 3)\nFOLD_START {\"arm\": \"stream75_seed1\", \"fold\": 0, \"max_updates\": 19600, \"epochs\": 200, \"updates_per_epoch\": 98, \"warmup_updates\": 980, \"eval_updates\": 490, \"training_subjects\": 178, \"training_samples\": 1958, \"validation_subjects\": 45, \"initial_backbone_sha256\": \"050b007a4dd5fce8fb5bcba43c7cfff3498cc63c18a3fe1d171038aa40454ea0\", \"lr\": 0.0001, \"weight_decay\": 0.05, \"physical_gpu\": \"4\"}\n"
+    },
+    "stream70_seed1": {
+      "job": {
+        "status": "preparing_inputs",
+        "child_pid": 3355570,
+        "log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream70_75_fivefold_v1_20261115_223307/stream70_seed1/preparing_inputs.log",
+        "pid": 3355568,
+        "arm": "stream70_seed1",
+        "gpu": 7,
+        "updated_unix": 1794753303.7194679
+      },
+      "nohup.log_tail": "STATUS {\"status\": \"preparing_inputs\", \"child_pid\": 3355570, \"log\": \"/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream70_75_fivefold_v1_20261115_223307/stream70_seed1/preparing_inputs.log\", \"pid\": 3355568, \"arm\": \"stream70_seed1\", \"gpu\": 7, \"updated_unix\": 1794753303.7194679}\n",
+      "preparing_inputs.log_tail": "CT_DONE {\"subject\": \"P118\", \"status\": \"passed\", \"seconds\": 1.9309346675872803, \"full_source\": 137026, \"full_selected\": 95942}\nSUBJECT_DONE {\"subject\": \"P120\", \"status\": \"passed\", \"seconds\": 1.8944740295410156, \"full_source\": 121521, \"full_selected\": 85089}\nSUBJECT_DONE {\"subject\": \"P131\", \"status\": \"passed\", \"seconds\": 1.9034790992736816, \"full_source\": 126484, \"full_selected\": 88574}\nSUBJECT_DONE {\"subject\": \"P141\", \"status\": \"passed\", \"seconds\": 1.8700017929077148, \"full_source\": 106562, \"full_selected\": 74622}\nSUBJECT_DONE {\"subject\": \"P159\", \"status\": \"passed\", \"seconds\": 1.8635027408599854, \"full_source\": 121281, \"full_selected\": 84926}\n"
+    },
+    "old60": {
+      "status": "paused",
+      "reason": "User pauses60%tenfold and starts70%/75%fivefold",
+      "time_unix": 1794753089.2574656,
+      "pause_record": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream60_seed1/pause_record.json"
+    },
+    "old75": {
+      "status": "running",
+      "arm": "stream75_seed1",
+      "fold": 1,
+      "update": 6050,
+      "max_updates": 22000,
+      "data_epoch": 55,
+      "batch_in_epoch": 110,
+      "training_loss": 0.24736901111900805,
+      "training_accuracy_mixed_dominant": 0.995,
+      "lr": 0.0000869221793736114,
+      "samples_seen": 121000,
+      "last_batch_size": 20,
+      "gamma": 0.09934554249048233,
+      "seconds": 6510.750564575195,
+      "updated": "2026-11-15T22:35:33.174084+08:00",
+      "peak_gpu_gib": 11.114019393920898,
+      "pid": 3097954
+    },
+    "70_preparation": {
+      "status": "running",
+      "completed": 37,
+      "expected": 223,
+      "last": {
+        "subject": "P159",
+        "status": "passed",
+        "seconds": 1.8635027408599854,
+        "full_source": 121281,
+        "full_selected": 84926
+      }
+    }
+  }
+}

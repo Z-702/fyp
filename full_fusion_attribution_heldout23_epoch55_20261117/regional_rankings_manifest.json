@@ -1,0 +1,1412 @@
+{
+  "status": "completed",
+  "subjects": 23,
+  "regions_per_subject": 3,
+  "total_ranked_fibers": 2106548,
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "subjects_data": [
+    {
+      "subject": "C065",
+      "label": 0,
+      "total_input_fibers": 104465,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 42798,
+          "positive": 21481,
+          "negative": 21317,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_left",
+            "T_PLIC_left",
+            "T_AF_left"
+          ],
+          "top_fiber_ids": [
+            1207,
+            1027,
+            28025
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 50042,
+          "positive": 25384,
+          "negative": 24658,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_SP_right",
+            "T_PLIC_right",
+            "T_SLF-III_right"
+          ],
+          "top_fiber_ids": [
+            133132,
+            119566,
+            131358
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 11625,
+          "positive": 5943,
+          "negative": 5682,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC6_comm",
+            "T_CC4_comm"
+          ],
+          "top_fiber_ids": [
+            40293,
+            40433,
+            40888
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C070",
+      "label": 0,
+      "total_input_fibers": 87024,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 34611,
+          "positive": 17194,
+          "negative": 17417,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_ICP_left",
+            "T_PLIC_left",
+            "T_AF_left"
+          ],
+          "top_fiber_ids": [
+            7952,
+            10032,
+            46556
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 41383,
+          "positive": 21079,
+          "negative": 20304,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_right",
+            "T_CPC_right",
+            "T_EC_right"
+          ],
+          "top_fiber_ids": [
+            112301,
+            112110,
+            89209
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 11030,
+          "positive": 5586,
+          "negative": 5444,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC4_comm",
+            "T_CC6_comm"
+          ],
+          "top_fiber_ids": [
+            35702,
+            35947,
+            34524
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C082",
+      "label": 0,
+      "total_input_fibers": 93652,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 39092,
+          "positive": 19541,
+          "negative": 19551,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_ICP_left",
+            "T_PLIC_left",
+            "T_AF_left"
+          ],
+          "top_fiber_ids": [
+            7226,
+            6442,
+            4922
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 45285,
+          "positive": 24161,
+          "negative": 21124,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_SP_right",
+            "T_PLIC_right",
+            "T_MdLF_right"
+          ],
+          "top_fiber_ids": [
+            55343,
+            55819,
+            55866
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 9275,
+          "positive": 4748,
+          "negative": 4527,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC4_comm",
+            "T_CC5_comm",
+            "T_CC1_comm"
+          ],
+          "top_fiber_ids": [
+            34065,
+            33842,
+            33818
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C129",
+      "label": 0,
+      "total_input_fibers": 99126,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 38956,
+          "positive": 19315,
+          "negative": 19641,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_left",
+            "T_SP_left",
+            "T_TP_left"
+          ],
+          "top_fiber_ids": [
+            82052,
+            49073,
+            41873
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 48452,
+          "positive": 24271,
+          "negative": 24181,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_right",
+            "T_AF_right",
+            "T_PLIC_right"
+          ],
+          "top_fiber_ids": [
+            93932,
+            91718,
+            31
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 11718,
+          "positive": 5827,
+          "negative": 5891,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC6_comm",
+            "T_CC5_comm",
+            "T_CC4_comm"
+          ],
+          "top_fiber_ids": [
+            36687,
+            36486,
+            38949
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C308",
+      "label": 0,
+      "total_input_fibers": 91255,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 36642,
+          "positive": 18470,
+          "negative": 18172,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_left",
+            "T_SP_left",
+            "T_MdLF_left"
+          ],
+          "top_fiber_ids": [
+            8274,
+            43761,
+            8534
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 44955,
+          "positive": 22103,
+          "negative": 22852,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_SLF-III_right",
+            "T_SO_right",
+            "T_SP_right"
+          ],
+          "top_fiber_ids": [
+            117272,
+            33661,
+            74906
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 9658,
+          "positive": 4705,
+          "negative": 4953,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC4_comm",
+            "T_CC1_comm",
+            "T_CC6_comm"
+          ],
+          "top_fiber_ids": [
+            27391,
+            27040,
+            26763
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C343",
+      "label": 0,
+      "total_input_fibers": 90548,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 38153,
+          "positive": 18944,
+          "negative": 19209,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_ICP_left",
+            "T_IOFF_left",
+            "T_CST_left"
+          ],
+          "top_fiber_ids": [
+            5775,
+            6527,
+            5999
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 42685,
+          "positive": 22220,
+          "negative": 20465,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_SF_right",
+            "T_AF_right",
+            "T_TF_right"
+          ],
+          "top_fiber_ids": [
+            54833,
+            55134,
+            90329
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 9710,
+          "positive": 5014,
+          "negative": 4696,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC4_comm",
+            "T_CC5_comm",
+            "T_CC3_comm"
+          ],
+          "top_fiber_ids": [
+            35053,
+            33099,
+            33090
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C636",
+      "label": 0,
+      "total_input_fibers": 108315,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 45248,
+          "positive": 22698,
+          "negative": 22550,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_left",
+            "T_AF_left",
+            "T_TP_left"
+          ],
+          "top_fiber_ids": [
+            84451,
+            57759,
+            45655
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 53794,
+          "positive": 26195,
+          "negative": 27599,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_TF_right",
+            "T_AF_right",
+            "T_SP_right"
+          ],
+          "top_fiber_ids": [
+            137352,
+            46585,
+            137484
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 9273,
+          "positive": 4611,
+          "negative": 4662,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC1_comm",
+            "T_CC4_comm"
+          ],
+          "top_fiber_ids": [
+            38312,
+            38352,
+            38553
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C660",
+      "label": 0,
+      "total_input_fibers": 88550,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 38582,
+          "positive": 18967,
+          "negative": 19615,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_AF_left",
+            "T_PLIC_left",
+            "T_EC_left"
+          ],
+          "top_fiber_ids": [
+            78761,
+            78298,
+            37797
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 41921,
+          "positive": 22317,
+          "negative": 19604,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_right",
+            "T_TO_right",
+            "T_SO_right"
+          ],
+          "top_fiber_ids": [
+            38109,
+            20974,
+            19158
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 8047,
+          "positive": 4030,
+          "negative": 4017,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC4_comm",
+            "T_CC5_comm",
+            "T_CC6_comm"
+          ],
+          "top_fiber_ids": [
+            29833,
+            30546,
+            29122
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C661",
+      "label": 0,
+      "total_input_fibers": 104172,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 42993,
+          "positive": 22110,
+          "negative": 20883,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_left",
+            "T_CPC_left",
+            "T_CR-P_left"
+          ],
+          "top_fiber_ids": [
+            131338,
+            68191,
+            95834
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 51988,
+          "positive": 26870,
+          "negative": 25118,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_TF_right",
+            "T_AF_right",
+            "T_SLF-II_right"
+          ],
+          "top_fiber_ids": [
+            134123,
+            134241,
+            133557
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 9191,
+          "positive": 4492,
+          "negative": 4699,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC4_comm",
+            "T_CC6_comm"
+          ],
+          "top_fiber_ids": [
+            37179,
+            38370,
+            35982
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C670",
+      "label": 0,
+      "total_input_fibers": 99387,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 41376,
+          "positive": 20298,
+          "negative": 21078,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_left",
+            "T_PLIC_left",
+            "T_TP_left"
+          ],
+          "top_fiber_ids": [
+            83911,
+            22857,
+            39183
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 48779,
+          "positive": 24361,
+          "negative": 24418,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_SP_right",
+            "T_PLIC_right",
+            "T_SLF-II_right"
+          ],
+          "top_fiber_ids": [
+            113516,
+            103758,
+            107368
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 9232,
+          "positive": 4512,
+          "negative": 4720,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC4_comm",
+            "T_CC1_comm",
+            "T_CC5_comm"
+          ],
+          "top_fiber_ids": [
+            32786,
+            30331,
+            31044
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C681",
+      "label": 0,
+      "total_input_fibers": 87424,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 34713,
+          "positive": 17585,
+          "negative": 17128,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_left",
+            "T_PLIC_left",
+            "T_MdLF_left"
+          ],
+          "top_fiber_ids": [
+            8228,
+            53769,
+            8818
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 42646,
+          "positive": 21677,
+          "negative": 20969,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_TF_right",
+            "T_EC_right",
+            "T_SLF-II_right"
+          ],
+          "top_fiber_ids": [
+            99903,
+            57871,
+            24877
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 10065,
+          "positive": 5105,
+          "negative": 4960,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC4_comm",
+            "T_CC6_comm"
+          ],
+          "top_fiber_ids": [
+            35053,
+            32167,
+            32267
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C698",
+      "label": 0,
+      "total_input_fibers": 95082,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 40499,
+          "positive": 20539,
+          "negative": 19960,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_left",
+            "T_TP_left",
+            "T_ICP_left"
+          ],
+          "top_fiber_ids": [
+            66380,
+            65556,
+            122406
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 46167,
+          "positive": 23817,
+          "negative": 22350,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_TF_right",
+            "T_AF_right",
+            "T_PLIC_right"
+          ],
+          "top_fiber_ids": [
+            120442,
+            2397,
+            120647
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 8416,
+          "positive": 4093,
+          "negative": 4323,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC4_comm",
+            "T_CC6_comm"
+          ],
+          "top_fiber_ids": [
+            32099,
+            28693,
+            31875
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "C714",
+      "label": 0,
+      "total_input_fibers": 81971,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 33195,
+          "positive": 16267,
+          "negative": 16928,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_left",
+            "T_MdLF_left",
+            "T_TO_left"
+          ],
+          "top_fiber_ids": [
+            38341,
+            105552,
+            48336
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 39517,
+          "positive": 20411,
+          "negative": 19106,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_right",
+            "T_PLIC_right",
+            "T_AF_right"
+          ],
+          "top_fiber_ids": [
+            37599,
+            77125,
+            77161
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 9259,
+          "positive": 4739,
+          "negative": 4520,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC6_comm",
+            "T_CC1_comm"
+          ],
+          "top_fiber_ids": [
+            31325,
+            30364,
+            31381
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P018",
+      "label": 1,
+      "total_input_fibers": 86812,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 34570,
+          "positive": 16984,
+          "negative": 17586,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_SO_left",
+            "T_PLIC_left",
+            "T_TO_left"
+          ],
+          "top_fiber_ids": [
+            50875,
+            584,
+            23181
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 41999,
+          "positive": 21971,
+          "negative": 20028,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_SP_right",
+            "T_SLF-III_right",
+            "T_SLF-II_right"
+          ],
+          "top_fiber_ids": [
+            60126,
+            58338,
+            60527
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 10243,
+          "positive": 5302,
+          "negative": 4941,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC4_comm",
+            "T_CC5_comm",
+            "T_CC6_comm"
+          ],
+          "top_fiber_ids": [
+            30500,
+            31881,
+            33357
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P038",
+      "label": 1,
+      "total_input_fibers": 96219,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 38996,
+          "positive": 19832,
+          "negative": 19164,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_ICP_left",
+            "T_PLIC_left",
+            "T_AF_left"
+          ],
+          "top_fiber_ids": [
+            6182,
+            48087,
+            6178
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 46635,
+          "positive": 22251,
+          "negative": 24384,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_SP_right",
+            "T_EC_right",
+            "T_TF_right"
+          ],
+          "top_fiber_ids": [
+            123654,
+            124354,
+            122559
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 10588,
+          "positive": 5495,
+          "negative": 5093,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC4_comm",
+            "T_CC6_comm"
+          ],
+          "top_fiber_ids": [
+            37702,
+            36764,
+            37636
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P041",
+      "label": 1,
+      "total_input_fibers": 74527,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 31414,
+          "positive": 15654,
+          "negative": 15760,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_ICP_left",
+            "T_CR-P_left",
+            "T_PLIC_left"
+          ],
+          "top_fiber_ids": [
+            38817,
+            38734,
+            8023
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 35338,
+          "positive": 16751,
+          "negative": 18587,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_right",
+            "T_EC_right",
+            "T_AF_right"
+          ],
+          "top_fiber_ids": [
+            73538,
+            94010,
+            33999
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 7775,
+          "positive": 3817,
+          "negative": 3958,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC6_comm",
+            "T_CC4_comm"
+          ],
+          "top_fiber_ids": [
+            29306,
+            31437,
+            28808
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P043",
+      "label": 1,
+      "total_input_fibers": 99563,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 42281,
+          "positive": 21075,
+          "negative": 21206,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_left",
+            "T_CR-P_left",
+            "T_TP_left"
+          ],
+          "top_fiber_ids": [
+            85422,
+            53701,
+            60770
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 47856,
+          "positive": 24729,
+          "negative": 23127,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_EC_right",
+            "T_PLIC_right",
+            "T_CST_right"
+          ],
+          "top_fiber_ids": [
+            95987,
+            46617,
+            127919
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 9426,
+          "positive": 4779,
+          "negative": 4647,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC4_comm",
+            "T_CC6_comm"
+          ],
+          "top_fiber_ids": [
+            40220,
+            40329,
+            38320
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P061",
+      "label": 1,
+      "total_input_fibers": 89756,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 37384,
+          "positive": 18691,
+          "negative": 18693,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_ICP_left",
+            "T_PLIC_left",
+            "T_CR-P_left"
+          ],
+          "top_fiber_ids": [
+            63736,
+            62526,
+            61511
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 44297,
+          "positive": 23322,
+          "negative": 20975,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_right",
+            "T_EC_right",
+            "T_SLF-III_right"
+          ],
+          "top_fiber_ids": [
+            34866,
+            34945,
+            34682
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 8075,
+          "positive": 4129,
+          "negative": 3946,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC4_comm",
+            "T_CC5_comm",
+            "T_CC1_comm"
+          ],
+          "top_fiber_ids": [
+            28961,
+            28043,
+            28001
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P070",
+      "label": 1,
+      "total_input_fibers": 78764,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 32616,
+          "positive": 16061,
+          "negative": 16555,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_EC_left",
+            "T_CR-P_left",
+            "T_PLIC_left"
+          ],
+          "top_fiber_ids": [
+            44014,
+            32129,
+            10669
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 39124,
+          "positive": 20118,
+          "negative": 19006,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_right",
+            "T_PLIC_right",
+            "T_AF_right"
+          ],
+          "top_fiber_ids": [
+            104750,
+            44172,
+            77164
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 7024,
+          "positive": 3555,
+          "negative": 3469,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC1_comm",
+            "T_CC6_comm",
+            "T_CC4_comm"
+          ],
+          "top_fiber_ids": [
+            27017,
+            30331,
+            29260
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P098",
+      "label": 1,
+      "total_input_fibers": 87839,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 35852,
+          "positive": 17843,
+          "negative": 18009,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_left",
+            "T_CR-P_left",
+            "T_AF_left"
+          ],
+          "top_fiber_ids": [
+            67774,
+            112460,
+            36986
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 45534,
+          "positive": 20785,
+          "negative": 24749,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_TO_right",
+            "T_TP_right",
+            "T_MdLF_right"
+          ],
+          "top_fiber_ids": [
+            75343,
+            79351,
+            80146
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 6453,
+          "positive": 3254,
+          "negative": 3199,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC1_comm",
+            "T_CC4_comm",
+            "T_CC5_comm"
+          ],
+          "top_fiber_ids": [
+            25593,
+            25802,
+            24908
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P120",
+      "label": 1,
+      "total_input_fibers": 91162,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 39826,
+          "positive": 19909,
+          "negative": 19917,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_left",
+            "T_AF_left",
+            "T_CR-P_left"
+          ],
+          "top_fiber_ids": [
+            46923,
+            71207,
+            44696
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 41800,
+          "positive": 21665,
+          "negative": 20135,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_CR-P_right",
+            "T_AF_right",
+            "T_SO_right"
+          ],
+          "top_fiber_ids": [
+            115634,
+            52657,
+            42832
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 9536,
+          "positive": 4753,
+          "negative": 4783,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC6_comm",
+            "T_CC4_comm",
+            "T_CC5_comm"
+          ],
+          "top_fiber_ids": [
+            38262,
+            37031,
+            37906
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P141",
+      "label": 1,
+      "total_input_fibers": 79948,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 32477,
+          "positive": 16361,
+          "negative": 16116,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_left",
+            "T_CR-P_left",
+            "T_SP_left"
+          ],
+          "top_fiber_ids": [
+            68082,
+            46153,
+            49594
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 41651,
+          "positive": 20358,
+          "negative": 21293,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_EC_right",
+            "T_CR-P_right",
+            "T_SLF-II_right"
+          ],
+          "top_fiber_ids": [
+            98432,
+            98459,
+            98486
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 5820,
+          "positive": 2796,
+          "negative": 3024,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC5_comm",
+            "T_CC1_comm",
+            "T_CC4_comm"
+          ],
+          "top_fiber_ids": [
+            26643,
+            26440,
+            29768
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "P159",
+      "label": 1,
+      "total_input_fibers": 90987,
+      "regions": [
+        {
+          "region": "Left",
+          "streamlines": 37458,
+          "positive": 18833,
+          "negative": 18625,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_PLIC_left",
+            "T_AF_left",
+            "T_CR-P_left"
+          ],
+          "top_fiber_ids": [
+            84245,
+            117256,
+            117439
+          ]
+        },
+        {
+          "region": "Right",
+          "streamlines": 42445,
+          "positive": 22256,
+          "negative": 20189,
+          "zero": 0,
+          "tracts": 25,
+          "top_tracts_by_mean_abs": [
+            "T_SP_right",
+            "T_SLF-III_right",
+            "T_CR-P_right"
+          ],
+          "top_fiber_ids": [
+            97267,
+            116173,
+            57896
+          ]
+        },
+        {
+          "region": "Commissural",
+          "streamlines": 11084,
+          "positive": 5645,
+          "negative": 5439,
+          "zero": 0,
+          "tracts": 8,
+          "top_tracts_by_mean_abs": [
+            "T_CC4_comm",
+            "T_CC5_comm",
+            "T_CC7_comm"
+          ],
+          "top_fiber_ids": [
+            36008,
+            38087,
+            35590
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "status": "completed",
+  "subjects": [
+    "P098",
+    "C660"
+  ],
+  "atlas_curated_clusters": 510,
+  "atlas_tract_categories": 33,
+  "atlas_fibers": 523696,
+  "atlas_region_fibers": {
+    "Commissural": 61549,
+    "Left": 232694,
+    "Right": 229453
+  },
+  "out_of_grid_atlas_fibers": 0,
+  "historical_negative_index_wraps": 0,
+  "hemisphere_ties": 65,
+  "encoder_calibration": [
+    {
+      "subject": "P098",
+      "fibers": 64,
+      "max_abs_embedding_error": 1.3322676295501878e-15,
+      "pixel_coordinates_exact": true
+    },
+    {
+      "subject": "C660",
+      "fibers": 64,
+      "max_abs_embedding_error": 8.881784197001252e-16,
+      "pixel_coordinates_exact": true
+    }
+  ],
+  "hotspot_coverage": [
+    {
+      "subject": "P098",
+      "region": "Commissural",
+      "hotspot_occupied_pixels": 43,
+      "exact_atlas_pixel_coverage": 0.9534883720930233,
+      "visible_atlas_background_coverage": 1.0,
+      "hotspot_mask_unchanged": true
+    },
+    {
+      "subject": "P098",
+      "region": "Left",
+      "hotspot_occupied_pixels": 85,
+      "exact_atlas_pixel_coverage": 1.0,
+      "visible_atlas_background_coverage": 1.0,
+      "hotspot_mask_unchanged": true
+    },
+    {
+      "subject": "P098",
+      "region": "Right",
+      "hotspot_occupied_pixels": 203,
+      "exact_atlas_pixel_coverage": 1.0,
+      "visible_atlas_background_coverage": 1.0,
+      "hotspot_mask_unchanged": true
+    },
+    {
+      "subject": "C660",
+      "region": "Commissural",
+      "hotspot_occupied_pixels": 46,
+      "exact_atlas_pixel_coverage": 0.717391304347826,
+      "visible_atlas_background_coverage": 1.0,
+      "hotspot_mask_unchanged": true
+    },
+    {
+      "subject": "C660",
+      "region": "Left",
+      "hotspot_occupied_pixels": 168,
+      "exact_atlas_pixel_coverage": 1.0,
+      "visible_atlas_background_coverage": 1.0,
+      "hotspot_mask_unchanged": true
+    },
+    {
+      "subject": "C660",
+      "region": "Right",
+      "hotspot_occupied_pixels": 17,
+      "exact_atlas_pixel_coverage": 0.058823529411764705,
+      "visible_atlas_background_coverage": 0.29411764705882354,
+      "hotspot_mask_unchanged": true
+    }
+  ],
+  "all_original_subject_files_sha256_unchanged": true,
+  "model_retrained": false,
+  "subject_classifier_input_changed": false,
+  "atlas_background_type": "Fixed ORG curated fiber density after same pretrained DGCNN embedding, with display-only Gaussian sigma0.8 and log normalization",
+  "reference_label_method": "Curated atlas MRML labels; merge Sup subclasses and intra-CBLM groups to match existing33 categories; h/c rules and40-point hemisphere majority from original pipeline",
+  "encoder_weights": "/data05/learn2reg/tanjiaxue/TractoMFormer/Spectral-embedding/embed_tools/Tractofomer-Optimization/OPT/weights/Atlas-250.pt",
+  "encoder_weights_sha256": "2aabd73a6abd7bb61d1ced1667ab869ed61f8ecc2c94577a2faea071af2cd7f3",
+  "source_atlas": "/data05/learn2reg/ORG_atlases/ORG-800FC-100HCP",
+  "display_rotation_clockwise": 90,
+  "seconds": 120.89137411117554
+}

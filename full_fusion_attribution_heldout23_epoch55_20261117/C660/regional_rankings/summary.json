@@ -1,0 +1,61 @@
+{
+  "subject": "C660",
+  "label": 0,
+  "total_input_fibers": 88550,
+  "regions": [
+    {
+      "region": "Left",
+      "streamlines": 38582,
+      "positive": 18967,
+      "negative": 19615,
+      "zero": 0,
+      "tracts": 25,
+      "top_tracts_by_mean_abs": [
+        "T_AF_left",
+        "T_PLIC_left",
+        "T_EC_left"
+      ],
+      "top_fiber_ids": [
+        78761,
+        78298,
+        37797
+      ]
+    },
+    {
+      "region": "Right",
+      "streamlines": 41921,
+      "positive": 22317,
+      "negative": 19604,
+      "zero": 0,
+      "tracts": 25,
+      "top_tracts_by_mean_abs": [
+        "T_PLIC_right",
+        "T_TO_right",
+        "T_SO_right"
+      ],
+      "top_fiber_ids": [
+        38109,
+        20974,
+        19158
+      ]
+    },
+    {
+      "region": "Commissural",
+      "streamlines": 8047,
+      "positive": 4030,
+      "negative": 4017,
+      "zero": 0,
+      "tracts": 8,
+      "top_tracts_by_mean_abs": [
+        "T_CC4_comm",
+        "T_CC5_comm",
+        "T_CC6_comm"
+      ],
+      "top_fiber_ids": [
+        29833,
+        30546,
+        29122
+      ]
+    }
+  ]
+}

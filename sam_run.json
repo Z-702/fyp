@@ -1,0 +1,23 @@
+{
+  "code": "/data05/learn2reg/tanjiaxue/fyp/da_sam_v1_20261112_191226",
+  "result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_da_sam_v1_20261112_191226",
+  "logs": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_da_sam_v1_20261112_191226",
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/da_sam_v1_20261112_191226/manifest.json",
+  "name": "ALS_da_sam_v1_20261112_191226",
+  "reference": "71.11% two-fold full-DA step-budget baseline",
+  "rho": 0.05,
+  "adaptive": false,
+  "base_optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.05,
+  "folds": [
+    0,
+    1
+  ],
+  "max_updates_per_fold": 1600,
+  "warmup_updates": 80,
+  "eval_updates": 40,
+  "mixup_probability": 0.5,
+  "drop_path": 0.3,
+  "gradient_passes_per_update": 2
+}

@@ -1,0 +1,31 @@
+{
+  "code_root": "/data05/learn2reg/tanjiaxue/fyp/heatmap_cross75_epoch55_v1_20261116_153353",
+  "output_root": "/data05/learn2reg/tanjiaxue/fyp/analysis/heatmap_cross75_epoch55_v1_20261116_153353",
+  "model_code": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_epoch200_v1_20261115_141115/stream75_seed1",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "source_notebook": "/data05/learn2reg/tanjiaxue/TractoMFormer/TractoFormer-MVIT-main/evaluation_stream.ipynb",
+  "subjects": [
+    "C027",
+    "P018",
+    "C308",
+    "P141"
+  ],
+  "gpu": 2,
+  "checkpoint_epoch": 55,
+  "checkpoint_accuracy": 0.8260869565217391,
+  "regions": [
+    "Commissural",
+    "Left",
+    "Right"
+  ],
+  "core_percentile": {
+    "Commissural": 93.0,
+    "Left": 97.5,
+    "Right": 97.5
+  },
+  "component_score": "mean",
+  "min_area": 50,
+  "top_components": 1,
+  "midline_x_policy": "legacy median over source polydata points; additionalgeometryfilteredexports only",
+  "note": "Attention is descriptive,not proof of causal ALS pathology. Input gradient covers the full Cross model. No transpose is applied to model arrays; mapping verified against input density."
+}

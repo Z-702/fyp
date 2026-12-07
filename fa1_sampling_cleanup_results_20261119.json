@@ -1,0 +1,56 @@
+{
+  "audit": "/data05/learn2reg/tanjiaxue/fyp/archive/cleanup_FA1_sampling_20261119.json",
+  "status": "completed",
+  "freed_bytes": 11717246756,
+  "weights_removed": 4,
+  "datasets_removed": [
+    {
+      "path": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified80_fa1_v1_20261118_190841",
+      "bytes": 4380142515,
+      "files": 12491
+    },
+    {
+      "path": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified90_fa1_v1_20261118_191733",
+      "bytes": 4816145673,
+      "files": 12491
+    }
+  ],
+  "final_results": [
+    {
+      "ratio": "75",
+      "fold_mean": {
+        "accuracy": 0.6739130434782609,
+        "f1_als": 0.6111111111111112,
+        "roc_auc": 0.7596153846153846,
+        "recall_als": 0.5681818181818181,
+        "specificity": 0.7596153846153846,
+        "balanced_accuracy": 0.6638986013986014,
+        "precision_als": 0.6625
+      }
+    },
+    {
+      "ratio": "80",
+      "fold_mean": {
+        "accuracy": 0.6956521739130435,
+        "f1_als": 0.5824561403508772,
+        "roc_auc": 0.683100233100233,
+        "recall_als": 0.4727272727272727,
+        "specificity": 0.8782051282051282,
+        "balanced_accuracy": 0.6754662004662005,
+        "precision_als": 0.775
+      }
+    },
+    {
+      "ratio": "90",
+      "fold_mean": {
+        "accuracy": 0.6739130434782609,
+        "f1_als": 0.4409090909090909,
+        "roc_auc": 0.722086247086247,
+        "recall_als": 0.36818181818181817,
+        "specificity": 0.9166666666666667,
+        "balanced_accuracy": 0.6424242424242425,
+        "precision_als": 0.8888888888888888
+      }
+    }
+  ]
+}

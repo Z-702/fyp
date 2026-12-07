@@ -1,0 +1,18 @@
+{
+  "code_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_wd010_3fold_v1_20261128_154718",
+  "plan": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_wd010_3fold_v1_20261128_154718/plan.json",
+  "pid": 988454,
+  "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_wd010_3fold_v1_20261128_154718/nohup_after_reboot_20261130_150810.log",
+  "comparison_json": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_wd010_3fold_v1_20261128_154718/comparison.json",
+  "comparison_csv": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_wd010_3fold_v1_20261128_154718/comparison.csv",
+  "folds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 200,
+  "gpu": 0,
+  "started_unix": 1795852048.3787775,
+  "previous_controller_pid": 2256388,
+  "restarted_after_reboot_unix": 1796022490.2785509
+}

@@ -1,0 +1,367 @@
+{
+  "subject": "P038",
+  "label": 1,
+  "baseline_p_als": 0.5046737790107727,
+  "input_fibers": 96219,
+  "original_vtp": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137/P038/tracts/P038.vtp",
+  "map_density_exact": true,
+  "geometry_all_selected_vertices_exact": true,
+  "source_cell_order_preserved": true,
+  "top_n": 100,
+  "threshold_results": [
+    {
+      "region": "Commissural",
+      "variant": "raw",
+      "percentile": 95,
+      "threshold": 0.005239759266654792,
+      "selected_pixels": 284,
+      "selected_fibers": 353,
+      "core_added_pixels": 0,
+      "top_tracts": [
+        {
+          "tract_name": "T_CC4_comm",
+          "selected_fibers": 128,
+          "eligible_fibers": 826,
+          "selection_fraction": 0.1549636803874092
+        },
+        {
+          "tract_name": "T_CC5_comm",
+          "selected_fibers": 84,
+          "eligible_fibers": 687,
+          "selection_fraction": 0.1222707423580786
+        },
+        {
+          "tract_name": "T_CC3_comm",
+          "selected_fibers": 64,
+          "eligible_fibers": 2120,
+          "selection_fraction": 0.03018867924528302
+        },
+        {
+          "tract_name": "T_CC6_comm",
+          "selected_fibers": 49,
+          "eligible_fibers": 2366,
+          "selection_fraction": 0.020710059171597635
+        },
+        {
+          "tract_name": "T_CC2_comm",
+          "selected_fibers": 26,
+          "eligible_fibers": 2946,
+          "selection_fraction": 0.008825526137135099
+        }
+      ]
+    },
+    {
+      "region": "Commissural",
+      "variant": "core",
+      "percentile": 95,
+      "threshold": 0.005239759266654792,
+      "selected_pixels": 0,
+      "selected_fibers": 0,
+      "core_added_pixels": 0,
+      "top_tracts": []
+    },
+    {
+      "region": "Left",
+      "variant": "raw",
+      "percentile": 95,
+      "threshold": 0.0002261499416517438,
+      "selected_pixels": 938,
+      "selected_fibers": 1601,
+      "core_added_pixels": 0,
+      "top_tracts": [
+        {
+          "tract_name": "T_CBLM_left",
+          "selected_fibers": 548,
+          "eligible_fibers": 8970,
+          "selection_fraction": 0.06109253065774805
+        },
+        {
+          "tract_name": "T_Sup_left",
+          "selected_fibers": 396,
+          "eligible_fibers": 15450,
+          "selection_fraction": 0.025631067961165047
+        },
+        {
+          "tract_name": "T_ICP_left",
+          "selected_fibers": 128,
+          "eligible_fibers": 222,
+          "selection_fraction": 0.5765765765765766
+        },
+        {
+          "tract_name": "T_MdLF_left",
+          "selected_fibers": 108,
+          "eligible_fibers": 1528,
+          "selection_fraction": 0.07068062827225131
+        },
+        {
+          "tract_name": "T_AF_left",
+          "selected_fibers": 71,
+          "eligible_fibers": 658,
+          "selection_fraction": 0.10790273556231003
+        }
+      ]
+    },
+    {
+      "region": "Left",
+      "variant": "core",
+      "percentile": 95,
+      "threshold": 0.0002261499416517438,
+      "selected_pixels": 0,
+      "selected_fibers": 0,
+      "core_added_pixels": 0,
+      "top_tracts": []
+    },
+    {
+      "region": "Right",
+      "variant": "raw",
+      "percentile": 95,
+      "threshold": 7.688176049555138e-05,
+      "selected_pixels": 1060,
+      "selected_fibers": 1957,
+      "core_added_pixels": 0,
+      "top_tracts": [
+        {
+          "tract_name": "T_Sup_right",
+          "selected_fibers": 632,
+          "eligible_fibers": 21579,
+          "selection_fraction": 0.029287733444552575
+        },
+        {
+          "tract_name": "T_TF_right",
+          "selected_fibers": 359,
+          "eligible_fibers": 1854,
+          "selection_fraction": 0.19363538295577132
+        },
+        {
+          "tract_name": "T_SLF-II_right",
+          "selected_fibers": 205,
+          "eligible_fibers": 1528,
+          "selection_fraction": 0.13416230366492146
+        },
+        {
+          "tract_name": "T_CB_right",
+          "selected_fibers": 170,
+          "eligible_fibers": 1515,
+          "selection_fraction": 0.11221122112211221
+        },
+        {
+          "tract_name": "T_CR-F_right",
+          "selected_fibers": 94,
+          "eligible_fibers": 579,
+          "selection_fraction": 0.16234887737478412
+        }
+      ]
+    },
+    {
+      "region": "Right",
+      "variant": "core",
+      "percentile": 95,
+      "threshold": 7.688176049555138e-05,
+      "selected_pixels": 0,
+      "selected_fibers": 0,
+      "core_added_pixels": 0,
+      "top_tracts": []
+    },
+    {
+      "region": "Commissural",
+      "variant": "raw",
+      "percentile": 90,
+      "threshold": 0.003441228351702458,
+      "selected_pixels": 567,
+      "selected_fibers": 767,
+      "core_added_pixels": 0,
+      "top_tracts": [
+        {
+          "tract_name": "T_CC4_comm",
+          "selected_fibers": 197,
+          "eligible_fibers": 826,
+          "selection_fraction": 0.23849878934624696
+        },
+        {
+          "tract_name": "T_CC5_comm",
+          "selected_fibers": 193,
+          "eligible_fibers": 687,
+          "selection_fraction": 0.28093158660844253
+        },
+        {
+          "tract_name": "T_CC6_comm",
+          "selected_fibers": 145,
+          "eligible_fibers": 2366,
+          "selection_fraction": 0.06128486897717667
+        },
+        {
+          "tract_name": "T_CC3_comm",
+          "selected_fibers": 135,
+          "eligible_fibers": 2120,
+          "selection_fraction": 0.06367924528301887
+        },
+        {
+          "tract_name": "T_CC2_comm",
+          "selected_fibers": 90,
+          "eligible_fibers": 2946,
+          "selection_fraction": 0.03054989816700611
+        }
+      ]
+    },
+    {
+      "region": "Commissural",
+      "variant": "core",
+      "percentile": 90,
+      "threshold": 0.003441228351702458,
+      "selected_pixels": 0,
+      "selected_fibers": 0,
+      "core_added_pixels": 0,
+      "top_tracts": []
+    },
+    {
+      "region": "Left",
+      "variant": "raw",
+      "percentile": 90,
+      "threshold": 0.00016015981798089566,
+      "selected_pixels": 1875,
+      "selected_fibers": 3540,
+      "core_added_pixels": 0,
+      "top_tracts": [
+        {
+          "tract_name": "T_CBLM_left",
+          "selected_fibers": 1114,
+          "eligible_fibers": 8970,
+          "selection_fraction": 0.1241917502787068
+        },
+        {
+          "tract_name": "T_Sup_left",
+          "selected_fibers": 935,
+          "eligible_fibers": 15450,
+          "selection_fraction": 0.06051779935275081
+        },
+        {
+          "tract_name": "T_MdLF_left",
+          "selected_fibers": 234,
+          "eligible_fibers": 1528,
+          "selection_fraction": 0.1531413612565445
+        },
+        {
+          "tract_name": "T_ILF_left",
+          "selected_fibers": 216,
+          "eligible_fibers": 2624,
+          "selection_fraction": 0.08231707317073171
+        },
+        {
+          "tract_name": "T_ICP_left",
+          "selected_fibers": 151,
+          "eligible_fibers": 222,
+          "selection_fraction": 0.6801801801801802
+        }
+      ]
+    },
+    {
+      "region": "Left",
+      "variant": "core",
+      "percentile": 90,
+      "threshold": 0.00016015981798089566,
+      "selected_pixels": 0,
+      "selected_fibers": 0,
+      "core_added_pixels": 0,
+      "top_tracts": []
+    },
+    {
+      "region": "Right",
+      "variant": "raw",
+      "percentile": 90,
+      "threshold": 5.3650680454756136e-05,
+      "selected_pixels": 2119,
+      "selected_fibers": 4183,
+      "core_added_pixels": 0,
+      "top_tracts": [
+        {
+          "tract_name": "T_Sup_right",
+          "selected_fibers": 1518,
+          "eligible_fibers": 21579,
+          "selection_fraction": 0.07034616988739052
+        },
+        {
+          "tract_name": "T_TF_right",
+          "selected_fibers": 586,
+          "eligible_fibers": 1854,
+          "selection_fraction": 0.31607335490830635
+        },
+        {
+          "tract_name": "T_SLF-II_right",
+          "selected_fibers": 433,
+          "eligible_fibers": 1528,
+          "selection_fraction": 0.2833769633507853
+        },
+        {
+          "tract_name": "T_CB_right",
+          "selected_fibers": 309,
+          "eligible_fibers": 1515,
+          "selection_fraction": 0.20396039603960395
+        },
+        {
+          "tract_name": "T_SLF-III_right",
+          "selected_fibers": 169,
+          "eligible_fibers": 764,
+          "selection_fraction": 0.2212041884816754
+        }
+      ]
+    },
+    {
+      "region": "Right",
+      "variant": "core",
+      "percentile": 90,
+      "threshold": 5.3650680454756136e-05,
+      "selected_pixels": 67,
+      "selected_fibers": 216,
+      "core_added_pixels": 2,
+      "top_tracts": [
+        {
+          "tract_name": "T_SLF-III_right",
+          "selected_fibers": 88,
+          "eligible_fibers": 764,
+          "selection_fraction": 0.11518324607329843
+        },
+        {
+          "tract_name": "T_SLF-II_right",
+          "selected_fibers": 39,
+          "eligible_fibers": 1528,
+          "selection_fraction": 0.025523560209424083
+        },
+        {
+          "tract_name": "T_SP_right",
+          "selected_fibers": 32,
+          "eligible_fibers": 128,
+          "selection_fraction": 0.25
+        },
+        {
+          "tract_name": "T_Sup_right",
+          "selected_fibers": 19,
+          "eligible_fibers": 21579,
+          "selection_fraction": 0.0008804856573520552
+        },
+        {
+          "tract_name": "T_CB_right",
+          "selected_fibers": 18,
+          "eligible_fibers": 1515,
+          "selection_fraction": 0.011881188118811881
+        }
+      ]
+    }
+  ],
+  "vtk_paths": [
+    "P038/streamlines/Commissural/P038_Commissural_rank_top100_abs.vtk",
+    "P038/streamlines/Left/P038_Left_rank_top100_abs.vtk",
+    "P038/streamlines/Right/P038_Right_rank_top100_abs.vtk",
+    "P038/streamlines/Commissural/P038_Commissural_P95_raw.vtk",
+    "P038/streamlines/Commissural/P038_Commissural_P95_core.vtk",
+    "P038/streamlines/Left/P038_Left_P95_raw.vtk",
+    "P038/streamlines/Left/P038_Left_P95_core.vtk",
+    "P038/streamlines/Right/P038_Right_P95_raw.vtk",
+    "P038/streamlines/Right/P038_Right_P95_core.vtk",
+    "P038/streamlines/Commissural/P038_Commissural_P90_raw.vtk",
+    "P038/streamlines/Commissural/P038_Commissural_P90_core.vtk",
+    "P038/streamlines/Left/P038_Left_P90_raw.vtk",
+    "P038/streamlines/Left/P038_Left_P90_core.vtk",
+    "P038/streamlines/Right/P038_Right_P90_raw.vtk",
+    "P038/streamlines/Right/P038_Right_P90_core.vtk"
+  ]
+}

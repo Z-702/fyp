@@ -1,0 +1,9 @@
+P018 self_final Left: 591 selected / 34570 eligible; not causal pathology evidence
+T_Sup_left	selected=281	eligible=14525	fraction=0.019346
+T_ILF_left	selected=234	eligible=2082	fraction=0.112392
+T_SO_left	selected=31	eligible=51	fraction=0.607843
+T_TO_left	selected=29	eligible=188	fraction=0.154255
+T_MdLF_left	selected=12	eligible=1653	fraction=0.007260
+T_TP_left	selected=2	eligible=447	fraction=0.004474
+T_CR-P_left	selected=1	eligible=152	fraction=0.006579
+T_CB_left	selected=1	eligible=1502	fraction=0.000666

@@ -1,0 +1,7 @@
+C027 legacy_self320 Left: 597 selected / 40450 eligible; not causal pathology evidence
+T_Sup_left	selected=276	eligible=18799	fraction=0.014682
+T_ILF_left	selected=266	eligible=2075	fraction=0.128193
+T_SO_left	selected=28	eligible=106	fraction=0.264151
+T_TO_left	selected=14	eligible=205	fraction=0.068293
+T_CBLM_left	selected=12	eligible=7775	fraction=0.001543
+T_MdLF_left	selected=1	eligible=1259	fraction=0.000794

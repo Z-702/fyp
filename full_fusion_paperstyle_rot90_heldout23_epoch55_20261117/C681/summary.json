@@ -1,0 +1,153 @@
+{
+  "subject": "C681",
+  "label": 0,
+  "baseline_p_als": 0.6014050841331482,
+  "records": [
+    {
+      "subject": "C681",
+      "label": 0,
+      "region": "Commissural",
+      "percentile": 99.0,
+      "sigma": 6.0,
+      "threshold": 0.002102934380752201,
+      "all_components": 1,
+      "selected_display_pixels": 340,
+      "selected_occupied_pixels": 59,
+      "selected_fibers": 71,
+      "eligible_fibers": 10065,
+      "fiber_fraction": 0.007054148037754595,
+      "retained_original_abs_fiber_sensitivity_share": 0.04630408864892195,
+      "top_tracts": [
+        {
+          "tract_name": "T_CC4_comm",
+          "selected_fibers": 44,
+          "eligible_fibers": 878,
+          "selected_abs_sensitivity": 0.10705690854903725,
+          "selection_fraction": 0.05011389521640091
+        },
+        {
+          "tract_name": "T_CC5_comm",
+          "selected_fibers": 18,
+          "eligible_fibers": 1067,
+          "selected_abs_sensitivity": 0.049638459952345976,
+          "selection_fraction": 0.016869728209934397
+        },
+        {
+          "tract_name": "T_CC6_comm",
+          "selected_fibers": 9,
+          "eligible_fibers": 2215,
+          "selected_abs_sensitivity": 0.023463478029448263,
+          "selection_fraction": 0.004063205417607223
+        }
+      ]
+    },
+    {
+      "subject": "C681",
+      "label": 0,
+      "region": "Left",
+      "percentile": 99.0,
+      "sigma": 6.0,
+      "threshold": 0.00031022282331560116,
+      "all_components": 2,
+      "selected_display_pixels": 238,
+      "selected_occupied_pixels": 175,
+      "selected_fibers": 319,
+      "eligible_fibers": 34713,
+      "fiber_fraction": 0.009189640768588136,
+      "retained_original_abs_fiber_sensitivity_share": 0.036909431566715944,
+      "top_tracts": [
+        {
+          "tract_name": "T_MdLF_left",
+          "selected_fibers": 127,
+          "eligible_fibers": 1336,
+          "selected_abs_sensitivity": 0.052409174751398155,
+          "selection_fraction": 0.09505988023952096
+        },
+        {
+          "tract_name": "T_AF_left",
+          "selected_fibers": 63,
+          "eligible_fibers": 819,
+          "selected_abs_sensitivity": 0.02555044202641148,
+          "selection_fraction": 0.07692307692307693
+        },
+        {
+          "tract_name": "T_Sup_left",
+          "selected_fibers": 57,
+          "eligible_fibers": 12654,
+          "selected_abs_sensitivity": 0.02492205416173166,
+          "selection_fraction": 0.0045045045045045045
+        },
+        {
+          "tract_name": "T_PLIC_left",
+          "selected_fibers": 38,
+          "eligible_fibers": 157,
+          "selected_abs_sensitivity": 0.01704074746840821,
+          "selection_fraction": 0.24203821656050956
+        },
+        {
+          "tract_name": "T_CR-P_left",
+          "selected_fibers": 16,
+          "eligible_fibers": 84,
+          "selected_abs_sensitivity": 0.00610711188779762,
+          "selection_fraction": 0.19047619047619047
+        }
+      ]
+    },
+    {
+      "subject": "C681",
+      "label": 0,
+      "region": "Right",
+      "percentile": 99.0,
+      "sigma": 6.0,
+      "threshold": 0.0005282521038076658,
+      "all_components": 1,
+      "selected_display_pixels": 355,
+      "selected_occupied_pixels": 196,
+      "selected_fibers": 313,
+      "eligible_fibers": 42646,
+      "fiber_fraction": 0.0073394925667120015,
+      "retained_original_abs_fiber_sensitivity_share": 0.030198010228608588,
+      "top_tracts": [
+        {
+          "tract_name": "T_TF_right",
+          "selected_fibers": 234,
+          "eligible_fibers": 1906,
+          "selected_abs_sensitivity": 0.14642632274995804,
+          "selection_fraction": 0.12277019937040923
+        },
+        {
+          "tract_name": "T_CB_right",
+          "selected_fibers": 46,
+          "eligible_fibers": 1360,
+          "selected_abs_sensitivity": 0.02399201067751467,
+          "selection_fraction": 0.033823529411764704
+        },
+        {
+          "tract_name": "T_CR-F_right",
+          "selected_fibers": 13,
+          "eligible_fibers": 861,
+          "selected_abs_sensitivity": 0.0078931465888027,
+          "selection_fraction": 0.015098722415795587
+        },
+        {
+          "tract_name": "T_AF_right",
+          "selected_fibers": 11,
+          "eligible_fibers": 695,
+          "selected_abs_sensitivity": 0.0066072277151034324,
+          "selection_fraction": 0.015827338129496403
+        },
+        {
+          "tract_name": "T_SLF-II_right",
+          "selected_fibers": 7,
+          "eligible_fibers": 462,
+          "selected_abs_sensitivity": 0.004510558902681535,
+          "selection_fraction": 0.015151515151515152
+        }
+      ]
+    }
+  ],
+  "original_magnitude_reconstruction_exact": true,
+  "rotation_inverse_exact": true,
+  "rotated_pixel_to_original_fiber_correspondence_exact": true,
+  "exported_all_vertices_and_point_order_exact": true
+}

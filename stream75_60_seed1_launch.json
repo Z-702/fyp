@@ -1,0 +1,118 @@
+{
+  "launches": {
+    "stream75_seed1": {
+      "pid": 3096037,
+      "gpu": 3,
+      "arm": "stream75_seed1",
+      "seed": 1,
+      "folds": 10,
+      "sampling_ratio": 0.75,
+      "manifest": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_seed1_v1_20261115_140335/stream75_seed1/manifest.json",
+      "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_seed1_v1_20261115_140335/stream75_seed1/nohup.log",
+      "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_seed1_v1_20261115_140335/stream75_seed1/training",
+      "started_unix": 1794722791.4415262
+    },
+    "stream60_seed1": {
+      "pid": 3096038,
+      "gpu": 4,
+      "arm": "stream60_seed1",
+      "seed": 1,
+      "folds": 10,
+      "sampling_ratio": 0.6,
+      "manifest": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_seed1_v1_20261115_140335/stream60_seed1/manifest.json",
+      "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_seed1_v1_20261115_140335/stream60_seed1/nohup.log",
+      "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_seed1_v1_20261115_140335/stream60_seed1/training",
+      "started_unix": 1794722791.4428463
+    }
+  },
+  "plan": {
+    "created": "2026-11-15T14:03:35.177357+08:00",
+    "code_root": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_seed1_v1_20261115_140335",
+    "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_seed1_v1_20261115_140335",
+    "log_root": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_seed1_v1_20261115_140335",
+    "data_root_c": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified60_v1_20261115_140335",
+    "parent_code": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121",
+    "baseline_result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_tenfold_adamw_v1_20261112_214121/adamw",
+    "original_data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+    "subject_csv": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121/subjects_223_stratified10.csv",
+    "subject_csv_sha256": "04ec754357071987b6c013608844a21648c69af4e4a0bd42c54ade6f88ff1174",
+    "sampling_seed": 20261113,
+    "views": [
+      "da-full",
+      "da-00001",
+      "da-00002",
+      "da-00003",
+      "da-00004",
+      "da-00005",
+      "da-00006",
+      "da-00007",
+      "da-00008",
+      "da-00009",
+      "da-00010"
+    ],
+    "gpus": [
+      3,
+      4
+    ],
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selection": "Same best validation Accuracy rule as existing baseline for paired exploratory comparison; not independent test.",
+    "sampling": "Per existing subject/view/tract retain ceil(0.60*N) original records, nested inside the same fixed75% sample; original DA replacement records preserved.",
+    "sampling_ratio": 0.6,
+    "sampling_reference_ratio": 0.75,
+    "training_seed": 1,
+    "ratio75_data_root": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified75_v1_20261113_155918",
+    "previous_c_result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_cross_bc_tenfold_v1_20261113_155918/C_stream75/training"
+  },
+  "deletion": {
+    "action": "delete_B_training_results",
+    "user_authorized": true,
+    "path": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_cross_bc_tenfold_v1_20261113_155918/B_ffn2",
+    "files": 88,
+    "bytes": 4131686131,
+    "time_unix": 1794722790.7253933,
+    "code_and_logs_retained": true
+  },
+  "cpu_preflight": "both passed",
+  "sampling60_pilot": "passed",
+  "initial_fingerprint": "050b007a4dd5fce8fb5bcba43c7cfff3498cc63c18a3fe1d171038aa40454ea0",
+  "verified_states": {
+    "stream75_seed1": {
+      "status": "training",
+      "child_pid": 3096169,
+      "log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_seed1_v1_20261115_140335/stream75_seed1/training.log",
+      "pid": 3096037,
+      "arm": "stream75_seed1",
+      "gpu": 3,
+      "updated_unix": 1794722810.0336761
+    },
+    "stream60_seed1": {
+      "status": "preparing_inputs",
+      "child_pid": 3096039,
+      "log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_stream75_60_seed1_v1_20261115_140335/stream60_seed1/preparing_inputs.log",
+      "pid": 3096038,
+      "arm": "stream60_seed1",
+      "gpu": 4,
+      "updated_unix": 1794722791.4939094
+    }
+  },
+  "verified_B_deleted": true,
+  "verified_75_smoke": {
+    "status": "passed",
+    "updates": 4,
+    "samples_seen": 71,
+    "partial_batch": 11,
+    "fingerprint": "050b007a4dd5fce8fb5bcba43c7cfff3498cc63c18a3fe1d171038aa40454ea0",
+    "peak_gpu_gib": 11.091696739196777
+  }
+}

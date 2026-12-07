@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "reevaluated_folds": 9,
+  "training_smoke": "passed",
+  "numerical_checks": "passed"
+}

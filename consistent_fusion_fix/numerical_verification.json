@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "parameters": 103187151,
+  "state_dict_compatible": true,
+  "training_forward_bitwise_equal": true,
+  "training_mixed_label_loss_identical": true,
+  "eval_fused_logits_equal_regional_mean": true,
+  "legacy_eval_equal_mean_regional_probabilities": true,
+  "hard_label_CE_and_gradients_match_PyTorch": true,
+  "note": "DropPath/dropout intentionally differ between train/eval modes. The fusion and CE definitions now agree."
+}

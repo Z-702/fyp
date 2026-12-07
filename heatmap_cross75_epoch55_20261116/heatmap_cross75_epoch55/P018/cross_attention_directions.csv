@@ -1,0 +1,7 @@
+query,source,attention_mass
+Commissural,Left,3.8954258485546234e-08
+Commissural,Right,1.0
+Left,Commissural,1.0
+Left,Right,1.1137944331681359e-15
+Right,Commissural,5.9467522078193724e-05
+Right,Left,0.9999405145645142

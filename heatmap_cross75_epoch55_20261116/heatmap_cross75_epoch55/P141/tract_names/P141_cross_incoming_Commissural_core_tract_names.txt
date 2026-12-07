@@ -1,0 +1,3 @@
+P141 cross_incoming Commissural: 420 selected / 5820 eligible; not causal pathology evidence
+T_CC2_comm	selected=419	eligible=1826	fraction=0.229463
+T_CC1_comm	selected=1	eligible=96	fraction=0.010417

@@ -1,0 +1,4 @@
+C027 fullmodel_gradxinput Commissural: 800 selected / 11518 eligible; not causal pathology evidence
+T_CC5_comm	selected=607	eligible=1473	fraction=0.412084
+T_CC4_comm	selected=190	eligible=1084	fraction=0.175277
+T_CC3_comm	selected=3	eligible=1553	fraction=0.001932

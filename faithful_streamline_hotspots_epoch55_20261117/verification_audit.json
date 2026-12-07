@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "script_sha256": {
+    "faithful_streamline_hotspots.py": "b3522e6c61ea8b90c4215907bc259ca18feec6d0ae7a0364260c077788d43496",
+    "verify_individual_hotspot_fibers.py": "0ebd3da840f784b7236f4f1d21bf0e949171413ab0e96c74b2fc168b9a4779a9",
+    "faithful_streamline_hotspots_plan.json": "bbba86e0a4545f9855d800627f8d55677adeafa77d58b4c7ce5ca75de40eec66",
+    "streamline_hotspots_\u4fee\u8ba2\u8bf4\u660e_20261117.md": "9a999242939fc1658c38e8ca717e755704cfb8323f9440d100080fbe378dcf15"
+  },
+  "original_notebook_sha256": "9a3bf2649e67da42fac17bf275af67b6f7c942d2b84edf1bd97e90e4da84d8db",
+  "project_notebook": "/data05/learn2reg/tanjiaxue/TractoMFormer/TractoFormer-MVIT-main/evaluation_stream_fullcross_faithful_20261117.ipynb",
+  "subjects": 4,
+  "heldout_subjects": 3,
+  "real_tract_deletion_experiments": 232,
+  "candidate_subset_experiments": 24,
+  "matched_random_subset_experiments": 120,
+  "individually_checked_candidates": 126,
+  "single_matched_random_controls": 126,
+  "images_exact_to_dataset": true,
+  "all_input_imaging_reconstructed": true,
+  "vtk_readback_passed": true,
+  "slicer_gui_tested": false,
+  "inference_only": true,
+  "original_notebook_unchanged": true,
+  "peak_gpu_gib": 1.2906560897827148
+}

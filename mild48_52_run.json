@@ -1,0 +1,36 @@
+{
+  "code": "/data05/learn2reg/tanjiaxue/fyp/mild48_52_full100_v1_20261110_200207",
+  "result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_mild48_52_full100_v1_20261110_200207",
+  "logs": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_mild48_52_full100_v1_20261110_200207",
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/mild48_52_full100_v1_20261110_200207/manifest.json",
+  "name": "ALS_mild48_52_full100_v1_20261110_200207",
+  "gpu": 7,
+  "epochs_per_fold": 200,
+  "folds": 5,
+  "effective_batch": 20,
+  "microbatch": 10,
+  "seed": 0,
+  "threshold": 0.5,
+  "sampling": {
+    "als_fraction": 0.48,
+    "normal_fraction": 0.52,
+    "als_per_epoch_cycle": [
+      76,
+      77,
+      77,
+      77,
+      77
+    ],
+    "normal_per_epoch_cycle": [
+      84,
+      83,
+      83,
+      83,
+      83
+    ],
+    "replacement": false,
+    "updates_per_epoch": 8
+  },
+  "reference": "Historical full100 Cross, random sampling accuracy67.24%",
+  "deleted_previous_result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_balanced_batch_full100_v1_20261110_163115"
+}

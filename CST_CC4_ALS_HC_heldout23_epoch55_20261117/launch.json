@@ -1,0 +1,8 @@
+{
+  "pid": 799728,
+  "gpu": 2,
+  "started": "2026-11-17T15:49:35.518130",
+  "analysis_only": true,
+  "log": "/data05/learn2reg/tanjiaxue/fyp/analysis/CST_CC4_ALS_HC_heldout23_epoch55_20261117/nohup.log",
+  "expected_subjects": 23
+}

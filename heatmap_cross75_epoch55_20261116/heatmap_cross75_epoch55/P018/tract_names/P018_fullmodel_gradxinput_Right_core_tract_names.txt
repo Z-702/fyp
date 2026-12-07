@@ -1,0 +1,9 @@
+P018 fullmodel_gradxinput Right: 298 selected / 41999 eligible; not causal pathology evidence
+T_SLF-III_right	selected=83	eligible=456	fraction=0.182018
+T_CB_right	selected=57	eligible=1332	fraction=0.042793
+T_SF_right	selected=54	eligible=1150	fraction=0.046957
+T_TF_right	selected=31	eligible=2004	fraction=0.015469
+T_SLF-I_right	selected=22	eligible=233	fraction=0.094421
+T_SLF-II_right	selected=21	eligible=538	fraction=0.039033
+T_Sup_right	selected=18	eligible=20723	fraction=0.000869
+T_SP_right	selected=12	eligible=63	fraction=0.190476

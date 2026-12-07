@@ -1,0 +1,122 @@
+{
+  "status": "completed",
+  "subjects": [
+    "P018",
+    "C065"
+  ],
+  "selected_set_deletions": 6,
+  "matched_random_deletions": 30,
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "matching": "Within subject, same per-tract counts; actual inputs rebuilt at all 3 scales",
+  "results": [
+    {
+      "subject": "P018",
+      "region": "Left",
+      "removed_fibers": 344,
+      "baseline_p_als": 0.646160364151001,
+      "after_deletion_p_als": 0.6366720199584961,
+      "delta_p_als": 0.009488344192504883,
+      "absolute_delta_p_als": 0.009488344192504883,
+      "matched_random_deltas": [
+        0.0013920068740844727,
+        0.0018145442008972168,
+        0.00032830238342285156,
+        0.0034569501876831055,
+        0.005141854286193848
+      ],
+      "random_mean_absolute_delta": 0.002426731586456299,
+      "absolute_effect_exceeds_all5_random": true
+    },
+    {
+      "subject": "P018",
+      "region": "Right",
+      "removed_fibers": 477,
+      "baseline_p_als": 0.646160364151001,
+      "after_deletion_p_als": 0.7037312388420105,
+      "delta_p_als": -0.05757087469100952,
+      "absolute_delta_p_als": 0.05757087469100952,
+      "matched_random_deltas": [
+        -0.011383295059204102,
+        -0.013102293014526367,
+        -0.011635899543762207,
+        -0.020594537258148193,
+        -0.01515120267868042
+      ],
+      "random_mean_absolute_delta": 0.014373445510864257,
+      "absolute_effect_exceeds_all5_random": true
+    },
+    {
+      "subject": "P018",
+      "region": "Commissural",
+      "removed_fibers": 68,
+      "baseline_p_als": 0.646160364151001,
+      "after_deletion_p_als": 0.6231699585914612,
+      "delta_p_als": 0.022990405559539795,
+      "absolute_delta_p_als": 0.022990405559539795,
+      "matched_random_deltas": [
+        -0.02553093433380127,
+        -0.02145761251449585,
+        -0.01279592514038086,
+        -0.007613658905029297,
+        -0.004736065864562988
+      ],
+      "random_mean_absolute_delta": 0.014426839351654053,
+      "absolute_effect_exceeds_all5_random": false
+    },
+    {
+      "subject": "C065",
+      "region": "Left",
+      "removed_fibers": 476,
+      "baseline_p_als": 0.37997835874557495,
+      "after_deletion_p_als": 0.3590362071990967,
+      "delta_p_als": 0.02094215154647827,
+      "absolute_delta_p_als": 0.02094215154647827,
+      "matched_random_deltas": [
+        -0.0007598698139190674,
+        0.00235709547996521,
+        0.0033738017082214355,
+        8.425116539001465e-05,
+        0.008106410503387451
+      ],
+      "random_mean_absolute_delta": 0.0029362857341766356,
+      "absolute_effect_exceeds_all5_random": true
+    },
+    {
+      "subject": "C065",
+      "region": "Right",
+      "removed_fibers": 161,
+      "baseline_p_als": 0.37997835874557495,
+      "after_deletion_p_als": 0.37319010496139526,
+      "delta_p_als": 0.0067882537841796875,
+      "absolute_delta_p_als": 0.0067882537841796875,
+      "matched_random_deltas": [
+        0.0025611817836761475,
+        -0.004414111375808716,
+        -0.0049020349979400635,
+        -0.001169830560684204,
+        0.005679786205291748
+      ],
+      "random_mean_absolute_delta": 0.0037453889846801756,
+      "absolute_effect_exceeds_all5_random": true
+    },
+    {
+      "subject": "C065",
+      "region": "Commissural",
+      "removed_fibers": 70,
+      "baseline_p_als": 0.37997835874557495,
+      "after_deletion_p_als": 0.35433268547058105,
+      "delta_p_als": 0.025645673274993896,
+      "absolute_delta_p_als": 0.025645673274993896,
+      "matched_random_deltas": [
+        -0.00550389289855957,
+        -0.015845775604248047,
+        -0.014054447412490845,
+        -0.02315908670425415,
+        0.004064977169036865
+      ],
+      "random_mean_absolute_delta": 0.012525635957717895,
+      "absolute_effect_exceeds_all5_random": true
+    }
+  ],
+  "notes": "Exploratory two-subject spot-check only; not a significance test or validation of all 23 subjects. Absolute local sensitivity selects either class direction; deletion effects may cancel."
+}

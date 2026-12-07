@@ -1,0 +1,162 @@
+(23, 3)
+GROUP P018 CST_left delta_p_als -0.009802 random_abs_mean 0.002761
+GROUP P018 CST_right delta_p_als 0.008438 random_abs_mean 0.004098
+GROUP P018 CST_bilateral delta_p_als -0.001245 random_abs_mean 0.00558
+GROUP P018 CC4 delta_p_als -0.207574 random_abs_mean 0.023869
+GROUP P018 CST_plus_CC4 delta_p_als -0.20924 random_abs_mean 0.028203
+SUBJECT_COMPLETE P018 1
+(23, 3)
+GROUP P120 CST_left delta_p_als -0.00803 random_abs_mean 0.001491
+GROUP P120 CST_right delta_p_als -0.004397 random_abs_mean 0.005889
+GROUP P120 CST_bilateral delta_p_als -0.012392 random_abs_mean 0.004468
+GROUP P120 CC4 delta_p_als -0.182424 random_abs_mean 0.021948
+GROUP P120 CST_plus_CC4 delta_p_als -0.19536 random_abs_mean 0.019077
+SUBJECT_COMPLETE P120 1
+(23, 3)
+GROUP P141 CST_left delta_p_als 0.001437 random_abs_mean 0.001303
+GROUP P141 CST_right delta_p_als -0.068084 random_abs_mean 0.002846
+GROUP P141 CST_bilateral delta_p_als -0.0668 random_abs_mean 0.003147
+GROUP P141 CC4 delta_p_als -0.016639 random_abs_mean 0.001896
+GROUP P141 CST_plus_CC4 delta_p_als -0.080777 random_abs_mean 0.003785
+SUBJECT_COMPLETE P141 1
+(23, 3)
+GROUP P159 CST_left delta_p_als -0.01119 random_abs_mean 0.002275
+GROUP P159 CST_right delta_p_als 0.005544 random_abs_mean 0.005609
+GROUP P159 CST_bilateral delta_p_als -0.005636 random_abs_mean 0.003693
+GROUP P159 CC4 delta_p_als -0.048901 random_abs_mean 0.019493
+GROUP P159 CST_plus_CC4 delta_p_als -0.054847 random_abs_mean 0.015378
+SUBJECT_COMPLETE P159 1
+(23, 3)
+GROUP C308 CST_left delta_p_als -0.000255 random_abs_mean 0.001913
+GROUP C308 CST_right delta_p_als -0.009593 random_abs_mean 0.000846
+GROUP C308 CST_bilateral delta_p_als -0.009819 random_abs_mean 0.001376
+GROUP C308 CC4 delta_p_als -0.199488 random_abs_mean 0.001565
+GROUP C308 CST_plus_CC4 delta_p_als -0.208402 random_abs_mean 0.001908
+SUBJECT_COMPLETE C308 0
+(23, 3)
+GROUP C670 CST_left delta_p_als -0.004753 random_abs_mean 0.002008
+GROUP C670 CST_right delta_p_als 0.000283 random_abs_mean 0.000237
+GROUP C670 CST_bilateral delta_p_als -0.00447 random_abs_mean 0.002183
+GROUP C670 CC4 delta_p_als -0.253399 random_abs_mean 0.021036
+GROUP C670 CST_plus_CC4 delta_p_als -0.257958 random_abs_mean 0.018809
+SUBJECT_COMPLETE C670 0
+(23, 3)
+GROUP C681 CST_left delta_p_als 0.000941 random_abs_mean 0.002793
+GROUP C681 CST_right delta_p_als 0.004192 random_abs_mean 0.003049
+GROUP C681 CST_bilateral delta_p_als 0.005148 random_abs_mean 0.006823
+GROUP C681 CC4 delta_p_als -0.025313 random_abs_mean 0.033522
+GROUP C681 CST_plus_CC4 delta_p_als -0.02015 random_abs_mean 0.017948
+SUBJECT_COMPLETE C681 0
+(23, 3)
+GROUP P070 CST_left delta_p_als 0.015701 random_abs_mean 0.002287
+GROUP P070 CST_right delta_p_als -0.005664 random_abs_mean 0.002619
+GROUP P070 CST_bilateral delta_p_als 0.009997 random_abs_mean 0.002413
+GROUP P070 CC4 delta_p_als -0.000766 random_abs_mean 0.000839
+GROUP P070 CST_plus_CC4 delta_p_als 0.009173 random_abs_mean 0.005437
+SUBJECT_COMPLETE P070 1
+(23, 3)
+GROUP C065 CST_left delta_p_als -0.010699 random_abs_mean 0.004063
+GROUP C065 CST_right delta_p_als 0.013479 random_abs_mean 0.005887
+GROUP C065 CST_bilateral delta_p_als 0.002762 random_abs_mean 0.006555
+GROUP C065 CC4 delta_p_als -0.239384 random_abs_mean 0.030702
+GROUP C065 CST_plus_CC4 delta_p_als -0.236739 random_abs_mean 0.020877
+SUBJECT_COMPLETE C065 0
+(23, 3)
+GROUP C129 CST_left delta_p_als -0.002619 random_abs_mean 0.001069
+GROUP C129 CST_right delta_p_als -0.014271 random_abs_mean 0.001716
+GROUP C129 CST_bilateral delta_p_als -0.016909 random_abs_mean 0.002847
+GROUP C129 CC4 delta_p_als -0.247067 random_abs_mean 0.006338
+GROUP C129 CST_plus_CC4 delta_p_als -0.263766 random_abs_mean 0.002862
+SUBJECT_COMPLETE C129 0
+(23, 3)
+GROUP C636 CST_left delta_p_als -0.01148 random_abs_mean 0.002658
+GROUP C636 CST_right delta_p_als 0.001741 random_abs_mean 0.00071
+GROUP C636 CST_bilateral delta_p_als -0.009713 random_abs_mean 0.001987
+GROUP C636 CC4 delta_p_als -0.301759 random_abs_mean 0.013991
+GROUP C636 CST_plus_CC4 delta_p_als -0.311328 random_abs_mean 0.010604
+SUBJECT_COMPLETE C636 0
+(23, 3)
+GROUP C070 CST_left delta_p_als -0.001007 random_abs_mean 0.000798
+GROUP C070 CST_right delta_p_als 0.003965 random_abs_mean 0.005157
+GROUP C070 CST_bilateral delta_p_als 0.002973 random_abs_mean 0.004245
+GROUP C070 CC4 delta_p_als -0.105067 random_abs_mean 0.068722
+GROUP C070 CST_plus_CC4 delta_p_als -0.101715 random_abs_mean 0.067143
+SUBJECT_COMPLETE C070 0
+(23, 3)
+GROUP C082 CST_left delta_p_als -0.006846 random_abs_mean 0.00269
+GROUP C082 CST_right delta_p_als 0.002154 random_abs_mean 0.000627
+GROUP C082 CST_bilateral delta_p_als -0.004677 random_abs_mean 0.003565
+GROUP C082 CC4 delta_p_als -0.055825 random_abs_mean 0.030803
+GROUP C082 CST_plus_CC4 delta_p_als -0.060585 random_abs_mean 0.013606
+SUBJECT_COMPLETE C082 0
+(23, 3)
+GROUP C343 CST_left delta_p_als 0.001484 random_abs_mean 0.002552
+GROUP C343 CST_right delta_p_als 0.046564 random_abs_mean 0.011848
+GROUP C343 CST_bilateral delta_p_als 0.048635 random_abs_mean 0.008066
+GROUP C343 CC4 delta_p_als -0.173246 random_abs_mean 0.059131
+GROUP C343 CST_plus_CC4 delta_p_als -0.119341 random_abs_mean 0.028918
+SUBJECT_COMPLETE C343 0
+(23, 3)
+GROUP C660 CST_left delta_p_als -0.004504 random_abs_mean 0.001583
+GROUP C660 CST_right delta_p_als -0.031663 random_abs_mean 0.010486
+GROUP C660 CST_bilateral delta_p_als -0.03613 random_abs_mean 0.013136
+GROUP C660 CC4 delta_p_als -0.191215 random_abs_mean 0.012123
+GROUP C660 CST_plus_CC4 delta_p_als -0.227131 random_abs_mean 0.015525
+SUBJECT_COMPLETE C660 0
+(23, 3)
+GROUP C698 CST_left delta_p_als -0.014104 random_abs_mean 0.003166
+GROUP C698 CST_right delta_p_als -0.005121 random_abs_mean 0.004333
+GROUP C698 CST_bilateral delta_p_als -0.0193 random_abs_mean 0.00438
+GROUP C698 CC4 delta_p_als -0.280675 random_abs_mean 0.016858
+GROUP C698 CST_plus_CC4 delta_p_als -0.300099 random_abs_mean 0.013464
+SUBJECT_COMPLETE C698 0
+(23, 3)
+GROUP P038 CST_left delta_p_als 0.000883 random_abs_mean 0.002461
+GROUP P038 CST_right delta_p_als 0.001357 random_abs_mean 0.000752
+GROUP P038 CST_bilateral delta_p_als 0.002271 random_abs_mean 0.003156
+GROUP P038 CC4 delta_p_als -0.085164 random_abs_mean 0.040049
+GROUP P038 CST_plus_CC4 delta_p_als -0.08295 random_abs_mean 0.037112
+SUBJECT_COMPLETE P038 1
+(23, 3)
+GROUP P043 CST_left delta_p_als -0.026687 random_abs_mean 0.002064
+GROUP P043 CST_right delta_p_als 0.038657 random_abs_mean 0.006042
+GROUP P043 CST_bilateral delta_p_als 0.011998 random_abs_mean 0.005798
+GROUP P043 CC4 delta_p_als -0.095551 random_abs_mean 0.021893
+GROUP P043 CST_plus_CC4 delta_p_als -0.083712 random_abs_mean 0.031984
+SUBJECT_COMPLETE P043 1
+(23, 3)
+GROUP C661 CST_left delta_p_als -0.019127 random_abs_mean 0.000914
+GROUP C661 CST_right delta_p_als 9.3e-05 random_abs_mean 0.001139
+GROUP C661 CST_bilateral delta_p_als -0.019094 random_abs_mean 0.001845
+GROUP C661 CC4 delta_p_als -0.240856 random_abs_mean 0.013363
+GROUP C661 CST_plus_CC4 delta_p_als -0.259831 random_abs_mean 0.013776
+SUBJECT_COMPLETE C661 0
+(23, 3)
+GROUP C714 CST_left delta_p_als -0.008529 random_abs_mean 0.001142
+GROUP C714 CST_right delta_p_als -0.004692 random_abs_mean 0.003463
+GROUP C714 CST_bilateral delta_p_als -0.01322 random_abs_mean 0.003968
+GROUP C714 CC4 delta_p_als -0.130178 random_abs_mean 0.044193
+GROUP C714 CST_plus_CC4 delta_p_als -0.14334 random_abs_mean 0.034246
+SUBJECT_COMPLETE C714 0
+(23, 3)
+GROUP P041 CST_left delta_p_als 0.006232 random_abs_mean 0.002328
+GROUP P041 CST_right delta_p_als -0.001471 random_abs_mean 0.000353
+GROUP P041 CST_bilateral delta_p_als 0.004701 random_abs_mean 0.003145
+GROUP P041 CC4 delta_p_als -0.271638 random_abs_mean 0.017294
+GROUP P041 CST_plus_CC4 delta_p_als -0.267223 random_abs_mean 0.009168
+SUBJECT_COMPLETE P041 1
+(23, 3)
+GROUP P061 CST_left delta_p_als 0.012952 random_abs_mean 0.002351
+GROUP P061 CST_right delta_p_als -0.001307 random_abs_mean 0.000698
+GROUP P061 CST_bilateral delta_p_als 0.011675 random_abs_mean 0.002493
+GROUP P061 CC4 delta_p_als -0.003389 random_abs_mean 0.000504
+GROUP P061 CST_plus_CC4 delta_p_als 0.008191 random_abs_mean 0.002826
+SUBJECT_COMPLETE P061 1
+(23, 3)
+GROUP P098 CST_left delta_p_als -0.003338 random_abs_mean 0.000426
+GROUP P098 CST_right delta_p_als 0.000313 random_abs_mean 7.1e-05
+GROUP P098 CST_bilateral delta_p_als -0.003026 random_abs_mean 0.000324
+GROUP P098 CC4 delta_p_als -0.113179 random_abs_mean 0.046571
+GROUP P098 CST_plus_CC4 delta_p_als -0.11685 random_abs_mean 0.046088
+SUBJECT_COMPLETE P098 1
+COHORT_COMPLETE {"baseline": {"accuracy": 0.8260869565217391, "f1_als": 0.8, "roc_auc": 0.7769230769230769, "recall_als": 0.8, "specificity": 0.8461538461538461, "balanced_accuracy": 0.823076923076923, "confusion_matrix": [[11, 2], [2, 8]]}, "groups": [{"group": "CST_left", "accuracy": 0.8260869565217391, "f1_als": 0.8, "roc_auc": 0.7692307692307693, "recall_als": 0.8, "specificity": 0.8461538461538461, "balanced_accuracy": 0.823076923076923, "confusion_matrix": [[11, 2], [2, 8]], "baseline_accuracy": 0.8260869565217391, "random_mean_accuracy": 0.8217391304347826, "random_min_accuracy": 0.782608695652174, "random_max_accuracy": 0.8260869565217391, "baseline_f1_als": 0.8, "random_mean_f1_als": 0.7936842105263158, "random_min_f1_als": 0.7368421052631579, "random_max_f1_als": 0.8, "baseline_roc_auc": 0.7769230769230769, "random_mean_roc_auc": 0.7769230769230769, "random_min_roc_auc": 0.7769230769230769, "random_max_roc_auc": 0.7769230769230769, "baseline_balanced_accuracy": 0.823076923076923, "random_mean_balanced_accuracy": 0.8180769230769231, "random_min_balanced_accuracy": 0.773076923076923, "random_max_balanced_accuracy": 0.823076923076923}, {"group": "CST_right", "accuracy": 0.782608695652174, "f1_als": 0.7619047619047619, "roc_auc": 0.7923076923076923, "recall_als": 0.8, "specificity": 0.7692307692307693, "balanced_accuracy": 0.7846153846153847, "confusion_matrix": [[10, 3], [2, 8]], "baseline_accuracy": 0.8260869565217391, "random_mean_accuracy": 0.826086956521739, "random_min_accuracy": 0.8260869565217391, "random_max_accuracy": 0.8260869565217391, "baseline_f1_als": 0.8, "random_mean_f1_als": 0.8, "random_min_f1_als": 0.8, "random_max_f1_als": 0.8, "baseline_roc_auc": 0.7769230769230769, "random_mean_roc_auc": 0.7769230769230769, "random_min_roc_auc": 0.7769230769230769, "random_max_roc_auc": 0.7769230769230769, "baseline_balanced_accuracy": 0.823076923076923, "random_mean_balanced_accuracy": 0.823076923076923, "random_min_balanced_accuracy": 0.823076923076923, "random_max_balanced_accuracy": 0.823076923076923}, {"group": "CST_bilateral", "accuracy": 0.782608695652174, "f1_als": 0.7619047619047619, "roc_auc": 0.7769230769230769, "recall_als": 0.8, "specificity": 0.7692307692307693, "balanced_accuracy": 0.7846153846153847, "confusion_matrix": [[10, 3], [2, 8]], "baseline_accuracy": 0.8260869565217391, "random_mean_accuracy": 0.8173913043478261, "random_min_accuracy": 0.782608695652174, "random_max_accuracy": 0.8260869565217391, "baseline_f1_als": 0.8, "random_mean_f1_als": 0.789874686716792, "random_min_f1_als": 0.7368421052631579, "random_max_f1_als": 0.8, "baseline_roc_auc": 0.7769230769230769, "random_mean_roc_auc": 0.7769230769230769, "random_min_roc_auc": 0.7769230769230769, "random_max_roc_auc": 0.7769230769230769, "baseline_balanced_accuracy": 0.823076923076923, "random_mean_balanced_accuracy": 0.8142307692307693, "random_min_balanced_accuracy": 0.773076923076923, "random_max_balanced_accuracy": 0.823076923076923}, {"group": "CC4", "accuracy": 0.4782608695652174, "f1_als": 0.6, "roc_auc": 0.6692307692307692, "recall_als": 0.9, "specificity": 0.15384615384615385, "balanced_accuracy": 0.5269230769230769, "confusion_matrix": [[2, 11], [1, 9]], "baseline_accuracy": 0.8260869565217391, "random_mean_accuracy": 0.7782608695652173, "random_min_accuracy": 0.7391304347826086, "random_max_accuracy": 0.8260869565217391, "baseline_f1_als": 0.8, "random_mean_f1_als": 0.7413366750208855, "random_min_f1_als": 0.7, "random_max_f1_als": 0.8, "baseline_roc_auc": 0.7769230769230769, "random_mean_roc_auc": 0.7753846153846154, "random_min_roc_auc": 0.7384615384615384, "random_max_roc_auc": 0.8153846153846154, "baseline_balanced_accuracy": 0.823076923076923, "random_mean_balanced_accuracy": 0.7726923076923076, "random_min_balanced_accuracy": 0.7346153846153847, "random_max_balanced_accuracy": 0.823076923076923}, {"group": "CST_plus_CC4", "accuracy": 0.4782608695652174, "f1_als": 0.6, "roc_auc": 0.6615384615384615, "recall_als": 0.9, "specificity": 0.15384615384615385, "balanced_accuracy": 0.5269230769230769, "confusion_matrix": [[2, 11], [1, 9]], "baseline_accuracy": 0.8260869565217391, "random_mean_accuracy": 0.7913043478260869, "random_min_accuracy": 0.782608695652174, "random_max_accuracy": 0.8260869565217391, "baseline_f1_als": 0.8, "random_mean_f1_als": 0.7519799498746866, "random_min_f1_als": 0.7368421052631579, "random_max_f1_als": 0.8, "baseline_roc_auc": 0.7769230769230769, "random_mean_roc_auc": 0.7723076923076924, "random_min_roc_auc": 0.7461538461538461, "random_max_roc_auc": 0.7923076923076924, "baseline_balanced_accuracy": 0.823076923076923, "random_mean_balanced_accuracy": 0.7842307692307692, "random_min_balanced_accuracy": 0.773076923076923, "random_max_balanced_accuracy": 0.823076923076923}], "cohort": [{"group": "CST_left", "diagnosis": "ALS", "n": 10, "mean_delta_p_als": -0.0021842092275619505, "median_delta_p_als": -0.00122755765914917, "mean_abs_delta_p_als": 0.009625259041786193, "median_abs_delta_p_als": 0.00891616940498352, "mean_true_class_confidence_drop": -0.0021842092275619505, "n_supports_true_class": 5, "n_opposes_true_class": 5, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.0019748431444168092, "n_abs_effect_exceeds_all10_random": 7, "prediction_flips": 0, "correct_to_wrong": 0, "wrong_to_correct": 0}, {"group": "CST_left", "diagnosis": "HC", "n": 13, "mean_delta_p_als": -0.0062692566559864925, "median_delta_p_als": -0.004753336310386658, "mean_abs_delta_p_als": 0.006642290032826937, "median_abs_delta_p_als": 0.004753336310386658, "mean_true_class_confidence_drop": 0.0062692566559864925, "n_supports_true_class": 11, "n_opposes_true_class": 2, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.0021037234709813044, "n_abs_effect_exceeds_all10_random": 9, "prediction_flips": 0, "correct_to_wrong": 0, "wrong_to_correct": 0}, {"group": "CST_right", "diagnosis": "ALS", "n": 10, "mean_delta_p_als": -0.0026615530252456663, "median_delta_p_als": -0.000496983528137207, "mean_abs_delta_p_als": 0.01352323591709137, "median_abs_delta_p_als": 0.004970580339431763, "mean_true_class_confidence_drop": -0.0026615530252456663, "n_supports_true_class": 5, "n_opposes_true_class": 5, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.0028978386521339413, "n_abs_effect_exceeds_all10_random": 6, "prediction_flips": 0, "correct_to_wrong": 0, "wrong_to_correct": 0}, {"group": "CST_right", "diagnosis": "HC", "n": 13, "mean_delta_p_als": 0.0005486194904033954, "median_delta_p_als": 0.00028270483016967773, "mean_abs_delta_p_als": 0.010600750262920674, "median_abs_delta_p_als": 0.004691958427429199, "mean_true_class_confidence_drop": -0.0005486194904033954, "n_supports_true_class": 5, "n_opposes_true_class": 8, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.0038075260244883028, "n_abs_effect_exceeds_all10_random": 6, "prediction_flips": 1, "correct_to_wrong": 1, "wrong_to_correct": 0}, {"group": "CST_bilateral", "diagnosis": "ALS", "n": 10, "mean_delta_p_als": -0.00484580397605896, "median_delta_p_als": 0.0005128383636474609, "mean_abs_delta_p_als": 0.012974154949188233, "median_abs_delta_p_als": 0.007816612720489502, "mean_true_class_confidence_drop": -0.00484580397605896, "n_supports_true_class": 5, "n_opposes_true_class": 5, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.0034217408299446104, "n_abs_effect_exceeds_all10_random": 5, "prediction_flips": 0, "correct_to_wrong": 0, "wrong_to_correct": 0}, {"group": "CST_bilateral", "diagnosis": "HC", "n": 13, "mean_delta_p_als": -0.005678010674623342, "median_delta_p_als": -0.009712517261505127, "mean_abs_delta_p_als": 0.014834668773871202, "median_abs_delta_p_als": 0.009818702936172485, "mean_true_class_confidence_drop": 0.005678010674623342, "n_supports_true_class": 9, "n_opposes_true_class": 4, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.004690533876419068, "n_abs_effect_exceeds_all10_random": 8, "prediction_flips": 1, "correct_to_wrong": 1, "wrong_to_correct": 0}, {"group": "CC4", "diagnosis": "ALS", "n": 10, "mean_delta_p_als": -0.10252246856689454, "median_delta_p_als": -0.09035763144493103, "mean_abs_delta_p_als": 0.10252246856689454, "median_abs_delta_p_als": 0.09035763144493103, "mean_true_class_confidence_drop": -0.10252246856689454, "n_supports_true_class": 0, "n_opposes_true_class": 10, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.019435615241527558, "n_abs_effect_exceeds_all10_random": 8, "prediction_flips": 1, "correct_to_wrong": 0, "wrong_to_correct": 1}, {"group": "CC4", "diagnosis": "HC", "n": 13, "mean_delta_p_als": -0.187959319123855, "median_delta_p_als": -0.19948813319206238, "mean_abs_delta_p_als": 0.187959319123855, "median_abs_delta_p_als": 0.19948813319206238, "mean_true_class_confidence_drop": 0.187959319123855, "n_supports_true_class": 13, "n_opposes_true_class": 0, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.02710367114498065, "n_abs_effect_exceeds_all10_random": 11, "prediction_flips": 9, "correct_to_wrong": 9, "wrong_to_correct": 0}, {"group": "CST_plus_CC4", "diagnosis": "ALS", "n": 10, "mean_delta_p_als": -0.1073595017194748, "median_delta_p_als": -0.08333095908164978, "mean_abs_delta_p_als": 0.11083219945430756, "median_abs_delta_p_als": 0.08333095908164978, "mean_true_class_confidence_drop": -0.1073595017194748, "n_supports_true_class": 2, "n_opposes_true_class": 8, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.01990559846162796, "n_abs_effect_exceeds_all10_random": 8, "prediction_flips": 1, "correct_to_wrong": 0, "wrong_to_correct": 1}, {"group": "CST_plus_CC4", "diagnosis": "HC", "n": 13, "mean_delta_p_als": -0.19310644842111147, "median_delta_p_als": -0.2271312177181244, "mean_abs_delta_p_als": 0.19310644842111147, "median_abs_delta_p_als": 0.2271312177181244, "mean_true_class_confidence_drop": 0.19310644842111147, "n_supports_true_class": 13, "n_opposes_true_class": 0, "n_below_threshold": 0, "random_mean_abs_delta_p_als": 0.01997588832791035, "n_abs_effect_exceeds_all10_random": 11, "prediction_flips": 9, "correct_to_wrong": 9, "wrong_to_correct": 0}], "checked_fibers": 276}

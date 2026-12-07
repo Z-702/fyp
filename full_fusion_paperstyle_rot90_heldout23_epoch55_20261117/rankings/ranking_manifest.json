@@ -1,0 +1,1115 @@
+{
+  "subject_count": 23,
+  "ALS_subjects": 10,
+  "HC_subjects": 13,
+  "subjects": [
+    "C065",
+    "C070",
+    "C082",
+    "C129",
+    "C308",
+    "C343",
+    "C636",
+    "C660",
+    "C661",
+    "C670",
+    "C681",
+    "C698",
+    "C714",
+    "P018",
+    "P038",
+    "P041",
+    "P043",
+    "P061",
+    "P070",
+    "P098",
+    "P120",
+    "P141",
+    "P159"
+  ],
+  "support_mode": "any-hotspot",
+  "tract_rank_order": "support count descending, summed absolute score descending, tract name",
+  "subject_rank_order": "raw selected absolute score descending, selected fiber count descending, subject ID",
+  "regions": {
+    "Left": [
+      {
+        "tract_rank": 1,
+        "tract_name": "T_Sup_left",
+        "support_subjects": 18,
+        "ALS_subjects": 8,
+        "HC_subjects": 10,
+        "total_abs_score": 0.28127419624599204,
+        "ordered_subjects": [
+          "P141",
+          "C670",
+          "P043",
+          "P070",
+          "C681",
+          "C698",
+          "C636",
+          "C065",
+          "P159",
+          "C660",
+          "C129",
+          "P018",
+          "P098",
+          "C714",
+          "C661",
+          "P061",
+          "P120",
+          "C308"
+        ]
+      },
+      {
+        "tract_rank": 2,
+        "tract_name": "T_MdLF_left",
+        "support_subjects": 14,
+        "ALS_subjects": 6,
+        "HC_subjects": 8,
+        "total_abs_score": 0.2648759335488425,
+        "ordered_subjects": [
+          "C681",
+          "P018",
+          "C714",
+          "P159",
+          "P043",
+          "C660",
+          "C636",
+          "C065",
+          "P070",
+          "C670",
+          "P098",
+          "C308",
+          "C129",
+          "P120"
+        ]
+      },
+      {
+        "tract_rank": 3,
+        "tract_name": "T_TP_left",
+        "support_subjects": 14,
+        "ALS_subjects": 6,
+        "HC_subjects": 8,
+        "total_abs_score": 0.07713960547555589,
+        "ordered_subjects": [
+          "C670",
+          "C065",
+          "C308",
+          "C129",
+          "C636",
+          "P070",
+          "C714",
+          "P120",
+          "C681",
+          "P043",
+          "P018",
+          "P159",
+          "C660",
+          "P098"
+        ]
+      },
+      {
+        "tract_rank": 4,
+        "tract_name": "T_PLIC_left",
+        "support_subjects": 13,
+        "ALS_subjects": 6,
+        "HC_subjects": 7,
+        "total_abs_score": 0.0795397411266489,
+        "ordered_subjects": [
+          "C681",
+          "P070",
+          "C129",
+          "P159",
+          "C065",
+          "C670",
+          "C308",
+          "P120",
+          "P043",
+          "C636",
+          "C660",
+          "P018",
+          "P098"
+        ]
+      },
+      {
+        "tract_rank": 5,
+        "tract_name": "T_CST_left",
+        "support_subjects": 13,
+        "ALS_subjects": 6,
+        "HC_subjects": 7,
+        "total_abs_score": 0.028368345238629217,
+        "ordered_subjects": [
+          "C660",
+          "C065",
+          "C681",
+          "P018",
+          "P070",
+          "P098",
+          "P120",
+          "P159",
+          "C670",
+          "C129",
+          "P043",
+          "C714",
+          "C636"
+        ]
+      },
+      {
+        "tract_rank": 6,
+        "tract_name": "T_AF_left",
+        "support_subjects": 12,
+        "ALS_subjects": 6,
+        "HC_subjects": 6,
+        "total_abs_score": 0.2082575095383667,
+        "ordered_subjects": [
+          "C065",
+          "P043",
+          "C681",
+          "C660",
+          "C670",
+          "P018",
+          "P159",
+          "P120",
+          "C636",
+          "P070",
+          "C714",
+          "P098"
+        ]
+      },
+      {
+        "tract_rank": 7,
+        "tract_name": "T_CR-P_left",
+        "support_subjects": 10,
+        "ALS_subjects": 5,
+        "HC_subjects": 5,
+        "total_abs_score": 0.039778146587870794,
+        "ordered_subjects": [
+          "C065",
+          "C670",
+          "C681",
+          "P018",
+          "P159",
+          "P070",
+          "C714",
+          "P043",
+          "C660",
+          "P120"
+        ]
+      },
+      {
+        "tract_rank": 8,
+        "tract_name": "T_CB_left",
+        "support_subjects": 10,
+        "ALS_subjects": 6,
+        "HC_subjects": 4,
+        "total_abs_score": 0.0328881477049565,
+        "ordered_subjects": [
+          "C129",
+          "C636",
+          "C308",
+          "P120",
+          "P159",
+          "P070",
+          "C670",
+          "P018",
+          "P043",
+          "P098"
+        ]
+      },
+      {
+        "tract_rank": 9,
+        "tract_name": "T_CBLM_left",
+        "support_subjects": 6,
+        "ALS_subjects": 3,
+        "HC_subjects": 3,
+        "total_abs_score": 0.3125450031820692,
+        "ordered_subjects": [
+          "C082",
+          "C343",
+          "P038",
+          "C070",
+          "P041",
+          "P141"
+        ]
+      },
+      {
+        "tract_rank": 10,
+        "tract_name": "T_SLF-I_left",
+        "support_subjects": 6,
+        "ALS_subjects": 2,
+        "HC_subjects": 4,
+        "total_abs_score": 0.006487206859425877,
+        "ordered_subjects": [
+          "C636",
+          "C129",
+          "P070",
+          "C670",
+          "P159",
+          "C661"
+        ]
+      },
+      {
+        "tract_rank": 11,
+        "tract_name": "T_ICP_left",
+        "support_subjects": 5,
+        "ALS_subjects": 2,
+        "HC_subjects": 3,
+        "total_abs_score": 0.15324902337152965,
+        "ordered_subjects": [
+          "P038",
+          "C343",
+          "C070",
+          "C082",
+          "P041"
+        ]
+      },
+      {
+        "tract_rank": 12,
+        "tract_name": "T_SLF-III_left",
+        "support_subjects": 5,
+        "ALS_subjects": 2,
+        "HC_subjects": 3,
+        "total_abs_score": 0.0058926590164387034,
+        "ordered_subjects": [
+          "C065",
+          "C129",
+          "C636",
+          "P120",
+          "P098"
+        ]
+      },
+      {
+        "tract_rank": 13,
+        "tract_name": "T_SLF-II_left",
+        "support_subjects": 5,
+        "ALS_subjects": 1,
+        "HC_subjects": 4,
+        "total_abs_score": 0.00239192125248751,
+        "ordered_subjects": [
+          "C636",
+          "C129",
+          "C670",
+          "C065",
+          "P120"
+        ]
+      },
+      {
+        "tract_rank": 14,
+        "tract_name": "T_SP_left",
+        "support_subjects": 4,
+        "ALS_subjects": 1,
+        "HC_subjects": 3,
+        "total_abs_score": 0.004886792682379956,
+        "ordered_subjects": [
+          "C129",
+          "C308",
+          "C681",
+          "P120"
+        ]
+      },
+      {
+        "tract_rank": 15,
+        "tract_name": "T_TF_left",
+        "support_subjects": 3,
+        "ALS_subjects": 2,
+        "HC_subjects": 1,
+        "total_abs_score": 0.0008703220819248025,
+        "ordered_subjects": [
+          "P120",
+          "P098",
+          "C681"
+        ]
+      },
+      {
+        "tract_rank": 16,
+        "tract_name": "T_ILF_left",
+        "support_subjects": 2,
+        "ALS_subjects": 0,
+        "HC_subjects": 2,
+        "total_abs_score": 0.0013423321980003025,
+        "ordered_subjects": [
+          "C714",
+          "C681"
+        ]
+      },
+      {
+        "tract_rank": 17,
+        "tract_name": "T_SF_left",
+        "support_subjects": 2,
+        "ALS_subjects": 1,
+        "HC_subjects": 1,
+        "total_abs_score": 0.0007865585026472966,
+        "ordered_subjects": [
+          "P120",
+          "C129"
+        ]
+      },
+      {
+        "tract_rank": 18,
+        "tract_name": "T_CPC_left",
+        "support_subjects": 2,
+        "ALS_subjects": 2,
+        "HC_subjects": 0,
+        "total_abs_score": 0.00041909226003977474,
+        "ordered_subjects": [
+          "P043",
+          "P098"
+        ]
+      },
+      {
+        "tract_rank": 19,
+        "tract_name": "T_EmC_left",
+        "support_subjects": 1,
+        "ALS_subjects": 1,
+        "HC_subjects": 0,
+        "total_abs_score": 8.854517188779698e-05,
+        "ordered_subjects": [
+          "P018"
+        ]
+      },
+      {
+        "tract_rank": 20,
+        "tract_name": "T_CR-F_left",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      },
+      {
+        "tract_rank": 21,
+        "tract_name": "T_EC_left",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      },
+      {
+        "tract_rank": 22,
+        "tract_name": "T_IOFF_left",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      },
+      {
+        "tract_rank": 23,
+        "tract_name": "T_SO_left",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      },
+      {
+        "tract_rank": 24,
+        "tract_name": "T_TO_left",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      },
+      {
+        "tract_rank": 25,
+        "tract_name": "T_UF_left",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      }
+    ],
+    "Right": [
+      {
+        "tract_rank": 1,
+        "tract_name": "T_TF_right",
+        "support_subjects": 18,
+        "ALS_subjects": 9,
+        "HC_subjects": 9,
+        "total_abs_score": 0.907519029077478,
+        "ordered_subjects": [
+          "P141",
+          "C681",
+          "P159",
+          "C698",
+          "P120",
+          "C636",
+          "C065",
+          "C661",
+          "P018",
+          "C308",
+          "P043",
+          "P038",
+          "P061",
+          "C343",
+          "C129",
+          "C082",
+          "P041",
+          "P070"
+        ]
+      },
+      {
+        "tract_rank": 2,
+        "tract_name": "T_Sup_right",
+        "support_subjects": 17,
+        "ALS_subjects": 6,
+        "HC_subjects": 11,
+        "total_abs_score": 0.572962463033849,
+        "ordered_subjects": [
+          "C070",
+          "C129",
+          "C343",
+          "P070",
+          "P159",
+          "P098",
+          "P018",
+          "C714",
+          "C698",
+          "C308",
+          "C636",
+          "C065",
+          "C661",
+          "P141",
+          "C670",
+          "C082",
+          "P038"
+        ]
+      },
+      {
+        "tract_rank": 3,
+        "tract_name": "T_CB_right",
+        "support_subjects": 14,
+        "ALS_subjects": 7,
+        "HC_subjects": 7,
+        "total_abs_score": 0.12626746286282176,
+        "ordered_subjects": [
+          "P018",
+          "C681",
+          "P159",
+          "C698",
+          "C661",
+          "C636",
+          "C065",
+          "C308",
+          "P141",
+          "P120",
+          "P070",
+          "P061",
+          "P038",
+          "C082"
+        ]
+      },
+      {
+        "tract_rank": 4,
+        "tract_name": "T_CR-F_right",
+        "support_subjects": 13,
+        "ALS_subjects": 7,
+        "HC_subjects": 6,
+        "total_abs_score": 0.15341036518348217,
+        "ordered_subjects": [
+          "P120",
+          "P141",
+          "P043",
+          "C681",
+          "P070",
+          "P061",
+          "C129",
+          "P038",
+          "C714",
+          "C636",
+          "C065",
+          "C661",
+          "P041"
+        ]
+      },
+      {
+        "tract_rank": 5,
+        "tract_name": "T_SLF-II_right",
+        "support_subjects": 11,
+        "ALS_subjects": 6,
+        "HC_subjects": 5,
+        "total_abs_score": 0.11593558857676993,
+        "ordered_subjects": [
+          "P159",
+          "P018",
+          "C636",
+          "C065",
+          "C661",
+          "P120",
+          "C681",
+          "C698",
+          "P141",
+          "P061",
+          "P038"
+        ]
+      },
+      {
+        "tract_rank": 6,
+        "tract_name": "T_SF_right",
+        "support_subjects": 10,
+        "ALS_subjects": 3,
+        "HC_subjects": 7,
+        "total_abs_score": 0.3446921269201464,
+        "ordered_subjects": [
+          "C343",
+          "P018",
+          "C065",
+          "C082",
+          "P159",
+          "C636",
+          "C698",
+          "C308",
+          "C661",
+          "P141"
+        ]
+      },
+      {
+        "tract_rank": 7,
+        "tract_name": "T_TP_right",
+        "support_subjects": 9,
+        "ALS_subjects": 5,
+        "HC_subjects": 4,
+        "total_abs_score": 0.10065137531437444,
+        "ordered_subjects": [
+          "P159",
+          "C129",
+          "C070",
+          "C308",
+          "P070",
+          "P018",
+          "C681",
+          "P043",
+          "P098"
+        ]
+      },
+      {
+        "tract_rank": 8,
+        "tract_name": "T_EC_right",
+        "support_subjects": 8,
+        "ALS_subjects": 7,
+        "HC_subjects": 1,
+        "total_abs_score": 0.008810768765633687,
+        "ordered_subjects": [
+          "P141",
+          "P070",
+          "C636",
+          "P038",
+          "P061",
+          "P043",
+          "P041",
+          "P120"
+        ]
+      },
+      {
+        "tract_rank": 9,
+        "tract_name": "T_AF_right",
+        "support_subjects": 6,
+        "ALS_subjects": 4,
+        "HC_subjects": 2,
+        "total_abs_score": 0.07660591941215839,
+        "ordered_subjects": [
+          "C129",
+          "P070",
+          "C681",
+          "P061",
+          "P043",
+          "P041"
+        ]
+      },
+      {
+        "tract_rank": 10,
+        "tract_name": "T_EmC_right",
+        "support_subjects": 5,
+        "ALS_subjects": 5,
+        "HC_subjects": 0,
+        "total_abs_score": 0.005943992137529979,
+        "ordered_subjects": [
+          "P070",
+          "P141",
+          "P043",
+          "P038",
+          "P041"
+        ]
+      },
+      {
+        "tract_rank": 11,
+        "tract_name": "T_SLF-III_right",
+        "support_subjects": 4,
+        "ALS_subjects": 3,
+        "HC_subjects": 1,
+        "total_abs_score": 0.21681758207981192,
+        "ordered_subjects": [
+          "P159",
+          "P018",
+          "C129",
+          "P070"
+        ]
+      },
+      {
+        "tract_rank": 12,
+        "tract_name": "T_UF_right",
+        "support_subjects": 4,
+        "ALS_subjects": 1,
+        "HC_subjects": 3,
+        "total_abs_score": 0.00790635353590227,
+        "ordered_subjects": [
+          "C343",
+          "C714",
+          "P141",
+          "C636"
+        ]
+      },
+      {
+        "tract_rank": 13,
+        "tract_name": "T_MdLF_right",
+        "support_subjects": 3,
+        "ALS_subjects": 1,
+        "HC_subjects": 2,
+        "total_abs_score": 0.10364716690094784,
+        "ordered_subjects": [
+          "C070",
+          "C129",
+          "P070"
+        ]
+      },
+      {
+        "tract_rank": 14,
+        "tract_name": "T_SP_right",
+        "support_subjects": 3,
+        "ALS_subjects": 2,
+        "HC_subjects": 1,
+        "total_abs_score": 0.05171679517304666,
+        "ordered_subjects": [
+          "P159",
+          "P018",
+          "C308"
+        ]
+      },
+      {
+        "tract_rank": 15,
+        "tract_name": "T_CST_right",
+        "support_subjects": 3,
+        "ALS_subjects": 1,
+        "HC_subjects": 2,
+        "total_abs_score": 0.03988553494670872,
+        "ordered_subjects": [
+          "P070",
+          "C070",
+          "C129"
+        ]
+      },
+      {
+        "tract_rank": 16,
+        "tract_name": "T_ILF_right",
+        "support_subjects": 3,
+        "ALS_subjects": 1,
+        "HC_subjects": 2,
+        "total_abs_score": 0.015532935780092324,
+        "ordered_subjects": [
+          "C070",
+          "P070",
+          "C129"
+        ]
+      },
+      {
+        "tract_rank": 17,
+        "tract_name": "T_SLF-I_right",
+        "support_subjects": 2,
+        "ALS_subjects": 2,
+        "HC_subjects": 0,
+        "total_abs_score": 0.023603267432229076,
+        "ordered_subjects": [
+          "P018",
+          "P159"
+        ]
+      },
+      {
+        "tract_rank": 18,
+        "tract_name": "T_CR-P_right",
+        "support_subjects": 2,
+        "ALS_subjects": 1,
+        "HC_subjects": 1,
+        "total_abs_score": 0.01961787548828761,
+        "ordered_subjects": [
+          "C070",
+          "P070"
+        ]
+      },
+      {
+        "tract_rank": 19,
+        "tract_name": "T_PLIC_right",
+        "support_subjects": 2,
+        "ALS_subjects": 1,
+        "HC_subjects": 1,
+        "total_abs_score": 0.014621731597220675,
+        "ordered_subjects": [
+          "P070",
+          "C129"
+        ]
+      },
+      {
+        "tract_rank": 20,
+        "tract_name": "T_CBLM_right",
+        "support_subjects": 1,
+        "ALS_subjects": 0,
+        "HC_subjects": 1,
+        "total_abs_score": 0.03731066493383904,
+        "ordered_subjects": [
+          "C660"
+        ]
+      },
+      {
+        "tract_rank": 21,
+        "tract_name": "T_ICP_right",
+        "support_subjects": 1,
+        "ALS_subjects": 0,
+        "HC_subjects": 1,
+        "total_abs_score": 0.013965775809689874,
+        "ordered_subjects": [
+          "C660"
+        ]
+      },
+      {
+        "tract_rank": 22,
+        "tract_name": "T_CPC_right",
+        "support_subjects": 1,
+        "ALS_subjects": 0,
+        "HC_subjects": 1,
+        "total_abs_score": 0.004837564848165346,
+        "ordered_subjects": [
+          "C070"
+        ]
+      },
+      {
+        "tract_rank": 23,
+        "tract_name": "T_IOFF_right",
+        "support_subjects": 1,
+        "ALS_subjects": 1,
+        "HC_subjects": 0,
+        "total_abs_score": 0.00027200770657504674,
+        "ordered_subjects": [
+          "P070"
+        ]
+      },
+      {
+        "tract_rank": 24,
+        "tract_name": "T_SO_right",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      },
+      {
+        "tract_rank": 25,
+        "tract_name": "T_TO_right",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      }
+    ],
+    "Commissural": [
+      {
+        "tract_rank": 1,
+        "tract_name": "T_CC5_comm",
+        "support_subjects": 21,
+        "ALS_subjects": 9,
+        "HC_subjects": 12,
+        "total_abs_score": 1.6148533700431222,
+        "ordered_subjects": [
+          "C070",
+          "P038",
+          "C714",
+          "C343",
+          "P043",
+          "C065",
+          "C636",
+          "C670",
+          "C681",
+          "C660",
+          "C661",
+          "P120",
+          "P018",
+          "C698",
+          "P098",
+          "P159",
+          "C082",
+          "P141",
+          "P041",
+          "C129",
+          "P061"
+        ]
+      },
+      {
+        "tract_rank": 2,
+        "tract_name": "T_CC4_comm",
+        "support_subjects": 16,
+        "ALS_subjects": 5,
+        "HC_subjects": 11,
+        "total_abs_score": 1.3928959385711592,
+        "ordered_subjects": [
+          "C343",
+          "P038",
+          "P018",
+          "C082",
+          "C681",
+          "P098",
+          "P043",
+          "C670",
+          "C070",
+          "C714",
+          "C661",
+          "C660",
+          "P061",
+          "C308",
+          "C698",
+          "C129"
+        ]
+      },
+      {
+        "tract_rank": 3,
+        "tract_name": "T_CC6_comm",
+        "support_subjects": 16,
+        "ALS_subjects": 6,
+        "HC_subjects": 10,
+        "total_abs_score": 0.7058199219297742,
+        "ordered_subjects": [
+          "C070",
+          "C065",
+          "P159",
+          "P041",
+          "P120",
+          "C714",
+          "P038",
+          "C082",
+          "P043",
+          "C670",
+          "C681",
+          "C698",
+          "C129",
+          "C660",
+          "C661",
+          "P070"
+        ]
+      },
+      {
+        "tract_rank": 4,
+        "tract_name": "T_CC3_comm",
+        "support_subjects": 2,
+        "ALS_subjects": 1,
+        "HC_subjects": 1,
+        "total_abs_score": 0.029320421356547954,
+        "ordered_subjects": [
+          "P018",
+          "C308"
+        ]
+      },
+      {
+        "tract_rank": 5,
+        "tract_name": "T_CC2_comm",
+        "support_subjects": 1,
+        "ALS_subjects": 1,
+        "HC_subjects": 0,
+        "total_abs_score": 0.006388245695939898,
+        "ordered_subjects": [
+          "P120"
+        ]
+      },
+      {
+        "tract_rank": 6,
+        "tract_name": "T_CC1_comm",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      },
+      {
+        "tract_rank": 7,
+        "tract_name": "T_CC7_comm",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      },
+      {
+        "tract_rank": 8,
+        "tract_name": "T_MCP_comm",
+        "support_subjects": 0,
+        "ALS_subjects": 0,
+        "HC_subjects": 0,
+        "total_abs_score": 0.0,
+        "ordered_subjects": []
+      }
+    ]
+  },
+  "source_sha256": {
+    "C065/summary.json": "3aae13d121bbc7a40cabdd87d1b46a4c5b19765545b523a4c0a57ef01cc2d710",
+    "C065/tables/Left_compact_tract_names.csv": "e3e0a10cdd6f744a814ce2a9978a9dc5cd1a7f594daa91593a62bbffe09196aa",
+    "C065/tables/Left_compact_fibers.csv.gz": "8c63c13f0f585690c6674838e36ee2250570b93ebd7ee83103a6b7e48947cce5",
+    "C065/tables/Right_compact_tract_names.csv": "18413498f002994ea52513625e17ba9bc4de5fe7717c09762035420e8456cfb1",
+    "C065/tables/Right_compact_fibers.csv.gz": "919da8b564d94ac71f959e40fc1d503dc8dfcd2bb22eac2a54d1bfb4fa898d79",
+    "C065/tables/Commissural_compact_tract_names.csv": "48253a8739dcd94a954c08f50287f6bddfdb59784b1e32c7402f07575ba6f3c5",
+    "C065/tables/Commissural_compact_fibers.csv.gz": "41777d2f3f6cd19a352e71fa39d24dccf543db2ccd1d17acb16de3ad4296d02a",
+    "C070/summary.json": "9d6d2ac3a34f921e3616f597880527b5281fade15c8eb5fd178491aa97f517e2",
+    "C070/tables/Left_compact_tract_names.csv": "c26a0000391b64a4e07506dd8c8433fd3bbd5f74189cf956ddd860bac024feec",
+    "C070/tables/Left_compact_fibers.csv.gz": "bcb395d797695845c5dbf8b9fabe3a2e7a9f5c9d9654a31a9d44a816f28a3a1f",
+    "C070/tables/Right_compact_tract_names.csv": "d0c2de028dde16cb7625678aac1fc5ad5a65bef3a65b1adfa70f0ceea2fd9afa",
+    "C070/tables/Right_compact_fibers.csv.gz": "829158fbfc558de3da3cfbca7f5b1317dcf7999b382e342ffb256ba024c2e588",
+    "C070/tables/Commissural_compact_tract_names.csv": "de7daaa89671fb2c40e55292eceb8091d960b0a63c13872590301d53bb47691a",
+    "C070/tables/Commissural_compact_fibers.csv.gz": "82a3df347d20998732f89ca0089762a19f9bbae29cb81047a8d788ad6cfe02ad",
+    "C082/summary.json": "75163ca17d920160cda4ce3dfe27ac271299715bc6cace2243815fdc108fbf1b",
+    "C082/tables/Left_compact_tract_names.csv": "d820e6a68ddb2ea06523617196b58bd48cd6e2665e407bb54e56129831b2330f",
+    "C082/tables/Left_compact_fibers.csv.gz": "fe83a182bfccb11d040e4e27d000f59d865749d77ef7c18abec06bd4d0fb7c9d",
+    "C082/tables/Right_compact_tract_names.csv": "88b0150eacede9cdeea21526439bee2827fb6d869de3a49df4b17653759ba36c",
+    "C082/tables/Right_compact_fibers.csv.gz": "56de4a9db44e0dde428d3650d0e616eda8da326af98193a4c31c875bcc83e1d4",
+    "C082/tables/Commissural_compact_tract_names.csv": "a0034628edec621376bf96fd14d245d38977b213606716408e374ab5889439e9",
+    "C082/tables/Commissural_compact_fibers.csv.gz": "4d348a337e83f909938f7d8646bfebc2cd25927d6e8f55b8584dfb324aa78732",
+    "C129/summary.json": "f326928acc84c2568cc9dc52834e22ca6bc503450ae6c7483720bd65a2e703a3",
+    "C129/tables/Left_compact_tract_names.csv": "6c92f1683e71df8f428e9db869534a930faa4516abc97d8d576f2dff5bc274a7",
+    "C129/tables/Left_compact_fibers.csv.gz": "5f64f0ec1e66018e38c8316e196feda20e9aa8f7dd833b9bf711911831d4e077",
+    "C129/tables/Right_compact_tract_names.csv": "c7a6d52922d1c417d1d0ce814c5373fad2155f5090eb5e9e0dd3b675dbc738cb",
+    "C129/tables/Right_compact_fibers.csv.gz": "54edab1d072a871143a803c514d75b7aa7cde23ec4740bb9e29b849726638601",
+    "C129/tables/Commissural_compact_tract_names.csv": "e52b9c5fac44ca96de29772ccf90af5d1cc7396c65c4c7a623e20c26577a398f",
+    "C129/tables/Commissural_compact_fibers.csv.gz": "2252a042b1319322d92277656f3e69ca3f412b442f6f8fd14408389e448150ee",
+    "C308/summary.json": "80c66cb88bdc17ff224741cf89a11e4fc4042c15b93623616c25a33ed5d75002",
+    "C308/tables/Left_compact_tract_names.csv": "76776ea546f151b570cdc64aee7bd43d8cd2992f5e3845010a2b3a280897faed",
+    "C308/tables/Left_compact_fibers.csv.gz": "a23b0ca4d2b3a30a0cfe1d42064b6bd11393d0fab5280f04d5f15cca6bfa2597",
+    "C308/tables/Right_compact_tract_names.csv": "a78e5f9f0eb51be46c607909f0302731f50349a2832094158e4511ff67a8a950",
+    "C308/tables/Right_compact_fibers.csv.gz": "8f103f1c91502aafcf7fd0e08b6ce96372d3d7446f60978bcab326d7fddc5a1c",
+    "C308/tables/Commissural_compact_tract_names.csv": "f5af8be78ee4d48b59d9f6551bf13debca86876c7afc8ca91fd34c91dd3d8e9c",
+    "C308/tables/Commissural_compact_fibers.csv.gz": "e6f820b2e7652954ceb17f3ebb45a03506e64701e6e5f1a93b17b42622c2337e",
+    "C343/summary.json": "6c0a586cb9ef2495d6bdec7bbb524d32611ee3a0fe04e6b8876405f4fc32a622",
+    "C343/tables/Left_compact_tract_names.csv": "db8b841cc8a419dd27a248aa3b456ad7ed55b807faf6279918e7891b30ea87d3",
+    "C343/tables/Left_compact_fibers.csv.gz": "63d462345e301495c3c7ec552705a8025df8c818a1b88db2b8fb67d893dad2e9",
+    "C343/tables/Right_compact_tract_names.csv": "b2424524a58512c456727c963850d1d502b8f725a0af0ae189c43f54f463e817",
+    "C343/tables/Right_compact_fibers.csv.gz": "a284ac9f076c17355f8a2c242c7d53d416b46177ab25054633638c6f5599fc01",
+    "C343/tables/Commissural_compact_tract_names.csv": "348d898480077fcdb78c44c7736212d38e92960f6bb0c21055089ebb15e5ad6a",
+    "C343/tables/Commissural_compact_fibers.csv.gz": "43a93e9b6351fa3643a8e592d6c7c7f1ec428b2b94b46a5efd491fe5db816918",
+    "C636/summary.json": "bf59161a39265b9da9bf06740fe6a82826bdb6300c791cd482c133f84584e12b",
+    "C636/tables/Left_compact_tract_names.csv": "9a8910d058bff43638f1fc3a19bb428f7ba7813e298aa75c3370dc00dac9cef1",
+    "C636/tables/Left_compact_fibers.csv.gz": "4f4b3a43e2525b23a28a519e015f5678750bafbc12194123523b4701e5a49cc4",
+    "C636/tables/Right_compact_tract_names.csv": "4356b3f837e299e1ecc085ca00fabae7dc46159eb563ef6aace28dc62c3b2975",
+    "C636/tables/Right_compact_fibers.csv.gz": "0adae274a2f1e318ef51be9a33fa70a831e25459c38947953403e95c16071644",
+    "C636/tables/Commissural_compact_tract_names.csv": "9249dd2d731a56fc63febf6c66b7788062afc7d67dcf4da4fda2dfad090eec6d",
+    "C636/tables/Commissural_compact_fibers.csv.gz": "596d43ebe90873201beb1898dcb898e86b64de477dfc6bfaeee69a7967ca99a0",
+    "C660/summary.json": "7ecf4bc72a807ef9bba05a95edaa885754ec5aa481d6aa9cc1d83e610dfe6ad4",
+    "C660/tables/Left_compact_tract_names.csv": "d862d3d132093c6512247961dfba17c88943a9b7cc2320b75124658c0a905d40",
+    "C660/tables/Left_compact_fibers.csv.gz": "025eda60c967aa165813a8985bf4d57993bfb6dd38ab2eb9e9914d5b343e00ba",
+    "C660/tables/Right_compact_tract_names.csv": "28bd691da8cce7e6fb1571bc6238d94bd436c0843f3a326cd3f677465ff6307d",
+    "C660/tables/Right_compact_fibers.csv.gz": "0efb8c20c542f0df046f667c07e4ce445bc93c10ef9a748c9ea6c278a561d500",
+    "C660/tables/Commissural_compact_tract_names.csv": "c08e5fb9c0efe2e5965a19340cbc9b0514109bb3a4cdf4f87ba74fbcc0731d53",
+    "C660/tables/Commissural_compact_fibers.csv.gz": "7a7f0a5ecef37da5cf3decd533d7e887226690eda4a257390f686cd06174e28d",
+    "C661/summary.json": "7c1d27384b0523f7105f0c47c6f8f179071b8d97823a5dd9a1c8a451357b0929",
+    "C661/tables/Left_compact_tract_names.csv": "feba50201ae4d739397b994a2c85cef014d3b94714cca2a1553b0c5a7d8d5053",
+    "C661/tables/Left_compact_fibers.csv.gz": "4b120afa248a2733cc6cc1a4dcd3878ab03e0307d650111c8d2de62f891e7b63",
+    "C661/tables/Right_compact_tract_names.csv": "c50667ceb7736dc07504217d888dbe551ce31572d91efddcf6e49611f3434bee",
+    "C661/tables/Right_compact_fibers.csv.gz": "2287e38dba8c0a341b8f2c4604c8fac7a80496d66af83987f64406d8753df75b",
+    "C661/tables/Commissural_compact_tract_names.csv": "988fc4a2e68d1ad5b98f9aee3749054bd199e390433caf70c81db1e6dfe0d1a0",
+    "C661/tables/Commissural_compact_fibers.csv.gz": "ea692a4ae761d4072ee1b19cec20b322a1c0a01d5cb3609c73bbea21b109237d",
+    "C670/summary.json": "8dfcd853c354dd39444e0a5aa78661e2f1c0c6c79f96d5d19d093beef471be0d",
+    "C670/tables/Left_compact_tract_names.csv": "396f82248c304a6f696c2f74b83da27a1524ce7be44a296fc9dc84ffe5ea1bf7",
+    "C670/tables/Left_compact_fibers.csv.gz": "56506f1b59e17dae771b6e14602ed6dabfd8fa1089e22779ae44849ce81939d3",
+    "C670/tables/Right_compact_tract_names.csv": "c6d513a2495a828caae5622af33d3d102d5f8f36eb55f1a4f9a1ce2113a995b9",
+    "C670/tables/Right_compact_fibers.csv.gz": "5f71ac468e70b1539d3a98a481b2ce0a97e6fd4e5d527883eb6df15246d39f3d",
+    "C670/tables/Commissural_compact_tract_names.csv": "abcf5daf78598dab7ef5976c1e93ab45fd286e36779e230f9c38a39e3961bc20",
+    "C670/tables/Commissural_compact_fibers.csv.gz": "e8205193cbf28e363220932e7e62206f7122626490f1e50e0e7d0e7a1d450156",
+    "C681/summary.json": "9091701aaf022ffe78efdb7f376e61219962de94861317b83ce174efd403ce73",
+    "C681/tables/Left_compact_tract_names.csv": "70079cb0ae9338c4b99710f1091c32ad61a2f4513c5213a1892430fc0707244a",
+    "C681/tables/Left_compact_fibers.csv.gz": "7044147dc719e9af2053c3a44c2d886a36d0969e16b8d91e19f4538123eb7871",
+    "C681/tables/Right_compact_tract_names.csv": "98ecf4f05f7bca314a297bd759fa3d6e305459a35a3b9553592e91509b7d9ce7",
+    "C681/tables/Right_compact_fibers.csv.gz": "286c294840ef4927ca4635d8f6306d4361c5d08fb7107a1df819eac1bbca868c",
+    "C681/tables/Commissural_compact_tract_names.csv": "97e7aa0ba5c2b4fa651207d5647dd7e379f6a4a9b5f0ca2fcd9e96676eccdcbe",
+    "C681/tables/Commissural_compact_fibers.csv.gz": "3363eccb5329794f18e7a335a19a535ae143df13be8f345be069421aa6e8153e",
+    "C698/summary.json": "1ef93f4c4c2c8bedf1acd1fd30b580411bedb3b2ea9b2aad68e42d711088ae9b",
+    "C698/tables/Left_compact_tract_names.csv": "fd4cd0193407b397a0b4aaa4aad9e8bda74aa8f9de79854f7290493c133e9a6e",
+    "C698/tables/Left_compact_fibers.csv.gz": "3533cf9f6e4df6836e0488821a7a65c01a2eaffc3e6dba2e1b08be5bb5970a3f",
+    "C698/tables/Right_compact_tract_names.csv": "e417eeb84a75b9a1da087ad0e58c2e0cad19e4fe1ac5d190368ceb35ad682f7e",
+    "C698/tables/Right_compact_fibers.csv.gz": "5213b5f469ac10bbe53190fd2a8a5a03fc2d91ce571001679dbb982600ed214b",
+    "C698/tables/Commissural_compact_tract_names.csv": "e34f8529eea7f6376e20e87acb9062c8a14c4f9ebbcc6cd967b43bacb90d64d7",
+    "C698/tables/Commissural_compact_fibers.csv.gz": "3c4fe0f491a636f81cdbdff74ee458b342468fc891a5f2d54d46e0b1ba2b301f",
+    "C714/summary.json": "c2b348a2c880dcc8a0f8a6edcc2d42e08a485b2f099386ad675e74b0a0980ea4",
+    "C714/tables/Left_compact_tract_names.csv": "cf9cb07c3cc8b82b791a247f0fd1e3cae33a68d1b46def67243034f9fde2e668",
+    "C714/tables/Left_compact_fibers.csv.gz": "00ee2d673b90234e530e9173c4f17c7d6a3ea21c2cac3f333a71de71da79bf8a",
+    "C714/tables/Right_compact_tract_names.csv": "6dca5708ea43fd6f21ca0cc24c18d267443ff0910405c7d78b0bc837a45f6597",
+    "C714/tables/Right_compact_fibers.csv.gz": "5098f8f4b3f2c9d494446a50be411a6f63a5189bb56fa6f9d403b3e2d2f7e11f",
+    "C714/tables/Commissural_compact_tract_names.csv": "cd76fbcbc45023b7dad00d7ceae5b8418f17ce2afee576412548650e06811c1a",
+    "C714/tables/Commissural_compact_fibers.csv.gz": "87557fadaf3fdde1a7424f80d15fbf501c39a6963478f133289f8d0a9d846e65",
+    "P018/summary.json": "58cbd502c881913bdd56e526f1fc5fe106483300b54d60462d6a1c66bd15d8ea",
+    "P018/tables/Left_compact_tract_names.csv": "3c7bc8e31d4a2ec88b3a77b728d129e9c1a976ba1da751b470720941d09a3df5",
+    "P018/tables/Left_compact_fibers.csv.gz": "69035ad67534a5af3ea4db9c34a7e3f4fa6d3cce003c33eecd62046512ec0b2a",
+    "P018/tables/Right_compact_tract_names.csv": "ace1e2e49371173b1894679bcc679926931e9c0fb199c375b8d1b42d82bccd38",
+    "P018/tables/Right_compact_fibers.csv.gz": "77c077392468eea82b61270bc82c5ad219d1e54a3bc94761cc8698fec2a344c2",
+    "P018/tables/Commissural_compact_tract_names.csv": "e984a4ce8d4bec1210e6981849b3980f8c95265ffdc353b8b9d2a9136962aa1a",
+    "P018/tables/Commissural_compact_fibers.csv.gz": "b0eb6d7c37847bb3281c45563e333c6598372032d0ea616d30dba84c51dabd19",
+    "P038/summary.json": "e4df193b7b0c5eaf3062919602094775e52f36aa602a99b9cdad7131b0f83cea",
+    "P038/tables/Left_compact_tract_names.csv": "788f20c3bd5acd32275ba30b18af1fe25009c910078978ce46a96fd397840900",
+    "P038/tables/Left_compact_fibers.csv.gz": "1ea52b55853d529eaa3764ac11bfd5bde071d832e787855c65e843c4f9b567ef",
+    "P038/tables/Right_compact_tract_names.csv": "d8ed7cc949660e615b1312b94fec284b1ad795011ac1218e1e3c46b00cd2176d",
+    "P038/tables/Right_compact_fibers.csv.gz": "69cd9c2a413f614caadbbaa8700eedeee11adbd2f5f6df522497c4c4ccb4fae3",
+    "P038/tables/Commissural_compact_tract_names.csv": "7130883066be6491a9f35d9fcb6bfe810020d619417a69554b1f3e57052dc2f0",
+    "P038/tables/Commissural_compact_fibers.csv.gz": "c3395a341c5ae2d004cfea0f8f8e50a5559b78448389bfb1f53c440fd812041c",
+    "P041/summary.json": "6972afb48d272f0369748d7d4eb5dc5ce8a22b7c6f4873be5b2e2606fc6bb0d8",
+    "P041/tables/Left_compact_tract_names.csv": "d4899d632374ef4f707dac7478899be9bc72afa5dacbc1681f774092b6ad72ff",
+    "P041/tables/Left_compact_fibers.csv.gz": "de765832fee3371d42e7fa974cd56cca24d82e3a62771d3cd8d8546f74232799",
+    "P041/tables/Right_compact_tract_names.csv": "3ad71e9f10d13dda49abbb4d1944dd673df5b920b436607dd604ee3a16592f92",
+    "P041/tables/Right_compact_fibers.csv.gz": "446d574a1ce886059db4718e995e5b8d5dc29c3f04b347f520dff9ad8027d099",
+    "P041/tables/Commissural_compact_tract_names.csv": "75f01cfa7382ea1c3d9661dacef88014f6295767db3da6ae22c5e9194f8cfb77",
+    "P041/tables/Commissural_compact_fibers.csv.gz": "7479b240bdd4f8dfe55b336ce25617ce5e319bcc84236a7f6e668e7a85530ad7",
+    "P043/summary.json": "9b5f12f334c325d3a9f2a22f2d7c97106d5caaeaaa2b49ce111079fe74fbc196",
+    "P043/tables/Left_compact_tract_names.csv": "5583a93194b58ac05552480a5b9acb2a689d5563c8ed2506a607753308db581a",
+    "P043/tables/Left_compact_fibers.csv.gz": "0a0c672d9bd9ad4b377101095db3d2a360debea4c5a49c72b979d4983ce632dc",
+    "P043/tables/Right_compact_tract_names.csv": "89507f982b4255a8ab4bb676803a76e20254ce3f2e4628439a0046b0668481ed",
+    "P043/tables/Right_compact_fibers.csv.gz": "a1f7847492646cbec00cb95dfe01a3801f35094af251b42c02d4aae4428dfc65",
+    "P043/tables/Commissural_compact_tract_names.csv": "198155163cb778fdc29189534771885eae35877e669940d2ac87f8a71601423e",
+    "P043/tables/Commissural_compact_fibers.csv.gz": "8854514bcd7bcee664a28dd51cbd78b1e06e1d928a344c73035a3a1daaa5b857",
+    "P061/summary.json": "b3c8e311a3d026ffa88d19737281c227a1405a6022e3056c454021a6e5c29848",
+    "P061/tables/Left_compact_tract_names.csv": "707150f5ed15435df5d04a171a2bff407f77a5f029a64eaa294ac131ec1485e4",
+    "P061/tables/Left_compact_fibers.csv.gz": "1d5dac2a8a926d18cac8cfde9d9c7f8f1f125f5f48d03aaed30b5da8bda90f90",
+    "P061/tables/Right_compact_tract_names.csv": "b936e8685b14e8222a6afd5a69c730b979732fd45ad62a287ca814d960a0bc9b",
+    "P061/tables/Right_compact_fibers.csv.gz": "1ec8666e79c59c38103d76a3af6f4563fdf4aabf5b8c27367a5c307cdaaa8c92",
+    "P061/tables/Commissural_compact_tract_names.csv": "bda5df096f736445ec37a71123460d63f3faf1f924710af7c543aabf7c0a08ca",
+    "P061/tables/Commissural_compact_fibers.csv.gz": "8dc9d9ae3f6f530777f2963b45b608e2d293de477b7f23ff571725b5681b86c2",
+    "P070/summary.json": "88724baeb7c9ba6005354eb016ea45d1d6bf1c4a48ba96ebf3fc4ff6be60d679",
+    "P070/tables/Left_compact_tract_names.csv": "2f3d2c9bd2b66ed1bc2ea87e21e75299db32644dc3d9d89535787888e8e2ba56",
+    "P070/tables/Left_compact_fibers.csv.gz": "10f2a049419b7fc1bdd35eff7934b9dc379260214262989c1a4255e6fdc276e7",
+    "P070/tables/Right_compact_tract_names.csv": "66a295c1a7d125dd5ae5719ef64894bee31f1c70233fea588cea5159e972cbe5",
+    "P070/tables/Right_compact_fibers.csv.gz": "af1625c8cb3ce7f16f332a68033bf70e910feea3d7dbc079dd0ef47d55879e0c",
+    "P070/tables/Commissural_compact_tract_names.csv": "d2bc5b7e55d30fa51ea879d3746e43b1a0fe1040500ef1a8e3a00ca767c5b760",
+    "P070/tables/Commissural_compact_fibers.csv.gz": "6551436d21729237b43dd7dbe50ebcbbbd29b018fea233d49a5591cdd71134ec",
+    "P098/summary.json": "ed9fce996ffc7a058056737fe55d4802ae47ed447d5e6f03b9eb8034bdce1172",
+    "P098/tables/Left_compact_tract_names.csv": "74acdc16ac26f4a94074c07bf27004d0e5f6440004f85f495fe5bd5ce409e578",
+    "P098/tables/Left_compact_fibers.csv.gz": "fe0bfe76b8d92af78f4260fbaf18c75b28ec449c4614bc673477b9cbd3da933f",
+    "P098/tables/Right_compact_tract_names.csv": "7018233fc928aade32daf30327650809f08a32b95b82ba53ef410c23b01d8d88",
+    "P098/tables/Right_compact_fibers.csv.gz": "b1d3a4409fa138c88d56c02be98a9be947d84544dc2b6225a12066c2f64595cb",
+    "P098/tables/Commissural_compact_tract_names.csv": "725a7fcc90e21596c110aebc979d0cd7e4ea6d5b12f0582bb8f752d2c93dd0a8",
+    "P098/tables/Commissural_compact_fibers.csv.gz": "adf60ba044c99fb3168e2bb73abc52afc8e552d62d10dd769489512f8020855f",
+    "P120/summary.json": "1d7e370bb1306632653738260c4d9c26f20c9ed424068be477ca09e9d41c46da",
+    "P120/tables/Left_compact_tract_names.csv": "655f400508fc0a83228ba1d00f1cda77cfc8a1bae52ac86473b2a5588b5c8fd9",
+    "P120/tables/Left_compact_fibers.csv.gz": "1dfa1c745ffc0d6689b0ac5c5122e34d42afe58a27b2311c5471d243c8ad5fd9",
+    "P120/tables/Right_compact_tract_names.csv": "6f288c8b3db16e99d0b79f5e02b827d0a5f00082b07c78c837000a4723e341e2",
+    "P120/tables/Right_compact_fibers.csv.gz": "70a30d85fda8b7c4610ebaa552c5e1c59e090241acde8b1ad9f295ecb90add0d",
+    "P120/tables/Commissural_compact_tract_names.csv": "17c6415fa06826057735ed12441aa80b18ff246439e80f649f3bbd958b45458e",
+    "P120/tables/Commissural_compact_fibers.csv.gz": "16b2572c9eb00573d2fe7ac860c012fc34ddc21fd4d62e90ef5076c3ff27196a",
+    "P141/summary.json": "328c6c842c3ea7090c883cb6e7e0e853258d9e860f4ebbde623f2ef87753b963",
+    "P141/tables/Left_compact_tract_names.csv": "36a71fa83f1d43dac6cb801ee45488d91c662e24193d62243d16ace1ed7954b8",
+    "P141/tables/Left_compact_fibers.csv.gz": "a03c452bbc9c05d7f6df733f9b658d58f85ffe8c65a8fcdc659a7f5d2d13709a",
+    "P141/tables/Right_compact_tract_names.csv": "90aef857702219269730d79a326494e91b3546b48f61d3bfdb8435d133745df7",
+    "P141/tables/Right_compact_fibers.csv.gz": "92dde1c146d20a97c3fa39688c21cad93b96c681054e5565eca448f36bafb50c",
+    "P141/tables/Commissural_compact_tract_names.csv": "b5ad358573008f9e34a3b24725dd2764c54dd9785b9ff813dbd5a60b9aec538b",
+    "P141/tables/Commissural_compact_fibers.csv.gz": "4b28d129604c432420c8f23cd50c151a20bac29e7fdcfd5e17c822069fb1b03f",
+    "P159/summary.json": "5e9451f3f88aff2a065f51a80b068ae96aee2160bf30ed7428510cb243341c7b",
+    "P159/tables/Left_compact_tract_names.csv": "1a320ec5e64d3ed8c4c387ba7da5b3f2b9a0d605fe0d19b31364183e26c04cd8",
+    "P159/tables/Left_compact_fibers.csv.gz": "058cfd28f9ad9666f32ea779dab729693a76e7b21589b007cfccde44cf992573",
+    "P159/tables/Right_compact_tract_names.csv": "2bd2687b03a7fb9bae2a3e68ecccbecc367098d0e60ba8416ccae46b618da0fe",
+    "P159/tables/Right_compact_fibers.csv.gz": "7e8ffad71fb620fde95ff2e3cbc822195f94d5fa99f00ecadc9b48387f68c28b",
+    "P159/tables/Commissural_compact_tract_names.csv": "be3ed6fb0c2b6aab366d09d41e1f18f3ee2f2a37f0920692307e02985d8de0e9",
+    "P159/tables/Commissural_compact_fibers.csv.gz": "c4cd8cb887b6aa4ce3ee192be9c0ec5d66b5aaa5f468dc3ae401159a8fce5ed6"
+  }
+}

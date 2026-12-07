@@ -1,0 +1,11 @@
+# Atlas底图预览
+
+固定模型fold0/epoch55的两人探索性预览：P098 ALS、C660 HC。仅替换显示背景，旧结果目录全部文件SHA256未改变。atlas_hotspots_ALS_HC_overview.png为两人同底图总览；每人atlas_background_hotspots.png为独立图，subject_vs_atlas_background.png是原FA1底图与atlas密度底图对照。
+
+底图来自本机ORG atlas的已标注纤维簇。T_Sup各子类合并为T_Sup，Intra-CBLM合并为T_CBLM；沿用当前流程的commissural强制归组、hemispheric40点多数侧规则。所有参考纤维通过同一个Atlas-250.pt DGCNN、14点最近点采样、绝对R坐标处理，得到二维embedding；使用相同320网格及历史负索引wrap。已重新编码两名subject各64条原纤维，核对其原embed.npy数值和像素坐标。
+
+atlas底图显示参考纤维密度，经sigma0.8局部平滑及log对比度调整；不是atlas FA或解剖MRI切片。所有subject共用每个区域完全相同的背景。没有为了贴合atlas移动、裁剪或重排subject热点。验证文件同时报告原atlas占用像素和可见底图覆盖率；空间吻合仍应结合三维VTK检查。
+
+前景沿用现有完整输出归因：sigma6、P99、最高峰连通区域、顺时针90度显示。归因分数、原始mask、streamline ID、三维几何及排名不变。0–1色条为每人每区的局部显示对比度，不是attention权重、概率或跨subject可直接比较的强度。
+
+atlas_CST_CC4_reference.png的青色CST与洋红色CC4轮廓仅用于参考atlas位置，不能直接等同subject热点所属束；subject对应束仍以原逐纤维CSV为准。template/保留atlas参考embedding、来源ID、密度图和固定灰度底图，便于复现。本次没有重训分类模型或重新生成原来的归因结果。

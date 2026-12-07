@@ -1,0 +1,11 @@
+{
+  "pid": 1966153,
+  "process_group": 1966153,
+  "status": "paused_SIGSTOP",
+  "completed_epoch": 177,
+  "fold": 0,
+  "time": "2026-11-11T20:18:23+08:00",
+  "gpu_memory_retained": true,
+  "remote_status": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_all_da_full100_v1_20261111_144955/full_patch/status.json",
+  "resume": "Only after user requests resume: verify process command and process group identity, then SIGCONT group1966153"
+}

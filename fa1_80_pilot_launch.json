@@ -1,0 +1,18 @@
+{
+  "code_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_stream80_tenfold_pilot_epoch200_v1_20261118_190841",
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/fa1_stream80_tenfold_pilot_epoch200_v1_20261118_190841/fa1_stream80_seed1/manifest.json",
+  "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_fa1_stream80_tenfold_pilot_epoch200_v1_20261118_190841/fa1_stream80_seed1/training",
+  "log_root": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_fa1_stream80_tenfold_pilot_epoch200_v1_20261118_190841/fa1_stream80_seed1",
+  "data_root": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified80_fa1_v1_20261118_190841",
+  "gpu": 7,
+  "folds": [
+    0,
+    1
+  ],
+  "split_fold_count": 10,
+  "cleanup_audit": "/data05/learn2reg/tanjiaxue/fyp/fa1_stream75_tenfold_epoch200_v1_20261117_221035/checkpoint_cleanup_for_fa1_80.json",
+  "deleted_checkpoint_bytes": 1890717102,
+  "pid": 1533664,
+  "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_fa1_stream80_tenfold_pilot_epoch200_v1_20261118_190841/fa1_stream80_seed1/nohup.log",
+  "started_unix": 1795000148.7507641
+}

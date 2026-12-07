@@ -1,0 +1,42 @@
+{
+  "pid": 2126855,
+  "started": "2026-11-11T20:42:51.783105+08:00",
+  "args": [
+    "nohup",
+    "/data05/learn2reg/tanjiaxue/mvit/.venv/bin/python",
+    "-u",
+    "/data05/learn2reg/tanjiaxue/fyp/da_step_screen_v1_20261111_203151/supervisor.py"
+  ],
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/da_step_screen_v1_20261111_203151/queue_manifest.json",
+  "supervisor_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_da_step_screen_v1_20261111_203151/supervisor.nohup.log",
+  "results": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_da_step_screen_v1_20261111_203151",
+  "logs": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_da_step_screen_v1_20261111_203151",
+  "gpus": [
+    6,
+    7
+  ],
+  "max_concurrent": 2,
+  "arms": {
+    "reference": {
+      "lr": 0.0001,
+      "wd": 0.05
+    },
+    "lr3e5": {
+      "lr": 0.00003,
+      "wd": 0.05
+    },
+    "wd010": {
+      "lr": 0.0001,
+      "wd": 0.1
+    }
+  },
+  "folds": [
+    0,
+    1
+  ],
+  "updates_per_fold": 1600,
+  "warmup_updates": 80,
+  "evaluation_updates": 40,
+  "total_planned_updates": 9600,
+  "automatic_expansion": false
+}

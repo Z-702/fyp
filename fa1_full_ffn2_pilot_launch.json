@@ -1,0 +1,25 @@
+{
+  "code_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_tenfold_pilot_epoch200_v1_20261119_161306",
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_tenfold_pilot_epoch200_v1_20261119_161306/fa1_full_ffn2_seed1/manifest.json",
+  "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_fa1_full_ffn2_tenfold_pilot_epoch200_v1_20261119_161306/fa1_full_ffn2_seed1/training",
+  "log_root": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_fa1_full_ffn2_tenfold_pilot_epoch200_v1_20261119_161306/fa1_full_ffn2_seed1",
+  "folds": [
+    0,
+    1
+  ],
+  "sampling_ratio": 1,
+  "mlp_ratio": 2,
+  "candidate_gpus": [
+    4
+  ],
+  "pid": 1016885,
+  "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_fa1_full_ffn2_tenfold_pilot_epoch200_v1_20261119_161306/fa1_full_ffn2_seed1/nohup_retry_fold1.log",
+  "started_unix": 1795076088.4790037,
+  "gpu": 1,
+  "micro_batch_size": 2,
+  "evaluation_batch_size": 2,
+  "restarted_unix": 1795076592.8366487,
+  "previous_controller_pid": 2071343,
+  "retry_fold": 1,
+  "restarted_after_reboot_unix": 1795261960.6262221
+}

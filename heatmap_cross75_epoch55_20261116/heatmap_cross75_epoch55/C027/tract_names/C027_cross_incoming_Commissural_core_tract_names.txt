@@ -1,0 +1,2 @@
+C027 cross_incoming Commissural: 708 selected / 11518 eligible; not causal pathology evidence
+T_CC2_comm	selected=708	eligible=2757	fraction=0.256801

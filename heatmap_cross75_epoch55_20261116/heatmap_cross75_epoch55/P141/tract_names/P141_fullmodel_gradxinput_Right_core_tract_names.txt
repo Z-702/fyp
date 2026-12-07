@@ -1,0 +1,7 @@
+P141 fullmodel_gradxinput Right: 176 selected / 41651 eligible; not causal pathology evidence
+T_Sup_right	selected=94	eligible=20521	fraction=0.004581
+T_MdLF_right	selected=43	eligible=934	fraction=0.046039
+T_CB_right	selected=17	eligible=1293	fraction=0.013148
+T_TP_right	selected=16	eligible=407	fraction=0.039312
+T_TO_right	selected=3	eligible=96	fraction=0.031250
+T_ILF_right	selected=3	eligible=944	fraction=0.003178

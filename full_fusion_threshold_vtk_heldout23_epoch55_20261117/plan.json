@@ -1,0 +1,15 @@
+{
+  "attribution_root": "/data05/learn2reg/tanjiaxue/fyp/analysis/full_fusion_attribution_heldout23_epoch55_20261117",
+  "original_data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+  "model_code": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_epoch200_v1_20261115_141115/stream75_seed1",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "output_root": "/data05/learn2reg/tanjiaxue/fyp/analysis/full_fusion_threshold_vtk_heldout23_epoch55_20261117",
+  "percentiles": [
+    95,
+    90
+  ],
+  "top_n": 100,
+  "core": "two opening1/closing1 passes; top1 component by mean score; min_area50; original occupied input pixel mask",
+  "geometry_policy": "Original native320 embedding grid; source VTP coordinates and polyline point sequence unchanged; VTK cells in source relative order, contribution ranks in metadata",
+  "scope": "All 23 held-out fold0 subjects; no new inference or training; original attribution outputs preserved"
+}

@@ -1,0 +1,186 @@
+{
+  "dispatch_status.json": {
+    "status": "running",
+    "pid": 4107316,
+    "gpus": [
+      0,
+      6
+    ],
+    "free_mib": {
+      "0": 13306,
+      "1": 9552,
+      "2": 8944,
+      "3": 8964,
+      "4": 8904,
+      "5": 9960,
+      "6": 9958,
+      "7": 8904
+    },
+    "minimum_free_mib": {
+      "0": 12000,
+      "6": 7500
+    },
+    "updated_unix": 1794485526.6436698,
+    "runner_pid": 4107319
+  },
+  "status.json": {
+    "status": "running",
+    "arm": "sam_rho005",
+    "fold": 0,
+    "update": 940,
+    "max_updates": 1600,
+    "data_epoch": 10,
+    "batch_in_epoch": 58,
+    "training_loss": 0.2270672596991062,
+    "training_accuracy_mixed_dominant": 0.97,
+    "lr": 0.000040385351207860246,
+    "samples_seen": 18782,
+    "last_batch_size": 20,
+    "gamma": 0.10148589313030243,
+    "seconds": 2883.5562739372253,
+    "updated": "2026-11-12T21:00:17.384200+08:00",
+    "peak_gpu_gib_by_device": [
+      7.846648693084717,
+      3.943624496459961
+    ],
+    "peak_gpu_gib": 7.846648693084717,
+    "sam": {
+      "first_loss": 0.17708827555179596,
+      "perturbed_loss": 0.2092909887433052,
+      "correct": 19,
+      "first_gradient_norm": 0.6327468156814575,
+      "second_gradient_norm": 0.7739559412002563,
+      "rho": 0.05,
+      "gradient_passes": 2,
+      "restore_verified": false
+    },
+    "pid": 4107320
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "best_metrics.json": {
+        "n": 45,
+        "accuracy": 0.6444444444444445,
+        "f1_als": 0.4666666666666667,
+        "roc_auc": 0.712,
+        "recall_als": 0.35,
+        "specificity": 0.88,
+        "confusion_matrix": [
+          [
+            22,
+            3
+          ],
+          [
+            13,
+            7
+          ]
+        ],
+        "balanced_accuracy": 0.615,
+        "precision_als": 0.7,
+        "fold": 0,
+        "update": 760,
+        "data_epoch": 8,
+        "updated": "2026-11-12T20:51:03.642550+08:00",
+        "threshold": 0.5
+      },
+      "train_updates.jsonl": {
+        "count": 94,
+        "last": {
+          "arm": "sam_rho005",
+          "fold": 0,
+          "update": 940,
+          "max_updates": 1600,
+          "data_epoch": 10,
+          "batch_in_epoch": 58,
+          "training_loss": 0.2270672596991062,
+          "training_accuracy_mixed_dominant": 0.97,
+          "lr": 0.000040385351207860246,
+          "samples_seen": 18782,
+          "last_batch_size": 20,
+          "gamma": 0.10148589313030243,
+          "seconds": 2883.5562739372253,
+          "updated": "2026-11-12T21:00:17.384200+08:00",
+          "peak_gpu_gib_by_device": [
+            7.846648693084717,
+            3.943624496459961
+          ],
+          "peak_gpu_gib": 7.846648693084717,
+          "sam": {
+            "first_loss": 0.17708827555179596,
+            "perturbed_loss": 0.2092909887433052,
+            "correct": 19,
+            "first_gradient_norm": 0.6327468156814575,
+            "second_gradient_norm": 0.7739559412002563,
+            "rho": 0.05,
+            "gradient_passes": 2,
+            "restore_verified": false
+          }
+        }
+      },
+      "validation_updates.jsonl": {
+        "count": 23,
+        "last": {
+          "n": 45,
+          "accuracy": 0.5777777777777777,
+          "f1_als": 0.3870967741935484,
+          "roc_auc": 0.5760000000000001,
+          "recall_als": 0.3,
+          "specificity": 0.8,
+          "confusion_matrix": [
+            [
+              20,
+              5
+            ],
+            [
+              14,
+              6
+            ]
+          ],
+          "balanced_accuracy": 0.55,
+          "precision_als": 0.5454545454545454,
+          "fold": 0,
+          "update": 920,
+          "data_epoch": 10,
+          "updated": "2026-11-12T20:59:18.773399+08:00",
+          "threshold": 0.5
+        }
+      },
+      "train_clean_metrics.jsonl": {
+        "count": 5,
+        "last": {
+          "n": 178,
+          "accuracy": 1,
+          "f1_als": 1,
+          "roc_auc": 1,
+          "recall_als": 1,
+          "specificity": 1,
+          "confusion_matrix": [
+            [
+              96,
+              0
+            ],
+            [
+              0,
+              82
+            ]
+          ],
+          "balanced_accuracy": 1,
+          "precision_als": 1,
+          "update": 800,
+          "partition": "training_subjects_da_full",
+          "fold": 0
+        }
+      }
+    },
+    {
+      "fold": 1
+    }
+  ],
+  "errors": [],
+  "tail": [
+    "TRAIN {\"arm\": \"sam_rho005\", \"fold\": 0, \"update\": 930, \"max_updates\": 1600, \"data_epoch\": 10, \"batch_in_epoch\": 48, \"training_loss\": 0.21456303149461747, \"training_accuracy_mixed_dominant\": 0.985, \"lr\": 4.138960036915498e-05, \"samples_seen\": 18582, \"last_batch_size\": 20, \"gamma\": 0.10147733241319656, \"seconds\": 2854.4965817928314, \"updated\": \"2026-11-12T20:59:48.324499+08:00\", \"peak_gpu_gib_by_device\": [7.846648693084717, 3.943624496459961], \"peak_gpu_gib\": 7.846648693084717, \"sam\": {\"first_loss\": 0.13022015988826752, \"perturbed_loss\": 0.14809201657772064, \"correct\": 20, \"first_gradient_norm\": 0.24528956413269043, \"second_gradient_norm\": 0.595463216304779, \"rho\": 0.05, \"gradient_passes\": 2, \"restore_verified\": false}}",
+    "TRAIN {\"arm\": \"sam_rho005\", \"fold\": 0, \"update\": 940, \"max_updates\": 1600, \"data_epoch\": 10, \"batch_in_epoch\": 58, \"training_loss\": 0.2270672596991062, \"training_accuracy_mixed_dominant\": 0.97, \"lr\": 4.0385351207860246e-05, \"samples_seen\": 18782, \"last_batch_size\": 20, \"gamma\": 0.10148589313030243, \"seconds\": 2883.5562739372253, \"updated\": \"2026-11-12T21:00:17.384200+08:00\", \"peak_gpu_gib_by_device\": [7.846648693084717, 3.943624496459961], \"peak_gpu_gib\": 7.846648693084717, \"sam\": {\"first_loss\": 0.17708827555179596, \"perturbed_loss\": 0.2092909887433052, \"correct\": 19, \"first_gradient_norm\": 0.6327468156814575, \"second_gradient_norm\": 0.7739559412002563, \"rho\": 0.05, \"gradient_passes\": 2, \"restore_verified\": false}}"
+  ],
+  "server_time": "2026-11-12T21:00:37+08:00"
+}

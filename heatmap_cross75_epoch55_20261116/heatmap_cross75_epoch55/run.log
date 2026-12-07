@@ -1,0 +1,14 @@
+(23, 3)
+CHECKPOINT_REPRODUCED 0.8260869565217391 2.980232238769531e-07
+(23, 3)
+MAPS_READY C027 0.13152919709682465
+SUBJECT_COMPLETE C027 {"probability_als": 0.13152919709682465, "core_fibers": {"legacy_self320": [766, 597, 146], "self_final": [97, 260, 544], "cross_incoming": [708, 748, 868], "fullmodel_gradxinput": [800, 0, 175]}}
+(23, 3)
+MAPS_READY P018 0.6461604237556458
+SUBJECT_COMPLETE P018 {"probability_als": 0.6461604237556458, "core_fibers": {"legacy_self320": [785, 394, 214], "self_final": [242, 591, 731], "cross_incoming": [329, 160, 528], "fullmodel_gradxinput": [156, 0, 298]}}
+(23, 3)
+MAPS_READY C308 0.2872591018676758
+SUBJECT_COMPLETE C308 {"probability_als": 0.2872591018676758, "core_fibers": {"legacy_self320": [126, 199, 627], "self_final": [585, 628, 86], "cross_incoming": [590, 1148, 562], "fullmodel_gradxinput": [335, 0, 0]}}
+(23, 3)
+MAPS_READY P141 0.3189639747142792
+SUBJECT_COMPLETE P141 {"probability_als": 0.3189639747142792, "core_fibers": {"legacy_self320": [123, 101, 139], "self_final": [200, 435, 277], "cross_incoming": [420, 81, 1000], "fullmodel_gradxinput": [0, 0, 176]}}

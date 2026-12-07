@@ -1,0 +1,4 @@
+P018 legacy_self320 Commissural: 785 selected / 10243 eligible; not causal pathology evidence
+T_CC4_comm	selected=562	eligible=1047	fraction=0.536772
+T_CC3_comm	selected=221	eligible=1378	fraction=0.160377
+T_CC5_comm	selected=2	eligible=1164	fraction=0.001718

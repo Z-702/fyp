@@ -1,0 +1,12 @@
+{
+  "model_code": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_epoch200_v1_20261115_141115/stream75_seed1",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "original_data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+  "output_root": "/data05/learn2reg/tanjiaxue/fyp/analysis/full_fusion_attribution_heldout23_epoch55_20261117",
+  "gpu": 2,
+  "subset_fraction": 0.01,
+  "random_repeats": 5,
+  "single_per_direction": 3,
+  "export_subjects": ["P018", "P061", "C308", "C670"],
+  "selection": "All 23 fold0 validation subjects, including errors. Fixed checkpoint, original75% input and original final mean-probability fusion. No training or model changes."
+}

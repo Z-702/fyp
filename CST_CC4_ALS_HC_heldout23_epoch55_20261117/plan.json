@@ -1,0 +1,16 @@
+{
+  "model_code": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_epoch200_v1_20261115_141115/stream75_seed1",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "original_data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+  "output_root": "/data05/learn2reg/tanjiaxue/fyp/analysis/CST_CC4_ALS_HC_heldout23_epoch55_20261117",
+  "gpu": 2,
+  "random_repeats": 10,
+  "export_subjects": [
+    "P018",
+    "P061",
+    "C308",
+    "C670"
+  ],
+  "selection": "All 23 held-out fold0 subjects, including incorrect predictions; 10 ALS and 13 HC. Fixed epoch55 and threshold0.5; no checkpoint or subject selection from perturbation results.",
+  "controls": "Without replacement, matching removed fiber count in each CLR region, excluding the target tract(s). No spatial/occupancy matching."
+}

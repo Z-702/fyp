@@ -1,0 +1,35 @@
+{
+  "pid": 202077,
+  "started": "2026-11-12T22:00:55.297309+08:00",
+  "args": [
+    "nohup",
+    "/data05/learn2reg/tanjiaxue/mvit/.venv/bin/python",
+    "-u",
+    "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121/run_tenfold.py"
+  ],
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121/manifest.json",
+  "script": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121/run_tenfold.py",
+  "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_tenfold_adamw_v1_20261112_214121/nohup.log",
+  "results": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_tenfold_adamw_v1_20261112_214121/adamw",
+  "summary": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_tenfold_adamw_v1_20261112_214121/summary.json",
+  "gpus": [
+    0,
+    6
+  ],
+  "folds": 10,
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.05,
+  "updates_per_fold": 1600,
+  "warmup_steps": 80,
+  "eval_steps": 40,
+  "training_views": 11,
+  "validation_views": 1,
+  "split_seed": 20261112,
+  "predecessor": "SAM paused by user; start now on GPU0,6",
+  "cpu_preflight": "passed",
+  "gpu_preflight": "automatic before training",
+  "previous_pid": 183271,
+  "restarted_unix": 1794492685.2036798,
+  "restart_reason": "User prioritizes two-GPU tenfold AdamW over SAM"
+}

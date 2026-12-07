@@ -1,0 +1,30 @@
+{
+  "code_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_3fold_v1_20261122_193850",
+  "plan": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_3fold_v1_20261122_193850/plan.json",
+  "pid": 2139257,
+  "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_3fold_v1_20261122_193850/nohup_retry_lastfold_20261128_135249.log",
+  "comparison_json": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_3fold_v1_20261122_193850/comparison.json",
+  "comparison_csv": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_3fold_v1_20261122_193850/comparison.csv",
+  "started_unix": 1795347530.632678,
+  "max_parallel": 1,
+  "epochs": 200,
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "extended_unix": 1795429710.4688053,
+  "previous_controller_pid": 2400559,
+  "retry_fold": 9,
+  "retry_gpu": 5,
+  "restarted_unix": 1795845169.3829813,
+  "status": "paused",
+  "pause_record": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_3fold_v1_20261122_193850/pause_record_20261128.json"
+}

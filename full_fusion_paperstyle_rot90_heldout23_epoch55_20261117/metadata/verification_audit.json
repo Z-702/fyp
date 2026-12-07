@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "subjects": 23,
+  "png_files": 138,
+  "vtk_files": 69,
+  "rotation_clockwise_degrees": 90,
+  "panel_order": [
+    "Left",
+    "Right",
+    "Commissural"
+  ],
+  "original_fiber_coordinates_and_point_order_exact": true,
+  "native_to_rotated_pixel_correspondence_exact": true,
+  "source_scores_unchanged": true,
+  "slicer_gui_tested": false,
+  "retained_abs_fiber_sensitivity_share": {
+    "min": 0.00116632424617165,
+    "median": 0.02739747009344259,
+    "max": 0.04941461861189132
+  },
+  "fiber_fraction": {
+    "min": 0.000187245880590627,
+    "median": 0.005973715651135006,
+    "max": 0.011357413271744565
+  },
+  "script_sha256": "06689b99782a79d6a587d93b18ec9cca47a8806c9f5fc55cf581d8e4e9120af2",
+  "all69_hotspots_finite_deletion_tested": false,
+  "finite_deletion_spotcheck_subjects": [
+    "P018",
+    "C065"
+  ],
+  "hotspot_deletion_spotchecks": 6,
+  "matched_random_deletions": 30,
+  "spotchecks_exceeding_all5_matched_random": 5
+}

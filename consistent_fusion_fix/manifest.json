@@ -1,0 +1,122 @@
+{
+  "source": "/data05/learn2reg/tanjiaxue/fyp/fa1_mixup025_consistent_fusion_v1_20261130_153651/source",
+  "subject_csv": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121/subjects_223_stratified10.csv",
+  "subject_csv_sha256": "04ec754357071987b6c013608844a21648c69af4e4a0bd42c54ade6f88ff1174",
+  "data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+  "seed": 1,
+  "micro_batch_size": 2,
+  "evaluation_batch_size": 2,
+  "workers": 2,
+  "effective_batch_size": 20,
+  "mixup": "both arms use one common pairing/coefficient across all nine inputs; historical implementation unchanged",
+  "checkpoint_selection": "First strictly maximum validationAccuracy every5epochs;40selection opportunities;always complete200epochs",
+  "evaluation_limitation": "Reevaluation of checkpoints selected by the legacy protocol; no new checkpoint selection. Not independent-test results.",
+  "source_sha256": {
+    "/data05/learn2reg/tanjiaxue/fyp/fa1_mixup025_consistent_fusion_v1_20261130_153651/source/mvit/models/mvit_model.py": "e822c5381d0baf9b34f946a19a28a68904d4dc8362d22d5d702691391ddcb53a",
+    "/data05/learn2reg/tanjiaxue/fyp/fa1_mixup025_consistent_fusion_v1_20261130_153651/source/mvit/datasets/tractoembedding.py": "b8396f9874b73faf381c831de8110b1e04a5240ab2541a8082f987a69bb78249",
+    "/data05/learn2reg/tanjiaxue/fyp/fa1_mixup025_consistent_fusion_v1_20261130_153651/source/mvit/models/optimizer.py": "4ad871bb42fa77f29ae1e103b81f71336508b9d671f34a87af8ab8d91c9a0c50"
+  },
+  "name": "fa1_full_ffn2_autotune3fold_v1_20261122_141356_mixup025",
+  "created": "2026-11-19T16:13:08.956664+08:00",
+  "code_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_mixup025_consistent_fusion_v1_20261130_153651/mixup025",
+  "config": "/data05/learn2reg/tanjiaxue/fyp/fa1_mixup025_consistent_fusion_v1_20261130_153651/mixup025/config.yaml",
+  "result_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_mixup025_consistent_fusion_v1_20261130_153651/training",
+  "log_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_mixup025_consistent_fusion_v1_20261130_153651/logs",
+  "gpus": [
+    1
+  ],
+  "interaction": {
+    "width": 64,
+    "heads": 2,
+    "dropout": 0.1,
+    "gamma_init": 0.1
+  },
+  "expected_initial_backbone_sha256": "b89c865da2f86dc1eb26623e85012907f6788ebf39386c3beef6eaa347811494",
+  "previous_result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_cross_region_scratch_v1_20261027_161543",
+  "previous_manifest": "/data05/learn2reg/tanjiaxue/fyp/cross_region_scratch_v1_20261027_161543/manifest.json",
+  "freeze": false,
+  "initialization": "from scratch; one input channel; no checkpoint loaded",
+  "method": "Same FA1 Mixup.25 WD.05 FFN2 Cross100 training logits and CE; corrected validation logits fusion. New protocol, separate outputs.",
+  "previous_worker_on_gpu2": null,
+  "views": {
+    "training": [
+      "da-full",
+      "da-00001",
+      "da-00002",
+      "da-00003",
+      "da-00004",
+      "da-00005",
+      "da-00006",
+      "da-00007",
+      "da-00008",
+      "da-00009",
+      "da-00010"
+    ],
+    "validation": [
+      "da-full"
+    ]
+  },
+  "sampling": "random shuffle of all subject-view pairs; every pair visited once per epoch; last partial batch included",
+  "fixed_evaluation_threshold": 0.5,
+  "reference_manifest": "/data05/learn2reg/tanjiaxue/fyp/cross_region_fulltokens_v2_20261027_190411/manifest.json",
+  "reference_evaluation": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_cross_region_fulltokens_v2_20261027_190411/full_patch/evaluation.json",
+  "epoch_budget_note": "200complete dataepochs,not1600updates;noearlystopping",
+  "arm": "mixup025",
+  "preflight_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_mixup025_consistent_fusion_v1_20261130_153651/preflight",
+  "folds": [
+    0
+  ],
+  "max_steps_per_fold": null,
+  "warmup_steps": null,
+  "evaluation_steps": null,
+  "config_sha256": "32984c80f28151d7774e4fedbe397dfdec72e1f4b7451921d2242e1971a938f0",
+  "split_seed": 20261112,
+  "predecessor_barrier": null,
+  "reference_note": "71.11% is an earlier twofold screening mean, not an equivalent10fold baseline",
+  "expected_parameters": 103187151,
+  "mlp_ratio": 2.0,
+  "comparison_reference": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_cross_bc_tenfold_v1_20261113_155918/C_stream75/training",
+  "code_sha256": {
+    "da_dataset.py": "177767d622f4a2d7592d001bf8244e30162339544d9bdb643e0ac2facec49da5",
+    "reference_train.py": "3bddc20f2ac9e8c43ff0fb4ef4135bbcbd203a4594fe6b5073be4798460dd03e",
+    "train.py": "11011ffdc2c5efcb2007b813637b1bd8d454a9745f945d6093986edd54e0bcb5",
+    "model.py": "8dc63fbc64d3f3f2accd1d2ae3388c86132854bce3180f87a34a344e99e2c9f3",
+    "schedule.py": "fde168f4b4194ba146d9cd0f05938959245ba01e28b7af2294655906d57bcfaa"
+  },
+  "parallelism": "single_gpu_independent_job",
+  "branch_layout": [
+    0,
+    0,
+    0
+  ],
+  "sampling_ratio": 1.0,
+  "max_epochs_per_fold": 200,
+  "warmup_epochs": 10,
+  "evaluation_period_epochs": 5,
+  "input_modalities": [
+    "FA1"
+  ],
+  "baseline_3channel_result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training",
+  "baseline_3channel_manifest": "/data05/learn2reg/tanjiaxue/fyp/stream75_60_epoch200_v1_20261115_141115/stream75_seed1/manifest.json",
+  "split_fold_count": 10,
+  "pilot_fold_count": 2,
+  "paired_fa1_75_manifest": "/data05/learn2reg/tanjiaxue/fyp/fa1_stream75_tenfold_epoch200_v1_20261117_221035/fa1_stream75_seed1/manifest.json",
+  "paired_fa1_75_result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_fa1_stream75_tenfold_epoch200_v1_20261117_221035/fa1_stream75_seed1/training",
+  "candidate_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "comparison_note": "Both input sampling and MLP size differ from FA1 sampling runs; this is a new configuration, not an isolated ablation of either change.",
+  "memory_fraction_limit": 0.24,
+  "memory_note": "Share GPU4. Effective training batch20 unchanged through gradient accumulation; microbatch2, evaluation2. Per-process allocator cap24% of24GiB; random DropPath masks can differ with microbatch partition.",
+  "baseline_fa1_full_result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_fa1_full_ffn2_tenfold_pilot_epoch200_v1_20261119_161306/fa1_full_ffn2_seed1/training",
+  "fusion_protocol": "mean_logits_then_single_softmax",
+  "legacy_code_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_autotune3fold_v1_20261122_141356/mixup025",
+  "legacy_scheduler_root": "/data05/learn2reg/tanjiaxue/fyp/fa1_full_ffn2_mixup025_3fold_v1_20261122_193850"
+}

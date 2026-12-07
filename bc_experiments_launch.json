@@ -1,0 +1,118 @@
+{
+  "pid": 1545584,
+  "started_unix": 1794557098.7232594,
+  "plan": {
+    "created": "2026-11-13T16:00:03.425892+08:00",
+    "code_root": "/data05/learn2reg/tanjiaxue/fyp/cross_bc_tenfold_v1_20261113_155918",
+    "result_root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_cross_bc_tenfold_v1_20261113_155918",
+    "log_root": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_cross_bc_tenfold_v1_20261113_155918",
+    "data_root_c": "/data05/learn2reg/tanjiaxue/fyp/tract_inputs_stratified75_v1_20261113_155918",
+    "parent_code": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121",
+    "baseline_result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_tenfold_adamw_v1_20261112_214121/adamw",
+    "original_data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+    "subject_csv": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121/subjects_223_stratified10.csv",
+    "subject_csv_sha256": "04ec754357071987b6c013608844a21648c69af4e4a0bd42c54ade6f88ff1174",
+    "sampling_seed": 20261113,
+    "views": [
+      "da-full",
+      "da-00001",
+      "da-00002",
+      "da-00003",
+      "da-00004",
+      "da-00005",
+      "da-00006",
+      "da-00007",
+      "da-00008",
+      "da-00009",
+      "da-00010"
+    ],
+    "gpus": [
+      0,
+      6
+    ],
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selection": "Same best validation Accuracy rule as existing baseline for paired exploratory comparison; not independent test.",
+    "sampling": "Per existing subject/view/tract, retain ceil(0.75*N) original sampling records without replacement; existing DA duplicates remain possible; da-full original fiber IDs unique. No tract types deliberately removed. Actual density counts retained."
+  },
+  "script": "/data05/learn2reg/tanjiaxue/fyp/cross_bc_tenfold_v1_20261113_155918/continue_supervisor.py",
+  "nohup_log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_cross_bc_tenfold_v1_20261113_155918/continue_supervisor.nohup.log",
+  "parameters": {
+    "B_ffn2": 103215375,
+    "C_stream75": 157543119
+  },
+  "cpu_preflight": "both passed",
+  "c_pilot": {
+    "seconds": 1.786095142364502,
+    "source_records": 127970,
+    "selected_records": 95997,
+    "reconstruction_max_errors": {
+      "da-full/density": 0,
+      "da-full/FA1": 4.440892098500626e-16,
+      "da-full/trace1": 2.168404344971009e-18,
+      "da-00001/density": 0,
+      "da-00001/FA1": 5.551115123125783e-16,
+      "da-00001/trace1": 2.168404344971009e-18
+    }
+  },
+  "previous_supervisor_pid": 1540062,
+  "adopted_b_trainer_pid": 1540256,
+  "handoff": {
+    "old_supervisor_pid": 1540062,
+    "old_preparation_pids": [],
+    "b_trainer_pid": 1540256,
+    "b_training_preserved": true,
+    "archived_partial_subjects": [
+      ".C345.staging",
+      ".P234.staging",
+      ".P102.staging"
+    ],
+    "time_unix": 1794557522.224207
+  },
+  "c_preparation": {
+    "status": "passed",
+    "subjects": 223,
+    "images": 22077,
+    "geometry_verified_subjects": 223,
+    "original_reconstruction_max_error": 8.881784197001252e-16,
+    "sampled_reconstruction_max_error": 0,
+    "negative_index_subjects": [
+      "C345",
+      "P234",
+      "P102"
+    ],
+    "dataset_preflight": "passed"
+  },
+  "verified_state": {
+    "status": "training",
+    "arm": "B_ffn2",
+    "child_pid": 1540256,
+    "adopted": true,
+    "c_preparation_pid": 1545585,
+    "log": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_cross_bc_tenfold_v1_20261113_155918/B_ffn2/train.log",
+    "pid": 1545584,
+    "updated_unix": 1794557522.2811563,
+    "gpus": [
+      0,
+      6
+    ]
+  },
+  "B_progress_at_check": {
+    "fold": 0,
+    "update": 720,
+    "max_updates": 1600,
+    "updated": "2026-11-13T16:16:21.802062+08:00",
+    "pid": 1540256
+  },
+  "C_status": "ready; auto-start after B tenfold completes; real GPU smoke required before C training"
+}

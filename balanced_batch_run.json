@@ -1,0 +1,16 @@
+{
+  "code": "/data05/learn2reg/tanjiaxue/fyp/balanced_batch_full100_v1_20261110_163115",
+  "result": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_balanced_batch_full100_v1_20261110_163115",
+  "logs": "/data05/learn2reg/tanjiaxue/fyp/log/ALS_balanced_batch_full100_v1_20261110_163115",
+  "manifest": "/data05/learn2reg/tanjiaxue/fyp/balanced_batch_full100_v1_20261110_163115/manifest.json",
+  "name": "ALS_balanced_batch_full100_v1_20261110_163115",
+  "reference": "full100 Cross: accuracy 0.6724242424, F1 0.6493304376, AUC 0.7044841270",
+  "sampling": "10 ALS + 10 Normal per effective batch; no within-epoch replacement",
+  "gpu": 7,
+  "epochs_per_fold": 200,
+  "folds": 5,
+  "seed": 0,
+  "effective_batch": 20,
+  "microbatch": 10,
+  "checkpoint_selection": "Historical first best validation accuracy, every 5 epochs"
+}

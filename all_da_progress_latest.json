@@ -1,0 +1,87 @@
+{
+  "root": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_all_da_full100_v1_20261111_144955/full_patch",
+  "status": {
+    "status": "running",
+    "mode": "full_patch",
+    "fold": 0,
+    "epoch": 39,
+    "epochs": 200,
+    "updated": "2026-11-11T16:08:28.350030+08:00",
+    "pid": 1966153
+  },
+  "process": "/data05/learn2reg/tanjiaxue/mvit/.venv/bin/python -u /data05/learn2reg/tanjiaxue/fyp/all_da_full100_v1_20261111_144955/train.py --manifest /data05/learn2reg/tanjiaxue/fyp/all_da_full100_v1_20261111_144955/manifest.json --mode full_patch ",
+  "fold_progress": [
+    {
+      "fold": 0,
+      "completed_epochs": 39,
+      "last_train": {
+        "epoch": 39,
+        "train_loss": 0.19480562635504312,
+        "train_accuracy_mixed_dominant": 0.9969356486210419,
+        "lr": 0.00009442138192485118,
+        "subjects_seen": 1958,
+        "updates": 98,
+        "peak_gpu_gib": 11.103507995605469,
+        "gamma": 0.09859869629144669,
+        "kv_tokens_per_query": [
+          200,
+          200,
+          200
+        ],
+        "mode": "full_patch",
+        "fold": 0,
+        "seconds": 108.44410181045532,
+        "updated": "2026-11-11T16:08:28.349567+08:00"
+      },
+      "best": {
+        "n": 45,
+        "accuracy": 0.6666666666666666,
+        "f1_als": 0.5161290322580645,
+        "roc_auc": 0.6880000000000001,
+        "recall_als": 0.4,
+        "specificity": 0.88,
+        "confusion_matrix": [
+          [
+            22,
+            3
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "validation_nll": 0.6255910992622375,
+        "fold": 0,
+        "epoch": 35
+      },
+      "last_validation": {
+        "n": 45,
+        "accuracy": 0.6666666666666666,
+        "f1_als": 0.5161290322580645,
+        "roc_auc": 0.6880000000000001,
+        "recall_als": 0.4,
+        "specificity": 0.88,
+        "confusion_matrix": [
+          [
+            22,
+            3
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "validation_nll": 0.6255910992622375,
+        "fold": 0,
+        "epoch": 35
+      }
+    }
+  ],
+  "errors": [],
+  "tail": [
+    "TRAIN {\"epoch\": 38, \"train_loss\": 0.1724993402064151, \"train_accuracy_mixed_dominant\": 0.9938712972420838, \"lr\": 9.479283114286908e-05, \"subjects_seen\": 1958, \"updates\": 98, \"peak_gpu_gib\": 11.103507995605469, \"gamma\": 0.09860452264547348, \"kv_tokens_per_query\": [200, 200, 200], \"mode\": \"full_patch\", \"fold\": 0, \"seconds\": 109.31033158302307, \"updated\": \"2026-11-11T16:06:39.904715+08:00\"}",
+    "TRAIN {\"epoch\": 39, \"train_loss\": 0.19480562635504312, \"train_accuracy_mixed_dominant\": 0.9969356486210419, \"lr\": 9.442138192485118e-05, \"subjects_seen\": 1958, \"updates\": 98, \"peak_gpu_gib\": 11.103507995605469, \"gamma\": 0.09859869629144669, \"kv_tokens_per_query\": [200, 200, 200], \"mode\": \"full_patch\", \"fold\": 0, \"seconds\": 108.44410181045532, \"updated\": \"2026-11-11T16:08:28.349567+08:00\"}"
+  ],
+  "gpu": "90, 12975, 11150",
+  "server_time": "2026-11-11T16:09:04+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "paused_jobs": [
+    {
+      "id": "mixup025_fold9",
+      "epoch": 34,
+      "update": 3680
+    }
+  ],
+  "removed_checkpoints": 13,
+  "freed_bytes": 5368076786,
+  "audit": "/data05/learn2reg/tanjiaxue/fyp/archive/cleanup_poor_fa1_checkpoints_20261128.json",
+  "new_experiment_status": "running",
+  "kept_paused_mixup_checkpoints": 10
+}

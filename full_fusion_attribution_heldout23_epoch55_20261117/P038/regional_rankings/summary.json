@@ -1,0 +1,61 @@
+{
+  "subject": "P038",
+  "label": 1,
+  "total_input_fibers": 96219,
+  "regions": [
+    {
+      "region": "Left",
+      "streamlines": 38996,
+      "positive": 19832,
+      "negative": 19164,
+      "zero": 0,
+      "tracts": 25,
+      "top_tracts_by_mean_abs": [
+        "T_ICP_left",
+        "T_PLIC_left",
+        "T_AF_left"
+      ],
+      "top_fiber_ids": [
+        6182,
+        48087,
+        6178
+      ]
+    },
+    {
+      "region": "Right",
+      "streamlines": 46635,
+      "positive": 22251,
+      "negative": 24384,
+      "zero": 0,
+      "tracts": 25,
+      "top_tracts_by_mean_abs": [
+        "T_SP_right",
+        "T_EC_right",
+        "T_TF_right"
+      ],
+      "top_fiber_ids": [
+        123654,
+        124354,
+        122559
+      ]
+    },
+    {
+      "region": "Commissural",
+      "streamlines": 10588,
+      "positive": 5495,
+      "negative": 5093,
+      "zero": 0,
+      "tracts": 8,
+      "top_tracts_by_mean_abs": [
+        "T_CC5_comm",
+        "T_CC4_comm",
+        "T_CC6_comm"
+      ],
+      "top_fiber_ids": [
+        37702,
+        36764,
+        37636
+      ]
+    }
+  ]
+}

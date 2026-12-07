@@ -1,0 +1,80 @@
+{
+  "previous_output": "/data05/learn2reg/tanjiaxue/fyp/analysis/heatmap_cross75_epoch55_v1_20261116_153353",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "checkpoint_epoch": 55,
+  "subjects": [
+    "C027",
+    "P018",
+    "C308",
+    "P141"
+  ],
+  "methods": [
+    "cross_incoming",
+    "legacy_self320",
+    "self_final",
+    "fullmodel_gradxinput"
+  ],
+  "percentiles": [
+    99.0,
+    97.5,
+    95.0,
+    93.0,
+    90.0,
+    85.0,
+    80.0,
+    70.0,
+    60.0,
+    50.0,
+    25.0,
+    0.0
+  ],
+  "threshold_basis": "Within subject, method and CLR region; quantile of positive finite attention on FA brain mask and occupied pixels. Raw maps retain disconnected hotspots. Coverage uses all actual75% input fibers of target tract.",
+  "percentile_rank": "Midpoint empirical rank in same occupied-brain pixel distribution; not attention mass or probability.",
+  "exports": "Cross top5/10/20/50 percent RAW threshold subsets and full target input, no geometry exclusion; original RAS coordinates. Empty exports are intentionally preserved.",
+  "checks": [
+    {
+      "subject": "C027",
+      "density_mapping_exact": true,
+      "original_core_reproduced": true,
+      "target_names": [
+        "T_CC4_comm",
+        "T_CST_left",
+        "T_CST_right"
+      ],
+      "vtk_exports": 15
+    },
+    {
+      "subject": "P018",
+      "density_mapping_exact": true,
+      "original_core_reproduced": true,
+      "target_names": [
+        "T_CC4_comm",
+        "T_CST_left",
+        "T_CST_right"
+      ],
+      "vtk_exports": 15
+    },
+    {
+      "subject": "C308",
+      "density_mapping_exact": true,
+      "original_core_reproduced": true,
+      "target_names": [
+        "T_CC4_comm",
+        "T_CST_left",
+        "T_CST_right"
+      ],
+      "vtk_exports": 15
+    },
+    {
+      "subject": "P141",
+      "density_mapping_exact": true,
+      "original_core_reproduced": true,
+      "target_names": [
+        "T_CC4_comm",
+        "T_CST_left",
+        "T_CST_right"
+      ],
+      "vtk_exports": 15
+    }
+  ]
+}

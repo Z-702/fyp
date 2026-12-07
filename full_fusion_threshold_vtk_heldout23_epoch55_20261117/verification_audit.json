@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "subjects": 23,
+  "n_als": 10,
+  "n_hc": 13,
+  "vtk_files": 345,
+  "all_input_density_reconstructions_exact": true,
+  "all_selected_polyline_vertices_and_order_exact": true,
+  "source_cell_relative_order_preserved": true,
+  "no_transpose": true,
+  "no_resampling": true,
+  "slicer_gui_tested": false,
+  "heatmap_pngs": 46,
+  "region_top100_vtks": 69,
+  "raw_hotspot_vtks": 138,
+  "core_hotspot_vtks": 138,
+  "empty_core_selections": 127,
+  "total_core_selections": 138,
+  "core_filled_pixels": 20,
+  "script_sha256": "7e8591f0dca058b329b3967959fb9d8910855d9ad258ab48d668dd646eeec4ad"
+}

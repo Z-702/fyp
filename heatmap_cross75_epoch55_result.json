@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "checkpoint": "/data05/learn2reg/tanjiaxue/fyp/result/ALS_stream75_60_epoch200_v1_20261115_141115/stream75_seed1/training/fold_0/best.pyth",
+  "epoch": 55,
+  "fold": 0,
+  "validation": {
+    "n": 23,
+    "accuracy": 0.8260869565217391,
+    "f1_als": 0.8,
+    "auc": 0.7769230769230769,
+    "max_probability_error": 2.980232238769531e-7
+  },
+  "subjects": [
+    "C027",
+    "P018",
+    "C308",
+    "P141"
+  ],
+  "remote_output": "/data05/learn2reg/tanjiaxue/fyp/analysis/heatmap_cross75_epoch55_v1_20261116_153353",
+  "local_directory": "/Users/a18530/codex/fyp/heatmap_cross75_epoch55_20261116/heatmap_cross75_epoch55",
+  "archive": "/Users/a18530/codex/fyp/heatmap_cross75_epoch55_20261116/heatmap_cross75_epoch55.zip",
+  "quality_checks": [
+    "strict checkpoint loading",
+    "all23heldout probabilities reproduced",
+    "density mapping exact at80/160/320",
+    "selected fibers restricted to75%input",
+    "allVTK/VTPreadback IDs,count,bounds",
+    "download ZIP CRC verified",
+    "P018heatmap and3Dpreview visually reviewed"
+  ],
+  "artifacts": {
+    "png": 28,
+    "vtk": 106,
+    "vtp": 106
+  },
+  "source_notebook": "/data05/learn2reg/tanjiaxue/TractoMFormer/TractoFormer-MVIT-main/evaluation_stream.ipynb",
+  "slicer_gui_tested": false
+}

@@ -1,0 +1,12 @@
+P141 self_final Right: 277 selected / 41651 eligible; not causal pathology evidence
+T_Sup_right	selected=174	eligible=20521	fraction=0.008479
+T_CR-F_right	selected=46	eligible=527	fraction=0.087287
+T_AF_right	selected=17	eligible=131	fraction=0.129771
+T_CB_right	selected=12	eligible=1293	fraction=0.009281
+T_SLF-III_right	selected=10	eligible=132	fraction=0.075758
+T_CST_right	selected=7	eligible=438	fraction=0.015982
+T_EmC_right	selected=4	eligible=81	fraction=0.049383
+T_TP_right	selected=3	eligible=407	fraction=0.007371
+T_EC_right	selected=2	eligible=19	fraction=0.105263
+T_PLIC_right	selected=1	eligible=75	fraction=0.013333
+T_TF_right	selected=1	eligible=2800	fraction=0.000357
