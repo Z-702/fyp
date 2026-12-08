@@ -1,0 +1,29 @@
+{
+  "arm": "tract_aux03",
+  "mode": "tract",
+  "aux_weight": 0.3,
+  "interaction": {"width": 64, "heads": 2, "dropout": 0.1, "asymmetry": true},
+  "expected_parameters": 103196686,
+  "expected_parameters_by_mode": {
+    "none": 102816654,
+    "full_patch (interaction needs gamma_init: 0.1, no asymmetry key)": 103187151,
+    "tract": 103196686,
+    "tract, asymmetry false": 103190926
+  },
+  "occupancy": "/data05/learn2reg/tanjiaxue/fyp/tract_occupancy_v1/occupancy.npz",
+  "occupancy_sha256": "<from occupancy_audit.json>",
+
+  "source": "<same MViT source folder as the current FA1 arm, e.g. ROOT/source>",
+  "config": "<current arm config.yaml, e.g. ROOT/lr5e5/config.yaml>",
+  "data_root": "/data05/learn2reg/tanjiaxue/fyp/tractoembedding_ALS_deepwma_old_v1_20261021_153137",
+  "subject_csv": "/data05/learn2reg/tanjiaxue/fyp/tenfold_adamw_v1_20261112_214121/subjects_223_stratified10.csv",
+  "subject_csv_sha256": "04ec754357071987b6c013608844a21648c69af4e4a0bd42c54ade6f88ff1174",
+  "expected_initial_backbone_sha256": "<copy from the matched existing arm manifest: unchanged by mode>",
+  "seed": 1,
+  "folds": [0, 1, 2],
+  "micro_batch_size": 2,
+  "evaluation_batch_size": 2,
+  "workers": 2,
+  "result_root": "<new empty result folder>",
+  "preflight_root": "<new empty preflight folder>"
+}
