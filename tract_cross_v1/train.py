@@ -34,7 +34,7 @@ def config(spec):
     return cfg
 
 def enhanced_evaluate(model,loader,device):
-    m,y,p,r=evaluate(model,loader,device)
+    m,y,p,r=evaluate(model,loader,device,aux_weight=model.aux_weight)
     for regional in m["regional"].values():
         regional["balanced_accuracy"]=(regional["recall_als"]+regional["specificity"])/2
     m["balanced_accuracy"]=(m["recall_als"]+m["specificity"])/2
@@ -76,6 +76,7 @@ def run(spec,smoke=False):
     for fold in ([0] if smoke else spec["folds"]):
         cfg.N_FOLD=fold;seed_all(spec["seed"])
         model=build(cfg,spec)
+        model.aux_weight=float(spec["aux_weight"])
         fingerprint=state_fingerprint(model)
         assert fingerprint==spec["expected_initial_backbone_sha256"],fingerprint
         assert sum(p.numel() for p in model.parameters())==spec["expected_parameters"]
@@ -231,7 +232,7 @@ def main():
     parser.add_argument("--manifest",required=True);parser.add_argument("--smoke",action="store_true")
     args=parser.parse_args();spec=json.loads(Path(args.manifest).read_text())
     torch.set_num_threads(4);torch.backends.cudnn.benchmark=False
-    torch.cuda.set_per_process_memory_fraction(.24,0)
+    torch.cuda.set_per_process_memory_fraction(float(spec.get("memory_fraction_limit", .65)),0)
     try:run(spec,args.smoke)
     except BaseException as e:
         path=Path(spec["result_root"])

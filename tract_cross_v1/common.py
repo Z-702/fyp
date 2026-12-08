@@ -82,6 +82,8 @@ def evaluate(model, loader, device, aux_weight=0.):
     result = metrics(labels, fused)
     result["validation_nll"] = loss_sum/seen
     result["validation_regional_ce"] = aux_sum/seen
+    result["validation_total_objective"] = (loss_sum + aux_weight*aux_sum)/seen
+    result["auxiliary_loss_weight"] = float(aux_weight)
     result["fusion_protocol"] = "mean_logits_then_single_softmax"
     result["regional"] = {name: metrics(labels, regional[:, r]) for r, name in enumerate(REGIONS)}
     if record:
